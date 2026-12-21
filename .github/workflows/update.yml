@@ -106,6 +106,7 @@ jobs:
         run: |
           set -euo pipefail
           rsync -a --delete --exclude='.git' --exclude='.github' --exclude='LICENSE' --exclude='CNAME' --exclude='_site' --exclude='source' _site/ ./
+          rm -rf _site source
           git config user.name "research-forge-bot"
           git config user.email "research-forge-bot@users.noreply.github.com"
           git add -A
