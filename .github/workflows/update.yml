@@ -105,7 +105,7 @@ jobs:
           DEFAULT_BRANCH: ${{ github.event.repository.default_branch }}
         run: |
           set -euo pipefail
-          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='LICENSE' --exclude='CNAME' _site/ ./
+          rsync -a --delete --exclude='.git' --exclude='.github' --exclude='LICENSE' --exclude='CNAME' --exclude='_site' --exclude='source' _site/ ./
           git config user.name "research-forge-bot"
           git config user.email "research-forge-bot@users.noreply.github.com"
           git add -A
