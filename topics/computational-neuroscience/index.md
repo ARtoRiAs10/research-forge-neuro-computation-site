@@ -2,20 +2,17 @@
 
 Biophysical neuron and network models, neural dynamics.
 
-- [Learning with hidden variables](/research-forge-neuro-computation-site/papers/1506-00354/index.md) — score 0.050
-- [A Stochastic Approach to STDP](/research-forge-neuro-computation-site/papers/1603-04080/index.md) — score 0.068
-- [Training a Hidden Markov Model with a Bayesian Spiking Neural Network](/research-forge-neuro-computation-site/papers/1606-00825/index.md) — score 0.067
-- [Leaky Integrate-and-Fire Neuron under Poisson Stimulation](/research-forge-neuro-computation-site/papers/1607-06563/index.md) — score 0.085
-- [First-spike based visual categorization using reward-modulated STDP](/research-forge-neuro-computation-site/papers/1705-09132/index.md) — score 0.054
-- [Gradient Descent for Spiking Neural Networks](/research-forge-neuro-computation-site/papers/1706-04698/index.md) — score 0.076
-- [full-FORCE: A Target-Based Method for Training Recurrent Networks](/research-forge-neuro-computation-site/papers/1710-03070/index.md) — score 0.032
-- [Neural System Identification with Spike-triggered Non-negative Matrix Factorization](/research-forge-neuro-computation-site/papers/1808-03958/index.md) — score 0.026
-- [A neurally plausible model learns successor representations in partially observable environments](/research-forge-neuro-computation-site/papers/1906-09480/index.md) — score 0.033
-- [A Neurocomputational Account of Flexible Goal-directed Cognition and Consciousness: The Goal-Aligning Representation Internal Manipulation Theory (GARIM)](/research-forge-neuro-computation-site/papers/1912-13490/index.md) — score 0.031
-- [High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning](/research-forge-neuro-computation-site/papers/2001-01680/index.md) — score 0.117
-- [Transfer between long-term and short-term memory using Conceptors](/research-forge-neuro-computation-site/papers/2003-11640/index.md) — score 0.029
-- [A biologically plausible neural network for Slow Feature Analysis](/research-forge-neuro-computation-site/papers/2010-12644/index.md) — score 0.060
-- [Moment-generating function of output stream of leaky integrate-and-fire neuron](/research-forge-neuro-computation-site/papers/2012-01501/index.md) — score 0.041
-- [Can a Fruit Fly Learn Word Embeddings?](/research-forge-neuro-computation-site/papers/2101-06887/index.md) — score 0.118
-- [Hierarchical Associative Memory](/research-forge-neuro-computation-site/papers/2107-06446/index.md) — score 0.069
-- [A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET](/research-forge-neuro-computation-site/papers/2503-17111/index.md) — score 0.077
+- [Time-series foundation models for monthly lake water-quality forecasting](/research-forge-neuro-computation-site/papers/10-64898-2026-09-13-751332/index.md) — score 0.278
+- [Mitochondria support resident cardiac macrophage homeostasis and modulate susceptibility to doxorubicin injury](/research-forge-neuro-computation-site/papers/10-64898-2026-12-11-773451/index.md) — score 0.276
+- [Scaling agentic discovery reveals anomalous biological phenomena](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774882/index.md) — score 0.284
+- [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](/research-forge-neuro-computation-site/papers/2612-30987/index.md) — score 0.301
+- [iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference](/research-forge-neuro-computation-site/papers/2612-30997/index.md) — score 0.284
+- [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-neuro-computation-site/papers/2612-31051/index.md) — score 0.274
+- [Physiological world models need an explicit model of observation](/research-forge-neuro-computation-site/papers/2612-31082/index.md) — score 0.284
+- [External Knowledge Augmented Anomaly Detection](/research-forge-neuro-computation-site/papers/2612-31122/index.md) — score 0.279
+- [Thaw: A Continuous-Time World for Cooperative AI Research](/research-forge-neuro-computation-site/papers/2612-31169/index.md) — score 0.365
+- [Easy Scaling with Batched Transformers](/research-forge-neuro-computation-site/papers/2612-31170/index.md) — score 0.306
+- [Paper2ALE: Synthesizing Verifiable Long-Horizon Agents' Last Exam-Style Tasks from Research Papers](/research-forge-neuro-computation-site/papers/2612-31191/index.md) — score 0.376
+- [LARVAE: Lightweight Aligned Residual Variational Autoencoders](/research-forge-neuro-computation-site/papers/2612-31244/index.md) — score 0.367
+- [A Multi-Compartment Pickup and Delivery Problem: Parallel and Reinforcement Learning-Guided ALNS Approach](/research-forge-neuro-computation-site/papers/2612-31324/index.md) — score 0.293
+- [CaRP: Confidence and Reliability in Parsing](/research-forge-neuro-computation-site/papers/2612-31361/index.md) — score 0.275

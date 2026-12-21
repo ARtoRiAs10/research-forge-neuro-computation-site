@@ -4,14 +4,14 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 2
+        "count": 3
       },
       {
-        "name": "MNIST",
-        "count": 2
+        "name": "CIFAR-10",
+        "count": 1
       },
       {
-        "name": "EMNISE",
+        "name": "FI-2010",
         "count": 1
       },
       {
@@ -19,7 +19,11 @@
         "count": 1
       },
       {
-        "name": "Thessaloniki",
+        "name": "ONT",
+        "count": 1
+      },
+      {
+        "name": "Penn Treebank",
         "count": 1
       }
     ],

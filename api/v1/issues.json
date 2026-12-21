@@ -6,95 +6,113 @@
       "title": "Weekly Letter — 2026-W52",
       "date": "2026-12-21",
       "paper_ids": [
-        "2607.27857",
-        "2101.06887",
-        "2001.01680",
-        "2509.02568",
-        "1607.06563",
-        "2503.17111",
-        "1706.04698",
-        "2003.01262",
-        "2107.06446",
-        "1603.04080",
-        "2006.12253",
-        "1606.00825",
-        "2010.12644",
-        "1705.09132",
-        "1506.00354",
-        "1906.09264",
-        "2012.01501",
-        "2605.00966",
-        "2007.02047",
-        "2203.09250",
-        "1906.09480",
-        "2111.08706",
-        "1710.03070",
-        "1912.13490",
-        "1906.02076",
-        "2003.11640",
-        "1808.03958",
-        "1903.04377"
+        "2612.31348",
+        "10-64898-2026-12-17-774797",
+        "2612.31108",
+        "2612.31135",
+        "2612.31030",
+        "2612.31191",
+        "10-64898-2026-12-17-774946",
+        "2612.31244",
+        "2612.31169",
+        "2612.31173",
+        "2612.31335",
+        "2612.31146",
+        "2612.30995",
+        "2612.30934",
+        "2612.31303",
+        "2612.31237",
+        "2612.31170",
+        "2612.31148",
+        "2612.30987",
+        "2612.31163",
+        "2612.31324",
+        "10-1101-2025-11-04-686664",
+        "2612.30929",
+        "2612.31082",
+        "10-64898-2026-12-17-774882",
+        "2612.30997",
+        "10-64898-2026-12-16-774668",
+        "10-64898-2026-12-16-774617",
+        "2612.31122",
+        "2612.30914",
+        "2612.31328",
+        "10-64898-2026-02-23-707511",
+        "2612.30951",
+        "10-64898-2026-09-13-751332",
+        "10-64898-2026-12-11-773234",
+        "2612.30953",
+        "10-64898-2026-12-11-773451",
+        "10-64898-2026-12-17-774848",
+        "2612.31361",
+        "2612.31103",
+        "10-64898-2026-12-16-774647",
+        "2612.31051",
+        "10-64898-2026-12-17-774969",
+        "2612.31292",
+        "10-64898-2026-12-16-774522",
+        "2612.31040",
+        "2612.31014",
+        "2612.31309",
+        "2612.31105",
+        "10-64898-2026-12-04-771344"
       ],
       "top_picks": [
         {
-          "paper_id": "2607.27857",
+          "paper_id": "2612.31348",
           "rank": 1,
-          "title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
-          "score": 0.169341,
+          "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
+          "score": 0.423874,
+          "topics": [
+            "neural-coding"
+          ],
+          "one_line": "To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outper"
+        },
+        {
+          "paper_id": "10-64898-2026-12-17-774797",
+          "rank": 2,
+          "title": "From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement",
+          "score": 0.42016,
+          "topics": [
+            "eeg-fmri-analysis"
+          ],
+          "one_line": "Simulations showed competitive recovery of injected DMRs, with the highest mean base-pair F1-score and intersection over union in the ONT benchmark."
+        },
+        {
+          "paper_id": "2612.31108",
+          "rank": 3,
+          "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining",
+          "score": 0.419334,
           "topics": [
             "eeg-fmri-analysis",
-            "neural-coding",
-            "brain-computer-interfaces"
+            "connectomics"
           ],
-          "one_line": "Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates."
-        },
-        {
-          "paper_id": "2101.06887",
-          "rank": 2,
-          "title": "Can a Fruit Fly Learn Word Embeddings?",
-          "score": 0.11826,
-          "topics": [
-            "computational-neuroscience"
-          ],
-          "one_line": "It is shown that not only can the fruit fly network motif achieve performance comparable to existing methods in NLP, but, additionally, it uses only a fraction of the computational resources (shorter "
-        },
-        {
-          "paper_id": "2001.01680",
-          "rank": 3,
-          "title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
-          "score": 0.117414,
-          "topics": [
-            "spiking-neural-networks",
-            "learning-rules",
-            "computational-neuroscience",
-            "brain-inspired-ml"
-          ],
-          "one_line": "In this paper, we overcome these limitations with: 1) a design of high-parallelism network architecture, inspired by the Inception module in Artificial Neural Networks (ANNs); 2) use of a Vote-for-All"
+          "one_line": "By separating the contributions of the operator, the architecture, and learning for every view, we show that most of the performance comes from the operator-defined feature spaces, and OpView achieves"
         }
       ],
       "rising_topics": [
         {
-          "topic": "computational-neuroscience",
+          "topic": "eeg-fmri-analysis",
           "count": 17
         },
         {
-          "topic": "eeg-fmri-analysis",
-          "count": 9
+          "topic": "computational-neuroscience",
+          "count": 14
         },
         {
-          "topic": "spiking-neural-networks",
-          "count": 7
+          "topic": "connectomics",
+          "count": 11
         },
         {
           "topic": "neural-coding",
           "count": 6
         },
         {
-          "topic": "learning-rules",
+          "topic": "brain-computer-interfaces",
           "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W52: 28 papers ranked. Top picks: #1 EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits; #2 Can a Fruit Fly Learn Word Embeddings?; #3 High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning. Active topics: computational-neuroscience (17), eeg-fmri-analysis (9), spiking-neural-networks (7), neural-coding (6), learning-rules (6).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts; #2 From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement; #3 Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining. Active topics: eeg-fmri-analysis (17), computational-neuroscience (14), connectomics (11), neural-coding (6), brain-computer-interfaces (6).",
       "issue_number": 1
     }
   ]

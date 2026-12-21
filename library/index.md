@@ -2,11 +2,12 @@
 
 ## Datasets mentioned
 
-- MATH (2 papers)
-- MNIST (2 papers)
-- EMNISE (1 papers)
+- MATH (3 papers)
+- CIFAR-10 (1 papers)
+- FI-2010 (1 papers)
 - ImageNet (1 papers)
-- Thessaloniki (1 papers)
+- ONT (1 papers)
+- Penn Treebank (1 papers)
 
 ## Tool stack
 

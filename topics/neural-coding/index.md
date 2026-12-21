@@ -2,9 +2,9 @@
 
 Population codes, information theory, representational geometry.
 
-- [Neural System Identification with Spike-triggered Non-negative Matrix Factorization](/research-forge-neuro-computation-site/papers/1808-03958/index.md) — score 0.026
-- [Visualizing Representational Dynamics with Multidimensional Scaling Alignment](/research-forge-neuro-computation-site/papers/1906-09264/index.md) — score 0.043
-- [Selectivity considered harmful: evaluating the causal impact of class selectivity in DNNs](/research-forge-neuro-computation-site/papers/2003-01262/index.md) — score 0.074
-- [Advantages of biologically-inspired adaptive neural activation in RNNs during learning](/research-forge-neuro-computation-site/papers/2006-12253/index.md) — score 0.068
-- [Relationship between manifold smoothness and adversarial vulnerability in deep learning with local errors](/research-forge-neuro-computation-site/papers/2007-02047/index.md) — score 0.037
-- [EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits](/research-forge-neuro-computation-site/papers/2607-27857/index.md) — score 0.169
+- [Lagrangian Neural Fields: Mesh-Agnostic Riemannian Learning of Infinite-Dimensional Lagrangian Dynamics](/research-forge-neuro-computation-site/papers/2612-30953/index.md) — score 0.277
+- [Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order](/research-forge-neuro-computation-site/papers/2612-31014/index.md) — score 0.271
+- [Joint Runtime Optimization of Expert Count and Precision for Efficient On-Device MoE Inference](/research-forge-neuro-computation-site/papers/2612-31103/index.md) — score 0.275
+- [Padding-Aware Adaptive Speculative Decoding for Efficient Deterministic LLM Serving](/research-forge-neuro-computation-site/papers/2612-31105/index.md) — score 0.271
+- [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-neuro-computation-site/papers/2612-31135/index.md) — score 0.383
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-neuro-computation-site/papers/2612-31348/index.md) — score 0.424

@@ -2,15 +2,15 @@
 
 > Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.
 
-Week: 2026-W52 · Papers: 28 · Prototypes: 4 · Topics: 9
+Week: 2026-W52 · Papers: 90 · Prototypes: 1 · Topics: 9
 
 ## Top picks
 
-- [1. EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits](/research-forge-neuro-computation-site/papers/2607-27857/index.md) — score 0.169
-- [2. Can a Fruit Fly Learn Word Embeddings?](/research-forge-neuro-computation-site/papers/2101-06887/index.md) — score 0.118
-- [3. High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning](/research-forge-neuro-computation-site/papers/2001-01680/index.md) — score 0.117
-- [4. EEG-MSAF: An Interpretable Microstate Framework uncovers Default-Mode Decoherence in Early Neurodegeneration](/research-forge-neuro-computation-site/papers/2509-02568/index.md) — score 0.097
-- [5. Leaky Integrate-and-Fire Neuron under Poisson Stimulation](/research-forge-neuro-computation-site/papers/1607-06563/index.md) — score 0.085
+- [1. Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-neuro-computation-site/papers/2612-31348/index.md) — score 0.424
+- [2. From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.420
+- [3. Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.419
+- [4. CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-neuro-computation-site/papers/2612-31135/index.md) — score 0.383
+- [5. Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-neuro-computation-site/papers/2612-31030/index.md) — score 0.379
 
 ## Pages
 

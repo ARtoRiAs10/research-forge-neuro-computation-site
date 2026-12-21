@@ -5,15 +5,9 @@
       "id": "spiking-neural-networks",
       "name": "Spiking Neural Networks",
       "description": "SNN models, training methods, surrogate gradients.",
-      "count": 7,
+      "count": 1,
       "paper_ids": [
-        "1603.04080",
-        "1606.00825",
-        "1705.09132",
-        "1706.04698",
-        "2001.01680",
-        "2003.11640",
-        "2503.17111"
+        "2612.31303"
       ]
     },
     {
@@ -22,44 +16,44 @@
       "description": "Neuromorphic chips, memristors, in-memory computing.",
       "count": 2,
       "paper_ids": [
-        "1706.04698",
-        "2111.08706"
+        "2612.31163",
+        "2612.31335"
       ]
     },
     {
       "id": "brain-computer-interfaces",
       "name": "Brain-Computer Interfaces",
       "description": "BCI decoding, neuroprosthetics, closed-loop stimulation.",
-      "count": 3,
+      "count": 6,
       "paper_ids": [
-        "1607.06563",
-        "2012.01501",
-        "2607.27857"
+        "10-64898-2026-02-23-707511",
+        "10-64898-2026-12-16-774522",
+        "2612.31103",
+        "2612.31105",
+        "2612.31135",
+        "2612.31173"
       ]
     },
     {
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 17,
+      "count": 14,
       "paper_ids": [
-        "1506.00354",
-        "1603.04080",
-        "1606.00825",
-        "1607.06563",
-        "1705.09132",
-        "1706.04698",
-        "1710.03070",
-        "1808.03958",
-        "1906.09480",
-        "1912.13490",
-        "2001.01680",
-        "2003.11640",
-        "2010.12644",
-        "2012.01501",
-        "2101.06887",
-        "2107.06446",
-        "2503.17111"
+        "10-64898-2026-09-13-751332",
+        "10-64898-2026-12-11-773451",
+        "10-64898-2026-12-17-774882",
+        "2612.30987",
+        "2612.30997",
+        "2612.31051",
+        "2612.31082",
+        "2612.31122",
+        "2612.31169",
+        "2612.31170",
+        "2612.31191",
+        "2612.31244",
+        "2612.31324",
+        "2612.31361"
       ]
     },
     {
@@ -68,65 +62,74 @@
       "description": "Population codes, information theory, representational geometry.",
       "count": 6,
       "paper_ids": [
-        "1808.03958",
-        "1906.09264",
-        "2003.01262",
-        "2006.12253",
-        "2007.02047",
-        "2607.27857"
+        "2612.30953",
+        "2612.31014",
+        "2612.31103",
+        "2612.31105",
+        "2612.31135",
+        "2612.31348"
       ]
     },
     {
       "id": "connectomics",
       "name": "Connectomics",
       "description": "Brain connectivity mapping, graph analysis, tractography.",
-      "count": 3,
+      "count": 11,
       "paper_ids": [
-        "1903.04377",
-        "1906.02076",
-        "2509.02568"
+        "10-1101-2025-11-04-686664",
+        "10-64898-2026-12-04-771344",
+        "10-64898-2026-12-11-773234",
+        "10-64898-2026-12-16-774668",
+        "10-64898-2026-12-17-774946",
+        "2612.30929",
+        "2612.30951",
+        "2612.30995",
+        "2612.31040",
+        "2612.31108",
+        "2612.31135"
       ]
     },
     {
       "id": "brain-inspired-ml",
       "name": "Brain-Inspired ML",
       "description": "Biologically plausible learning, predictive coding, attention analogues.",
-      "count": 3,
-      "paper_ids": [
-        "2001.01680",
-        "2010.12644",
-        "2503.17111"
-      ]
+      "count": 0,
+      "paper_ids": []
     },
     {
       "id": "eeg-fmri-analysis",
       "name": "EEG/fMRI Analysis",
       "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
-      "count": 9,
+      "count": 17,
       "paper_ids": [
-        "1705.09132",
-        "1808.03958",
-        "1903.04377",
-        "1906.02076",
-        "2010.12644",
-        "2203.09250",
-        "2509.02568",
-        "2605.00966",
-        "2607.27857"
+        "10-64898-2026-12-16-774522",
+        "10-64898-2026-12-16-774617",
+        "10-64898-2026-12-16-774647",
+        "10-64898-2026-12-16-774668",
+        "10-64898-2026-12-17-774797",
+        "10-64898-2026-12-17-774848",
+        "10-64898-2026-12-17-774969",
+        "2612.30914",
+        "2612.30934",
+        "2612.31014",
+        "2612.31030",
+        "2612.31040",
+        "2612.31108",
+        "2612.31146",
+        "2612.31237",
+        "2612.31292",
+        "2612.31309"
       ]
     },
     {
       "id": "learning-rules",
       "name": "Learning Rules",
       "description": "STDP, Hebbian learning, plasticity and credit assignment.",
-      "count": 6,
+      "count": 3,
       "paper_ids": [
-        "1506.00354",
-        "1603.04080",
-        "1606.00825",
-        "1705.09132",
-        "2001.01680",
-        "2503.17111"
+        "2612.30929",
+        "2612.31148",
+        "2612.31328"
       ]
     }
   ]
