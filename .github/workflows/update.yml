@@ -118,6 +118,8 @@ jobs:
             echo "no source artefacts changed"
           else
             git commit -m "chore: scheduled update $(date -u +%F)"
+            git fetch origin master >/dev/null 2>&1 || true
+            git rebase origin/master >/dev/null 2>&1 || true
             git push origin "HEAD:master"
           fi
       - name: Publish updated site to this mirror
@@ -135,6 +137,8 @@ jobs:
             echo "site output unchanged"
           else
             git commit -m "chore: scheduled research update $(date -u +%F)"
+            git fetch origin "${DEFAULT_BRANCH}" >/dev/null 2>&1 || true
+            git rebase "origin/${DEFAULT_BRANCH}" >/dev/null 2>&1 || true
             git push origin "HEAD:${DEFAULT_BRANCH}"
           fi
       - name: Open issue on failure
