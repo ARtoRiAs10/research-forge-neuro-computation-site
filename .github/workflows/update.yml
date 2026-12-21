@@ -2,7 +2,7 @@ name: Scheduled daily/weekly update
 
 on:
   schedule:
-    - cron: "0 6 * * *"   # daily 06:00 UTC (change to "0 6 * * 5" for weekly)
+    - cron: "45 6 * * *"   # daily 06:00 UTC (change to "0 6 * * 5" for weekly)
   workflow_dispatch:
     inputs:
       cadence:
