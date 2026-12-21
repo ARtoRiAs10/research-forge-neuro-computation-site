@@ -1,0 +1,414 @@
+{
+  "domain": "neuro-computation",
+  "papers": [
+    {
+      "id": "2607.27857",
+      "title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
+      "url": "/research-forge-neuro-computation-site/papers/2607-27857/",
+      "topics": [
+        "eeg-fmri-analysis",
+        "neural-coding",
+        "brain-computer-interfaces"
+      ],
+      "abstract": "Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates. Yet such success does not reveal what visual information supports the match. A model may readily identify a cheetah among tools, plants, and vehicles, but can it still distinguish the viewed cheetah from the same scene with the cheetah replaced by a dog? Motivate",
+      "score": 0.169341,
+      "citations": 0
+    },
+    {
+      "id": "2101.06887",
+      "title": "Can a Fruit Fly Learn Word Embeddings?",
+      "url": "/research-forge-neuro-computation-site/papers/2101-06887/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "The mushroom body of the fruit fly brain is one of the best studied systems in neuroscience. At its core it consists of a population of Kenyon cells, which receive inputs from multiple sensory modalities. These cells are inhibited by the anterior paired lateral neuron, thus creating a sparse high dimensional representation of the inputs. In this work we study a mathematical formalization of this n",
+      "score": 0.11826,
+      "citations": 0
+    },
+    {
+      "id": "2001.01680",
+      "title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
+      "url": "/research-forge-neuro-computation-site/papers/2001-01680/",
+      "topics": [
+        "spiking-neural-networks",
+        "learning-rules",
+        "computational-neuroscience",
+        "brain-inspired-ml"
+      ],
+      "abstract": "Spiking Neural Networks (SNNs) are brain-inspired, event-driven machine learning algorithms that have been widely recognized in producing ultra-high-energy-efficient hardware. Among existing SNNs, unsupervised SNNs based on synaptic plasticity, especially Spike-Timing-Dependent Plasticity (STDP), are considered to have great potential in imitating the learning process of the biological brain. Neve",
+      "score": 0.117414,
+      "citations": 0
+    },
+    {
+      "id": "2509.02568",
+      "title": "EEG-MSAF: An Interpretable Microstate Framework uncovers Default-Mode Decoherence in Early Neurodegeneration",
+      "url": "/research-forge-neuro-computation-site/papers/2509-02568/",
+      "topics": [
+        "eeg-fmri-analysis",
+        "connectomics"
+      ],
+      "abstract": "Dementia (DEM) is a growing global health challenge, underscoring the need for early and accurate diagnosis. Electroencephalography (EEG) provides a non-invasive window into brain activity, but conventional methods struggle to capture its transient complexity. We present the \\textbf{EEG Microstate Analysis Framework (EEG-MSAF)}, an end-to-end pipeline that leverages EEG microstates discrete, quasi",
+      "score": 0.096738,
+      "citations": 0
+    },
+    {
+      "id": "1607.06563",
+      "title": "Leaky Integrate-and-Fire Neuron under Poisson Stimulation",
+      "url": "/research-forge-neuro-computation-site/papers/1607-06563/",
+      "topics": [
+        "computational-neuroscience",
+        "brain-computer-interfaces"
+      ],
+      "abstract": "We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process. We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.",
+      "score": 0.08524,
+      "citations": 0
+    },
+    {
+      "id": "2503.17111",
+      "title": "A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET",
+      "url": "/research-forge-neuro-computation-site/papers/2503-17111/",
+      "topics": [
+        "spiking-neural-networks",
+        "learning-rules",
+        "computational-neuroscience",
+        "brain-inspired-ml"
+      ],
+      "abstract": "During last several years, our research team worked on development of a spiking neural network (SNN) architecture, which could be used in the wide range of supervised learning classification tasks. It should work under the condition, that all participating signals (the classified object description, correct class label and SNN decision) should have spiking nature. As a result, the CoLaNET (columna",
+      "score": 0.077135,
+      "citations": 0
+    },
+    {
+      "id": "1706.04698",
+      "title": "Gradient Descent for Spiking Neural Networks",
+      "url": "/research-forge-neuro-computation-site/papers/1706-04698/",
+      "topics": [
+        "spiking-neural-networks",
+        "neuromorphic-hardware",
+        "computational-neuroscience"
+      ],
+      "abstract": "Much of studies on neural computation are based on network models of static neurons that produce analog output, despite the fact that information processing in the brain is predominantly carried out by dynamic neurons that produce discrete pulses called spikes. Research in spike-based computation has been impeded by the lack of efficient supervised learning algorithm for spiking networks. Here, we",
+      "score": 0.075563,
+      "citations": 0
+    },
+    {
+      "id": "2003.01262",
+      "title": "Selectivity considered harmful: evaluating the causal impact of class selectivity in DNNs",
+      "url": "/research-forge-neuro-computation-site/papers/2003-01262/",
+      "topics": [
+        "neural-coding"
+      ],
+      "abstract": "The properties of individual neurons are often analyzed in order to understand the biological and artificial neural networks in which they're embedded. Class selectivity-typically defined as how different a neuron's responses are across different classes of stimuli or data samples-is commonly used for this purpose. However, it remains an open question whether it is necessary and/or sufficient for ",
+      "score": 0.074124,
+      "citations": 0
+    },
+    {
+      "id": "2107.06446",
+      "title": "Hierarchical Associative Memory",
+      "url": "/research-forge-neuro-computation-site/papers/2107-06446/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Dense Associative Memories or Modern Hopfield Networks have many appealing properties of associative memory. They can do pattern completion, store a large number of memories, and can be described using a recurrent neural network with a degree of biological plausibility and rich feedback between the neurons. At the same time, up until now all the models of this class have had only one hidden layer,",
+      "score": 0.068801,
+      "citations": 0
+    },
+    {
+      "id": "1603.04080",
+      "title": "A Stochastic Approach to STDP",
+      "url": "/research-forge-neuro-computation-site/papers/1603-04080/",
+      "topics": [
+        "learning-rules",
+        "spiking-neural-networks",
+        "computational-neuroscience"
+      ],
+      "abstract": "We present a digital implementation of the Spike Timing Dependent Plasticity (STDP) learning rule. The proposed digital implementation consists of an exponential decay generator array and a STDP adaptor array. On the arrival of a pre- and post-synaptic spike, the STDP adaptor will send a digital spike to the decay generator. The decay generator will then generate an exponential decay, which will b",
+      "score": 0.068362,
+      "citations": 0
+    },
+    {
+      "id": "2006.12253",
+      "title": "Advantages of biologically-inspired adaptive neural activation in RNNs during learning",
+      "url": "/research-forge-neuro-computation-site/papers/2006-12253/",
+      "topics": [
+        "neural-coding"
+      ],
+      "abstract": "Dynamic adaptation in single-neuron response plays a fundamental role in neural coding in biological neural networks. Yet, most neural activation functions used in artificial networks are fixed and mostly considered as an inconsequential architecture choice. In this paper, we investigate nonlinear activation function adaptation over the large time scale of learning, and outline its impact on seque",
+      "score": 0.06813,
+      "citations": 0
+    },
+    {
+      "id": "1606.00825",
+      "title": "Training a Hidden Markov Model with a Bayesian Spiking Neural Network",
+      "url": "/research-forge-neuro-computation-site/papers/1606-00825/",
+      "topics": [
+        "spiking-neural-networks",
+        "learning-rules",
+        "computational-neuroscience"
+      ],
+      "abstract": "It is of some interest to understand how statistically based mechanisms for signal processing might be integrated with biologically motivated mechanisms such as neural networks. This paper explores a novel hybrid approach for classifying segments of sequential data, such as individual spoken works. The approach combines a hidden Markov model (HMM) with a spiking neural network (SNN). The HMM, cons",
+      "score": 0.067143,
+      "citations": 0
+    },
+    {
+      "id": "2010.12644",
+      "title": "A biologically plausible neural network for Slow Feature Analysis",
+      "url": "/research-forge-neuro-computation-site/papers/2010-12644/",
+      "topics": [
+        "computational-neuroscience",
+        "brain-inspired-ml",
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Learning latent features from time series data is an important problem in both machine learning and brain function. One approach, called Slow Feature Analysis (SFA), leverages the slowness of many salient features relative to the rapidly varying input signals. Furthermore, when trained on naturalistic stimuli, SFA reproduces interesting properties of cells in the primary visual cortex and hippocam",
+      "score": 0.060186,
+      "citations": 0
+    },
+    {
+      "id": "1705.09132",
+      "title": "First-spike based visual categorization using reward-modulated STDP",
+      "url": "/research-forge-neuro-computation-site/papers/1705-09132/",
+      "topics": [
+        "learning-rules",
+        "spiking-neural-networks",
+        "computational-neuroscience",
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Reinforcement learning (RL) has recently regained popularity, with major achievements such as beating the European game of Go champion. Here, for the first time, we show that RL can be used efficiently to train a spiking neural network (SNN) to perform object recognition in natural images without using an external classifier. We used a feedforward convolutional SNN and a temporal coding scheme whe",
+      "score": 0.053733,
+      "citations": 0
+    },
+    {
+      "id": "1506.00354",
+      "title": "Learning with hidden variables",
+      "url": "/research-forge-neuro-computation-site/papers/1506-00354/",
+      "topics": [
+        "learning-rules",
+        "computational-neuroscience"
+      ],
+      "abstract": "Learning and inferring features that generate sensory input is a task continuously performed by cortex. In recent years, novel algorithms and learning rules have been proposed that allow neural network models to learn such features from natural images, written text, audio signals, etc. These networks usually involve deep architectures with many layers of hidden neurons. Here we review recent advan",
+      "score": 0.05032,
+      "citations": 0
+    },
+    {
+      "id": "1906.09264",
+      "title": "Visualizing Representational Dynamics with Multidimensional Scaling Alignment",
+      "url": "/research-forge-neuro-computation-site/papers/1906-09264/",
+      "topics": [
+        "neural-coding"
+      ],
+      "abstract": "Representational similarity analysis (RSA) has been shown to be an effective framework to characterize brain-activity profiles and deep neural network activations as representational geometry by computing the pairwise distances of the response patterns as a representational dissimilarity matrix (RDM). However, how to properly analyze and visualize the representational geometry as dynamics over the",
+      "score": 0.043263,
+      "citations": 0
+    },
+    {
+      "id": "2012.01501",
+      "title": "Moment-generating function of output stream of leaky integrate-and-fire neuron",
+      "url": "/research-forge-neuro-computation-site/papers/2012-01501/",
+      "topics": [
+        "computational-neuroscience",
+        "brain-computer-interfaces"
+      ],
+      "abstract": "The statistics of the output activity of a neuron during its stimulation by the stream of input impulses that forms the stochastic Poisson process is studied. The leaky integrate-and-fire neuron is considered as a neuron model. A new representation of the probability distribution function of the output interspike interval durations is found. Based on it, the moment-generating function of the proba",
+      "score": 0.040989,
+      "citations": 0
+    },
+    {
+      "id": "2605.00966",
+      "title": "Robust volatility updates for Hierarchical Gaussian Filtering",
+      "url": "/research-forge-neuro-computation-site/papers/2605-00966/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Hierarchical Gaussian Filtering (HGF) networks allow for efficient updating of posterior distributions (beliefs) about hidden states of an agent's environment. HGF parent nodes can target the mean or variance of their children. New information entering at input nodes leads to a cascade of belief updates across the network according to one-step update equations for each node's mean and precision (i",
+      "score": 0.03796,
+      "citations": 0
+    },
+    {
+      "id": "2007.02047",
+      "title": "Relationship between manifold smoothness and adversarial vulnerability in deep learning with local errors",
+      "url": "/research-forge-neuro-computation-site/papers/2007-02047/",
+      "topics": [
+        "neural-coding"
+      ],
+      "abstract": "Artificial neural networks can achieve impressive performances, and even outperform humans in some specific tasks. Nevertheless, unlike biological brains, the artificial neural networks suffer from tiny perturbations in sensory input, under various kinds of adversarial attacks. It is therefore necessary to study the origin of the adversarial vulnerability. Here, we establish a fundamental relation",
+      "score": 0.03722,
+      "citations": 0
+    },
+    {
+      "id": "2203.09250",
+      "title": "Symmetry-Based Representations for Artificial and Biological General Intelligence",
+      "url": "/research-forge-neuro-computation-site/papers/2203-09250/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Biological intelligence is remarkable in its ability to produce complex behaviour in many diverse situations through data efficient, generalisable and transferable skill acquisition. It is believed that learning \"good\" sensory representations is important for enabling this, however there is little agreement as to what a good representation should look like. In this review article we are going to a",
+      "score": 0.034329,
+      "citations": 0
+    },
+    {
+      "id": "1906.09480",
+      "title": "A neurally plausible model learns successor representations in partially observable environments",
+      "url": "/research-forge-neuro-computation-site/papers/1906-09480/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Animals need to devise strategies to maximize returns while interacting with their environment based on incoming noisy sensory observations. Task-relevant states, such as the agent's location within an environment or the presence of a predator, are often not directly observable but must be inferred using available sensory information. Successor representations (SR) have been proposed as a middle-g",
+      "score": 0.033004,
+      "citations": 0
+    },
+    {
+      "id": "2111.08706",
+      "title": "How and When Random Feedback Works: A Case Study of Low-Rank Matrix Factorization",
+      "url": "/research-forge-neuro-computation-site/papers/2111-08706/",
+      "topics": [
+        "neuromorphic-hardware"
+      ],
+      "abstract": "The success of gradient descent in ML and especially for learning neural networks is remarkable and robust. In the context of how the brain learns, one aspect of gradient descent that appears biologically difficult to realize (if not implausible) is that its updates rely on feedback from later layers to earlier layers through the same connections. Such bidirected links are relatively few in brain ",
+      "score": 0.032483,
+      "citations": 0
+    },
+    {
+      "id": "1710.03070",
+      "title": "full-FORCE: A Target-Based Method for Training Recurrent Networks",
+      "url": "/research-forge-neuro-computation-site/papers/1710-03070/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Trained recurrent networks are powerful tools for modeling dynamic neural computations. We present a target-based method for modifying the full connectivity matrix of a recurrent network to train it to perform tasks involving temporally complex input/output transformations. The method introduces a second network during training to provide suitable \"target\" dynamics useful for performing the task. ",
+      "score": 0.031581,
+      "citations": 0
+    },
+    {
+      "id": "1912.13490",
+      "title": "A Neurocomputational Account of Flexible Goal-directed Cognition and Consciousness: The Goal-Aligning Representation Internal Manipulation Theory (GARIM)",
+      "url": "/research-forge-neuro-computation-site/papers/1912-13490/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Goal-directed manipulation of representations is a key element of human flexible behaviour, while consciousness is often related to several aspects of higher-order cognition and human flexibility. Currently these two phenomena are only partially integrated (e.g., see Neurorepresentationalism) and this (a) limits our understanding of neuro-computational processes that lead conscious states to produ",
+      "score": 0.031423,
+      "citations": 0
+    },
+    {
+      "id": "1906.02076",
+      "title": "On the use of Pairwise Distance Learning for Brain Signal Classification with Limited Observations",
+      "url": "/research-forge-neuro-computation-site/papers/1906-02076/",
+      "topics": [
+        "connectomics",
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "The increasing access to brain signal data using electroencephalography creates new opportunities to study electrophysiological brain activity and perform ambulatory diagnoses of neuronal diseases. This work proposes a pairwise distance learning approach for Schizophrenia classification relying on the spectral properties of the signal. Given the limited number of observations (i.e. the case and/or",
+      "score": 0.030357,
+      "citations": 0
+    },
+    {
+      "id": "2003.11640",
+      "title": "Transfer between long-term and short-term memory using Conceptors",
+      "url": "/research-forge-neuro-computation-site/papers/2003-11640/",
+      "topics": [
+        "computational-neuroscience",
+        "spiking-neural-networks"
+      ],
+      "abstract": "We introduce a recurrent neural network model of working memory combining short-term and long-term components. e short-term component is modelled using a gated reservoir model that is trained to hold a value from an input stream when a gate signal is on. e long-term component is modelled using conceptors in order to store inner temporal patterns (that corresponds to values). We combine these two c",
+      "score": 0.028934,
+      "citations": 0
+    },
+    {
+      "id": "1808.03958",
+      "title": "Neural System Identification with Spike-triggered Non-negative Matrix Factorization",
+      "url": "/research-forge-neuro-computation-site/papers/1808-03958/",
+      "topics": [
+        "neural-coding",
+        "eeg-fmri-analysis",
+        "computational-neuroscience"
+      ],
+      "abstract": "Neuronal circuits formed in the brain are complex with intricate connection patterns. Such complexity is also observed in the retina as a relatively simple neuronal circuit. A retinal ganglion cell receives excitatory inputs from neurons in previous layers as driving forces to fire spikes. Analytical methods are required that can decipher these components in a systematic manner. Recently a method ",
+      "score": 0.025815,
+      "citations": 0
+    },
+    {
+      "id": "1903.04377",
+      "title": "SleepNet: Automated Sleep Analysis via Dense Convolutional Neural Network Using Physiological Time Series",
+      "url": "/research-forge-neuro-computation-site/papers/1903-04377/",
+      "topics": [
+        "eeg-fmri-analysis",
+        "connectomics"
+      ],
+      "abstract": "In this work, a dense recurrent convolutional neural network (DRCNN) was constructed to detect sleep disorders including arousal, apnea and hypopnea using Polysomnography (PSG) measurement channels provided in the 2018 Physionet challenge database. Our model structure is composed of multiple dense convolutional units (DCU) followed by a bidirectional long-short term memory (LSTM) layer followed by",
+      "score": 0.021405,
+      "citations": 0
+    }
+  ],
+  "topics": [
+    {
+      "id": "spiking-neural-networks",
+      "name": "Spiking Neural Networks",
+      "url": "/research-forge-neuro-computation-site/topics/spiking-neural-networks/"
+    },
+    {
+      "id": "neuromorphic-hardware",
+      "name": "Neuromorphic Hardware",
+      "url": "/research-forge-neuro-computation-site/topics/neuromorphic-hardware/"
+    },
+    {
+      "id": "brain-computer-interfaces",
+      "name": "Brain-Computer Interfaces",
+      "url": "/research-forge-neuro-computation-site/topics/brain-computer-interfaces/"
+    },
+    {
+      "id": "computational-neuroscience",
+      "name": "Computational Neuroscience Models",
+      "url": "/research-forge-neuro-computation-site/topics/computational-neuroscience/"
+    },
+    {
+      "id": "neural-coding",
+      "name": "Neural Coding",
+      "url": "/research-forge-neuro-computation-site/topics/neural-coding/"
+    },
+    {
+      "id": "connectomics",
+      "name": "Connectomics",
+      "url": "/research-forge-neuro-computation-site/topics/connectomics/"
+    },
+    {
+      "id": "brain-inspired-ml",
+      "name": "Brain-Inspired ML",
+      "url": "/research-forge-neuro-computation-site/topics/brain-inspired-ml/"
+    },
+    {
+      "id": "eeg-fmri-analysis",
+      "name": "EEG/fMRI Analysis",
+      "url": "/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/"
+    },
+    {
+      "id": "learning-rules",
+      "name": "Learning Rules",
+      "url": "/research-forge-neuro-computation-site/topics/learning-rules/"
+    }
+  ],
+  "prototypes": [
+    {
+      "slug": "2607-27857",
+      "title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
+      "url": "/research-forge-neuro-computation-site/prototypes/2607-27857/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2001-01680",
+      "title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
+      "url": "/research-forge-neuro-computation-site/prototypes/2001-01680/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "1607-06563",
+      "title": "Leaky Integrate-and-Fire Neuron under Poisson Stimulation",
+      "url": "/research-forge-neuro-computation-site/prototypes/1607-06563/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2503-17111",
+      "title": "A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET",
+      "url": "/research-forge-neuro-computation-site/prototypes/2503-17111/",
+      "status": "not_attempted"
+    }
+  ]
+}

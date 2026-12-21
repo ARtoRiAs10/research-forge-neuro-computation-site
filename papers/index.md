@@ -1,0 +1,30 @@
+# Papers — Neuro-Computation
+
+- [EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits](/research-forge-neuro-computation-site/papers/2607-27857/index.md) — 2026-07-30 · 0 citations · score 0.169 · EEG/fMRI Analysis
+- [Can a Fruit Fly Learn Word Embeddings?](/research-forge-neuro-computation-site/papers/2101-06887/index.md) — 2021-01-18 · 0 citations · score 0.118 · Computational Neuroscience Models
+- [High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning](/research-forge-neuro-computation-site/papers/2001-01680/index.md) — 2019-12-02 · 0 citations · score 0.117 · Spiking Neural Networks
+- [EEG-MSAF: An Interpretable Microstate Framework uncovers Default-Mode Decoherence in Early Neurodegeneration](/research-forge-neuro-computation-site/papers/2509-02568/index.md) — 2025-08-18 · 0 citations · score 0.097 · EEG/fMRI Analysis
+- [Leaky Integrate-and-Fire Neuron under Poisson Stimulation](/research-forge-neuro-computation-site/papers/1607-06563/index.md) — 2016-07-22 · 0 citations · score 0.085 · Computational Neuroscience Models
+- [A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET](/research-forge-neuro-computation-site/papers/2503-17111/index.md) — 2025-03-21 · 0 citations · score 0.077 · Spiking Neural Networks
+- [Gradient Descent for Spiking Neural Networks](/research-forge-neuro-computation-site/papers/1706-04698/index.md) — 2017-06-14 · 0 citations · score 0.076 · Spiking Neural Networks
+- [Selectivity considered harmful: evaluating the causal impact of class selectivity in DNNs](/research-forge-neuro-computation-site/papers/2003-01262/index.md) — 2020-03-03 · 0 citations · score 0.074 · Neural Coding
+- [Hierarchical Associative Memory](/research-forge-neuro-computation-site/papers/2107-06446/index.md) — 2021-07-14 · 0 citations · score 0.069 · Computational Neuroscience Models
+- [A Stochastic Approach to STDP](/research-forge-neuro-computation-site/papers/1603-04080/index.md) — 2016-03-13 · 0 citations · score 0.068 · Learning Rules
+- [Advantages of biologically-inspired adaptive neural activation in RNNs during learning](/research-forge-neuro-computation-site/papers/2006-12253/index.md) — 2020-06-22 · 0 citations · score 0.068 · Neural Coding
+- [Training a Hidden Markov Model with a Bayesian Spiking Neural Network](/research-forge-neuro-computation-site/papers/1606-00825/index.md) — 2016-06-02 · 0 citations · score 0.067 · Spiking Neural Networks
+- [A biologically plausible neural network for Slow Feature Analysis](/research-forge-neuro-computation-site/papers/2010-12644/index.md) — 2020-10-23 · 0 citations · score 0.060 · Computational Neuroscience Models
+- [First-spike based visual categorization using reward-modulated STDP](/research-forge-neuro-computation-site/papers/1705-09132/index.md) — 2017-05-25 · 0 citations · score 0.054 · Learning Rules
+- [Learning with hidden variables](/research-forge-neuro-computation-site/papers/1506-00354/index.md) — 2015-06-01 · 0 citations · score 0.050 · Learning Rules
+- [Visualizing Representational Dynamics with Multidimensional Scaling Alignment](/research-forge-neuro-computation-site/papers/1906-09264/index.md) — 2019-06-21 · 0 citations · score 0.043 · Neural Coding
+- [Moment-generating function of output stream of leaky integrate-and-fire neuron](/research-forge-neuro-computation-site/papers/2012-01501/index.md) — 2020-12-02 · 0 citations · score 0.041 · Computational Neuroscience Models
+- [Robust volatility updates for Hierarchical Gaussian Filtering](/research-forge-neuro-computation-site/papers/2605-00966/index.md) — 2026-05-01 · 0 citations · score 0.038 · EEG/fMRI Analysis
+- [Relationship between manifold smoothness and adversarial vulnerability in deep learning with local errors](/research-forge-neuro-computation-site/papers/2007-02047/index.md) — 2020-07-04 · 0 citations · score 0.037 · Neural Coding
+- [Symmetry-Based Representations for Artificial and Biological General Intelligence](/research-forge-neuro-computation-site/papers/2203-09250/index.md) — 2022-03-17 · 0 citations · score 0.034 · EEG/fMRI Analysis
+- [A neurally plausible model learns successor representations in partially observable environments](/research-forge-neuro-computation-site/papers/1906-09480/index.md) — 2019-06-22 · 0 citations · score 0.033 · Computational Neuroscience Models
+- [How and When Random Feedback Works: A Case Study of Low-Rank Matrix Factorization](/research-forge-neuro-computation-site/papers/2111-08706/index.md) — 2021-11-17 · 0 citations · score 0.032 · Neuromorphic Hardware
+- [full-FORCE: A Target-Based Method for Training Recurrent Networks](/research-forge-neuro-computation-site/papers/1710-03070/index.md) — 2017-10-09 · 0 citations · score 0.032 · Computational Neuroscience Models
+- [A Neurocomputational Account of Flexible Goal-directed Cognition and Consciousness: The Goal-Aligning Representation Internal Manipulation Theory (GARIM)](/research-forge-neuro-computation-site/papers/1912-13490/index.md) — 2019-12-31 · 0 citations · score 0.031 · Computational Neuroscience Models
+- [On the use of Pairwise Distance Learning for Brain Signal Classification with Limited Observations](/research-forge-neuro-computation-site/papers/1906-02076/index.md) — 2019-06-05 · 0 citations · score 0.030 · Connectomics
+- [Transfer between long-term and short-term memory using Conceptors](/research-forge-neuro-computation-site/papers/2003-11640/index.md) — 2020-03-11 · 0 citations · score 0.029 · Computational Neuroscience Models
+- [Neural System Identification with Spike-triggered Non-negative Matrix Factorization](/research-forge-neuro-computation-site/papers/1808-03958/index.md) — 2018-08-12 · 0 citations · score 0.026 · Neural Coding
+- [SleepNet: Automated Sleep Analysis via Dense Convolutional Neural Network Using Physiological Time Series](/research-forge-neuro-computation-site/papers/1903-04377/index.md) — 2019-03-11 · 0 citations · score 0.021 · EEG/fMRI Analysis

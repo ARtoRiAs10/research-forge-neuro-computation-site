@@ -1,0 +1,26 @@
+{
+  "name": "Research Forge — Neuro-Computation",
+  "domain": "neuro-computation",
+  "description": "Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.",
+  "updated": "2026-12-21",
+  "build": "2026-12-21T10:36:19.564796+00:00",
+  "counts": {
+    "papers": 28,
+    "topics": 9,
+    "prototypes": 4,
+    "issues": 1,
+    "repos": 1
+  },
+  "endpoints": {
+    "papers": "/research-forge-neuro-computation-site/api/v1/papers.json",
+    "topics": "/research-forge-neuro-computation-site/api/v1/topics.json",
+    "prototypes": "/research-forge-neuro-computation-site/api/v1/prototypes.json",
+    "issues": "/research-forge-neuro-computation-site/api/v1/issues.json",
+    "search": "/research-forge-neuro-computation-site/api/v1/search.json",
+    "library": "/research-forge-neuro-computation-site/api/v1/library.json"
+  },
+  "llms": "/research-forge-neuro-computation-site/llms.txt",
+  "rss": "/research-forge-neuro-computation-site/feed.xml",
+  "sitemap": "/research-forge-neuro-computation-site/sitemap.xml",
+  "markdown_convention": "Append index.md to any page route for the Markdown twin."
+}

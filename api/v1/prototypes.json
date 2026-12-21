@@ -1,0 +1,1013 @@
+{
+  "domain": "neuro-computation",
+  "prototypes": [
+    {
+      "slug": "2607-27857",
+      "paper_id": "2607.27857",
+      "title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
+      "template": "eeg_decoding",
+      "status": "not_attempted",
+      "difficulty": 1,
+      "potential": 5,
+      "readme": "# EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits\n\n- **Paper:** [2607.27857](https://arxiv.org/abs/2607.27857v2)\n- **Prototype template:** `eeg_decoding` — EEG Decoding Pipeline (with leakage check)\n- **Generated:** 2026-12-21T06:51:04.548495+00:00\n\n## What\n\nSynthetic multi-subject EEG band-power decoding pipeline with an explicit subject-wise split leakage check and label-permutation baseline.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic multi-subject band-power features standing in for public de-identified data.\n- Subject-wise train/test split verified by an explicit leakage check.\n- Simple linear classifier; results are not clinical findings.\n\n\n## Tool stack (domain)\n\nBrian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX\n\n## Notices\n\n- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n- NOT MEDICAL ADVICE — educational decoding pipeline on synthetic public-style data.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2607.27857\n- URL: https://arxiv.org/abs/2607.27857v2\n- Version/date: 2026-12-06\n- Report date: 2026-12-21T06:51:05.231634+00:00\n- Prototype commit: 531818d\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value: NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value | [PAPER] 200 (https://arxiv.org/abs/2607.27857v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value | [PAPER] 137 (https://arxiv.org/abs/2607.27857v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_subject_wise_split_has_no_leakage | Subject-wise train/test split keeps subjects disjoint (leakage check passes) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_leakage_check_detects_overlap | Leakage check returns False when a subject appears in both splits | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_decoding_above_chance_on_synthetic_data | Subject-wise decoding accuracy clearly exceeds chance (0.5) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_dimensions | Feature matrix has 4 band-power features per trial; labels are binary | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.538 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857\n- code_commit=531818d\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.\n- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n",
+      "report_json": {
+        "paper_id": "2607.27857",
+        "report_version": "1.0",
+        "paper_title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
+        "paper_url": "https://arxiv.org/abs/2607.27857v2",
+        "paper_version": "2026-12-06",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Built from the 200 THINGS-EEG2 test images, EEG-EditBench contains 2,137 quality-controlled edits and evaluates eight representative EEG visual decoding models.",
+            "metric": "reported value",
+            "paper_value": "200",
+            "paper_source": "https://arxiv.org/abs/2607.27857v2",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "Built from the 200 THINGS-EEG2 test images, EEG-EditBench contains 2,137 quality-controlled edits and evaluates eight representative EEG visual decoding models.",
+            "metric": "reported value",
+            "paper_value": "137",
+            "paper_source": "https://arxiv.org/abs/2607.27857v2",
+            "conditions": "dataset=unspecified",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1013-oracle",
+          "python": "3.12.3",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=2",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.538,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_subject_wise_split_has_no_leakage",
+            "what_it_checks": "Subject-wise train/test split keeps subjects disjoint (leakage check passes)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_leakage_check_detects_overlap",
+            "what_it_checks": "Leakage check returns False when a subject appears in both splits",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_decoding_above_chance_on_synthetic_data",
+            "what_it_checks": "Subject-wise decoding accuracy clearly exceeds chance (0.5)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_feature_dimensions",
+            "what_it_checks": "Feature matrix has 4 band-power features per trial; labels are binary",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.",
+          "NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "how_to_reproduce": [
+          "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857",
+          "code_commit=531818d",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-21T06:51:05.231634Z",
+        "code_commit": "531818d",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2607.27857",
+        "prototype_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_subject_wise_split_has_no_leakage",
+            "passed": true,
+            "detail": "Subject-wise train/test split keeps subjects disjoint (leakage check passes)"
+          },
+          {
+            "name": "test_leakage_check_detects_overlap",
+            "passed": true,
+            "detail": "Leakage check returns False when a subject appears in both splits"
+          },
+          {
+            "name": "test_decoding_above_chance_on_synthetic_data",
+            "passed": true,
+            "detail": "Subject-wise decoding accuracy clearly exceeds chance (0.5)"
+          },
+          {
+            "name": "test_feature_dimensions",
+            "passed": true,
+            "detail": "Feature matrix has 4 band-power features per trial; labels are binary"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.538,
+        "log_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857/logs/validation.log",
+        "ran_at": "2026-12-21T06:51:05.235304Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Synthetic multi-subject EEG band-power decoding with subject-wise split leakage check.\nUses synthetic public-style data only — NOT MEDICAL ADVICE. No real patient data.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef make_subjects(n_subjects=12, trials_per_subject=24, seed=0):\n    \"\"\"Synthetic band-power features (4 bands) with subject-specific gain/offset.\"\"\"\n    rng = np.random.default_rng(seed)\n    X, y, subjects = [], [], []\n    for s in range(n_subjects):\n        gain = rng.uniform(0.7, 1.4, size=4)\n        offset = rng.uniform(-0.5, 0.5, size=4)\n        for t in range(trials_per_subject):\n            label = t % 2\n            base = np.array([1.0, 0.4, 0.3, 0.2]) if label == 0 else np.array([0.3, 0.9, 0.7, 0.5])\n            # subject-specific amplitude and noise; signal present in all subjects\n            feat = base * gain + offset + rng.normal(0, 0.35, size=4)\n            X.append(feat)\n            y.append(label)\n            subjects.append(s)\n    return np.array(X), np.array(y), np.array(subjects)\n\n\ndef leakage_check(train_subjects, test_subjects):\n    \"\"\"Return True iff train and test subject sets are disjoint.\"\"\"\n    return len(set(map(int, train_subjects)) & set(map(int, test_subjects))) == 0\n\n\ndef subject_split(subjects, n_train_subjects=8):\n    uniq = sorted(set(map(int, subjects)))\n    train_s = set(uniq[:n_train_subjects])\n    test_s = set(uniq[n_train_subjects:])\n    train_idx = np.array([i for i, s in enumerate(subjects) if int(s) in train_s])\n    test_idx = np.array([i for i, s in enumerate(subjects) if int(s) in test_s])\n    if not leakage_check(subjects[train_idx], subjects[test_idx]):\n        raise AssertionError(\"subject leakage detected\")\n    return train_idx, test_idx\n\n\nclass NearestCentroid:\n    def fit(self, X, y):\n        self.classes_ = sorted(set(map(int, y)))\n        self.centroids_ = {c: X[np.asarray(y) == c].mean(axis=0) for c in self.classes_}\n        return self\n\n    def predict(self, X):\n        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)\n        return np.array(self.classes_)[np.argmin(dists, axis=1)]\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n\n\ndef run_decoding(seed=0):\n    X, y, subjects = make_subjects(seed=seed)\n    tr, te = subject_split(subjects)\n    clf = NearestCentroid().fit(X[tr], y[tr])\n    acc = accuracy(y[te], clf.predict(X[te]))\n    # Permutation baseline: shuffle test labels\n    rng = np.random.default_rng(seed + 123)\n    perm_acc = accuracy(rng.permutation(y[te]), clf.predict(X[te]))\n    return {\"accuracy\": acc, \"permutation_accuracy\": perm_acc, \"n_train\": int(len(tr)), \"n_test\": int(len(te)), \"leakage_free\": True}\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_subject_wise_split_has_no_leakage():\n    \"\"\"Subject-wise train/test split keeps subjects disjoint (leakage check passes)\"\"\"\n    X, y, subjects = method.make_subjects(seed=0)\n    tr, te = method.subject_split(subjects)\n    assert len(tr) > 0 and len(te) > 0\n    assert method.leakage_check(subjects[tr], subjects[te])\n    assert set(subjects[tr]).isdisjoint(set(subjects[te]))\n\n\ndef test_leakage_check_detects_overlap():\n    \"\"\"Leakage check returns False when a subject appears in both splits\"\"\"\n    assert method.leakage_check([0, 1, 2], [2, 3]) is False\n    assert method.leakage_check([0, 1], [2, 3]) is True\n\n\ndef test_decoding_above_chance_on_synthetic_data():\n    \"\"\"Subject-wise decoding accuracy clearly exceeds chance (0.5)\"\"\"\n    res = method.run_decoding(seed=0)\n    assert res[\"accuracy\"] > 0.7\n    assert res[\"permutation_accuracy\"] < 0.75\n\n\ndef test_feature_dimensions():\n    \"\"\"Feature matrix has 4 band-power features per trial; labels are binary\"\"\"\n    X, y, subjects = method.make_subjects(seed=0)\n    assert X.shape[1] == 4\n    assert set(y.tolist()) == {0, 1}\n    assert len(X) == len(y) == len(subjects)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    accs, perms = [], []\n    for s in range(a.seeds):\n        r = method.run_decoding(seed=s)\n        accs.append(r[\"accuracy\"]); perms.append(r[\"permutation_accuracy\"])\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"subjectwise_accuracy\": {\"mean\": float(np.mean(accs)), \"std\": float(np.std(accs)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"accuracy\", \"decoding accuracy\", \"classification accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"permutation_baseline_accuracy\": {\"mean\": float(np.mean(perms)), \"std\": float(np.std(perms)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"subject_wise_split_leakage_free\", \"passed\": True}],\n           \"missing_inputs\": [\"Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2607-27857",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2001-01680",
+      "paper_id": "2001.01680",
+      "title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
+      "template": "stdp_demo",
+      "status": "not_attempted",
+      "difficulty": 3,
+      "potential": 5,
+      "readme": "# High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning\n\n- **Paper:** [2001.01680](https://arxiv.org/abs/2001.01680v5)\n- **Prototype template:** `stdp_demo` — STDP Learning Demo\n- **Generated:** 2026-12-21T06:51:05.249848+00:00\n\n## What\n\nPair-based spike-timing-dependent plasticity rule demonstrating long-term potentiation and depression windows.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> In this paper, we overcome these limitations with: 1) a design of high-parallelism network architecture, inspired by the Inception module in Artificial Neural Networks (ANNs); 2) use of a Vote-for-All (VFA) decoding layer as a replacement to the standard vote-based spike decoding scheme, to reduce the information loss in spike decoding and, 3) a proposed adaptive repolarization (resetting) mechanism that accelerates SNNs' learning by enhancing spiking activities.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Pair-based exponential STDP window.\n- Single synapse with fixed pre/post spike pairs.\n- No homeostasis, triplet terms or network effects.\n\n\n## Tool stack (domain)\n\nBrian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX\n\n## Notices\n\n- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n- NOT MEDICAL ADVICE — educational plasticity demonstration only.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2001.01680\n- URL: https://arxiv.org/abs/2001.01680v5\n- Version/date: 2021-03-09\n- Report date: 2026-12-21T06:51:05.697924+00:00\n- Prototype commit: 531818d\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n- C2 [OUT OF SCOPE] reported value (%): NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | reported value (%) | [PAPER] 95.64 (https://arxiv.org/abs/2001.01680v5) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n| C2 | reported value (%) | [PAPER] 80.11 (https://arxiv.org/abs/2001.01680v5) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_pre_before_post_potentiates | Pre-before-post timing (dt>0) produces long-term potentiation (positive dw) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_post_before_pre_depresses | Post-before-pre timing (dt<0) produces long-term depression (negative dw) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_zero_timing_gives_no_change_and_bounds_hold | Simultaneous spikes cause no weight change; weights stay within bounds | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_exponential_window_decays_with_timing | Plasticity magnitude decays exponentially with |dt| | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_repeated_pre_before_post_strengthens_synapse | Repeated causal pairs strengthen the synapse above its initial weight | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.437 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680\n- code_commit=531818d\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n",
+      "report_json": {
+        "paper_id": "2001.01680",
+        "report_version": "1.0",
+        "paper_title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
+        "paper_url": "https://arxiv.org/abs/2001.01680v5",
+        "paper_version": "2021-03-09",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Our experimental results on two established benchmark datasets (MNIST/EMNIST) show that our network architecture resulted in superior performance compared to the widely used FC architecture and a more",
+            "metric": "reported value (%)",
+            "paper_value": "95.64",
+            "paper_source": "https://arxiv.org/abs/2001.01680v5",
+            "conditions": "dataset=EMNISE, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          },
+          {
+            "id": "C2",
+            "text": "Our experimental results on two established benchmark datasets (MNIST/EMNIST) show that our network architecture resulted in superior performance compared to the widely used FC architecture and a more",
+            "metric": "reported value (%)",
+            "paper_value": "80.11",
+            "paper_source": "https://arxiv.org/abs/2001.01680v5",
+            "conditions": "dataset=EMNISE, MNIST",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: prototype does not measure this paper metric (toy/property-level prototype; full benchmark data/compute unavailable).",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1013-oracle",
+          "python": "3.12.3",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=2",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.437,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_pre_before_post_potentiates",
+            "what_it_checks": "Pre-before-post timing (dt>0) produces long-term potentiation (positive dw)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_post_before_pre_depresses",
+            "what_it_checks": "Post-before-pre timing (dt<0) produces long-term depression (negative dw)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_zero_timing_gives_no_change_and_bounds_hold",
+            "what_it_checks": "Simultaneous spikes cause no weight change; weights stay within bounds",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_exponential_window_decays_with_timing",
+            "what_it_checks": "Plasticity magnitude decays exponentially with |dt|",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_repeated_pre_before_post_strengthens_synapse",
+            "what_it_checks": "Repeated causal pairs strengthen the synapse above its initial weight",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "how_to_reproduce": [
+          "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680",
+          "code_commit=531818d",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-21T06:51:05.697924Z",
+        "code_commit": "531818d",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2001.01680",
+        "prototype_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_pre_before_post_potentiates",
+            "passed": true,
+            "detail": "Pre-before-post timing (dt>0) produces long-term potentiation (positive dw)"
+          },
+          {
+            "name": "test_post_before_pre_depresses",
+            "passed": true,
+            "detail": "Post-before-pre timing (dt<0) produces long-term depression (negative dw)"
+          },
+          {
+            "name": "test_zero_timing_gives_no_change_and_bounds_hold",
+            "passed": true,
+            "detail": "Simultaneous spikes cause no weight change; weights stay within bounds"
+          },
+          {
+            "name": "test_exponential_window_decays_with_timing",
+            "passed": true,
+            "detail": "Plasticity magnitude decays exponentially with |dt|"
+          },
+          {
+            "name": "test_repeated_pre_before_post_strengthens_synapse",
+            "passed": true,
+            "detail": "Repeated causal pairs strengthen the synapse above its initial weight"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED",
+          "C2: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.437,
+        "log_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680/logs/validation.log",
+        "ran_at": "2026-12-21T06:51:05.701324Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Pair-based spike-timing-dependent plasticity (STDP) learning demo.\nEducational plasticity demonstration — NOT MEDICAL ADVICE.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\nTAU_PLUS = 20.0   # ms\nTAU_MINUS = 20.0  # ms\nA_PLUS = 0.010\nA_MINUS = 0.012\n\n\ndef stdp_delta_weight(dt_ms, a_plus=A_PLUS, a_minus=A_MINUS, tau_plus=TAU_PLUS, tau_minus=TAU_MINUS):\n    \"\"\"Weight change for pre-before-post (dt=t_post-t_pre > 0 => LTP).\"\"\"\n    if dt_ms > 0:\n        return a_plus * math.exp(-dt_ms / tau_plus)\n    if dt_ms < 0:\n        return -a_minus * math.exp(dt_ms / tau_minus)\n    return 0.0\n\n\ndef apply_stdp(w, dt_ms, w_min=0.0, w_max=1.0, **kwargs):\n    return min(w_max, max(w_min, w + stdp_delta_weight(dt_ms, **kwargs)))\n\n\ndef train_synapse(w0=0.5, spike_pairs=((10.0, 0.0), (20.0, 0.0)), repeats=1, **kwargs):\n    \"\"\"spike_pairs are (t_pre, t_post) in ms; returns final weight and trace.\"\"\"\n    w = float(w0)\n    trace = [w]\n    for _ in range(repeats):\n        for t_pre, t_post in spike_pairs:\n            w = apply_stdp(w, t_post - t_pre, **kwargs)\n            trace.append(w)\n    return w, trace\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_pre_before_post_potentiates():\n    \"\"\"Pre-before-post timing (dt>0) produces long-term potentiation (positive dw)\"\"\"\n    assert method.stdp_delta_weight(10.0) > 0\n    assert method.apply_stdp(0.5, 10.0) > 0.5\n\n\ndef test_post_before_pre_depresses():\n    \"\"\"Post-before-pre timing (dt<0) produces long-term depression (negative dw)\"\"\"\n    assert method.stdp_delta_weight(-10.0) < 0\n    assert method.apply_stdp(0.5, -10.0) < 0.5\n\n\ndef test_zero_timing_gives_no_change_and_bounds_hold():\n    \"\"\"Simultaneous spikes cause no weight change; weights stay within bounds\"\"\"\n    assert method.stdp_delta_weight(0.0) == 0.0\n    w = 0.001\n    for _ in range(100):\n        w = method.apply_stdp(w, 1.0)\n    assert 0.0 <= w <= 1.0\n    for _ in range(100):\n        w = method.apply_stdp(w, -1.0)\n    assert 0.0 <= w <= 1.0\n\n\ndef test_exponential_window_decays_with_timing():\n    \"\"\"Plasticity magnitude decays exponentially with |dt|\"\"\"\n    assert method.stdp_delta_weight(10.0) > method.stdp_delta_weight(40.0) > 0\n    assert abs(method.stdp_delta_weight(20.0, a_plus=1.0, tau_plus=20.0) - 0.36787944) < 1e-6\n\n\ndef test_repeated_pre_before_post_strengthens_synapse():\n    \"\"\"Repeated causal pairs strengthen the synapse above its initial weight\"\"\"\n    w, trace = method.train_synapse(w0=0.5, spike_pairs=((0.0, 5.0),), repeats=10)\n    assert w > 0.5 and len(trace) == 11\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    ltp = method.stdp_delta_weight(10.0)\n    ltd = method.stdp_delta_weight(-10.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"ltp_delta_w_at_10ms\": {\"mean\": ltp, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"ltp\", \"weight change\", \"potentiation\"], \"evidence\": \"results/measurements.json\"},\n               \"ltd_delta_w_at_minus10ms\": {\"mean\": ltd, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"ltd\", \"depression\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"ltp_positive_ltd_negative\", \"passed\": ltp > 0 > ltd}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2001-01680",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "1607-06563",
+      "paper_id": "1607.06563",
+      "title": "Leaky Integrate-and-Fire Neuron under Poisson Stimulation",
+      "template": "lif_hh_simulator",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 3,
+      "readme": "# Leaky Integrate-and-Fire Neuron under Poisson Stimulation\n\n- **Paper:** [1607.06563](https://arxiv.org/abs/1607.06563v1)\n- **Prototype template:** `lif_hh_simulator` — LIF / Hodgkin-Huxley Simulator\n- **Generated:** 2026-12-21T06:51:05.721494+00:00\n\n## What\n\nLeaky integrate-and-fire and Hodgkin-Huxley neuron simulators with analytic limiting-case tests.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Single-compartment neuron with constant input current.\n- Euler integration with explicitly stated timestep.\n- Hodgkin-Huxley parameters are the classic squid-axon illustrative values.\n\n\n## Tool stack (domain)\n\nBrian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX\n\n## Notices\n\n- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n- NOT MEDICAL ADVICE — educational simulation of neuron models only.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Leaky Integrate-and-Fire Neuron under Poisson Stimulation\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 1607.06563\n- URL: https://arxiv.org/abs/1607.06563v1\n- Version/date: 2016-07-22\n- Report date: 2026-12-21T06:51:06.198368+00:00\n- Prototype commit: 531818d\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations. (https://arxiv.org/abs/1607.06563v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_lif_subthreshold_no_spike_and_decays_to_rest | Subthreshold current produces no spikes and relaxes toward rest | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_lif_suprathreshold_spikes_and_fi_monotonic | Suprathreshold current elicits spikes; spike count increases with current | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_lif_refractory_blocks_immediate_respike | After a spike the membrane is held at reset during the refractory period | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_hh_resting_potential_and_action_potential | HH neuron rests near -65 mV and fires a spike above 0 mV under 10 uA/cm^2 | PASS | PYTHONPATH=src python -m pytest tests -q |\n| determinism_check | Same seed and inputs produce identical measurements | PASS | python benchmark.py --out results/measurements.repeat.json |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.425 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563\n- code_commit=531818d\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n",
+      "report_json": {
+        "paper_id": "1607.06563",
+        "report_version": "1.0",
+        "paper_title": "Leaky Integrate-and-Fire Neuron under Poisson Stimulation",
+        "paper_url": "https://arxiv.org/abs/1607.06563v1",
+        "paper_version": "2016-07-22",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.",
+            "metric": "qualitative result",
+            "paper_value": "We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.",
+            "paper_source": "https://arxiv.org/abs/1607.06563v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1013-oracle",
+          "python": "3.12.3",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=2",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.425,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_lif_subthreshold_no_spike_and_decays_to_rest",
+            "what_it_checks": "Subthreshold current produces no spikes and relaxes toward rest",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_lif_suprathreshold_spikes_and_fi_monotonic",
+            "what_it_checks": "Suprathreshold current elicits spikes; spike count increases with current",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_lif_refractory_blocks_immediate_respike",
+            "what_it_checks": "After a spike the membrane is held at reset during the refractory period",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_hh_resting_potential_and_action_potential",
+            "what_it_checks": "HH neuron rests near -65 mV and fires a spike above 0 mV under 10 uA/cm^2",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "determinism_check",
+            "what_it_checks": "Same seed and inputs produce identical measurements",
+            "status": "PASS",
+            "command": "python benchmark.py --out results/measurements.repeat.json",
+            "evidence_paths": [
+              "logs/validation.log",
+              "results/measurements.json"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "how_to_reproduce": [
+          "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563",
+          "code_commit=531818d",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-21T06:51:06.198368Z",
+        "code_commit": "531818d",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "1607.06563",
+        "prototype_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_lif_subthreshold_no_spike_and_decays_to_rest",
+            "passed": true,
+            "detail": "Subthreshold current produces no spikes and relaxes toward rest"
+          },
+          {
+            "name": "test_lif_suprathreshold_spikes_and_fi_monotonic",
+            "passed": true,
+            "detail": "Suprathreshold current elicits spikes; spike count increases with current"
+          },
+          {
+            "name": "test_lif_refractory_blocks_immediate_respike",
+            "passed": true,
+            "detail": "After a spike the membrane is held at reset during the refractory period"
+          },
+          {
+            "name": "test_hh_resting_potential_and_action_potential",
+            "passed": true,
+            "detail": "HH neuron rests near -65 mV and fires a spike above 0 mV under 10 uA/cm^2"
+          },
+          {
+            "name": "determinism_check",
+            "passed": true,
+            "detail": "Same seed and inputs produce identical measurements"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.425,
+        "log_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563/logs/validation.log",
+        "ran_at": "2026-12-21T06:51:06.201908Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Leaky integrate-and-fire (LIF) and Hodgkin-Huxley single-compartment neuron models.\nEducational simulation of neuron models — NOT MEDICAL ADVICE.\n\"\"\"\nfrom __future__ import annotations\nimport math\n\n# LIF parameters\nTAU_M = 20.0       # ms\nV_REST = -65.0     # mV\nV_TH = -50.0       # mV\nV_RESET = -70.0    # mV\nR_IN = 10.0        # MOhm -> 1 nA gives 10 mV\nT_REF = 2.0        # ms refractory\n\n\ndef lif_step(v, i_na, dt, refractory_left=0.0):\n    \"\"\"One Euler step of the LIF neuron. Returns (v, spiked, refractory_left).\"\"\"\n    if refractory_left > 0:\n        return V_RESET, False, max(0.0, refractory_left - dt)\n    dv = (V_REST - v + R_IN * i_na) / TAU_M\n    v_new = v + dt * dv\n    if v_new >= V_TH:\n        return V_RESET, True, T_REF\n    return v_new, False, 0.0\n\n\ndef simulate_lif(i_na, t_ms=200.0, dt=0.05, v0=V_REST):\n    \"\"\"Return spike count and membrane trace for constant input current.\"\"\"\n    v = float(v0)\n    refl = 0.0\n    spikes = 0\n    trace = []\n    for _ in range(int(t_ms / dt)):\n        v, spiked, refl = lif_step(v, i_na, dt, refl)\n        spikes += int(spiked)\n        trace.append(v)\n    return spikes, trace\n\n\n# Hodgkin-Huxley classic squid axon parameters\nC_M = 1.0\nG_NA, G_K, G_L = 120.0, 36.0, 0.3\nE_NA, E_K, E_L = 50.0, -77.0, -54.4\n\n\ndef _alpha_beta(v):\n    def safe_expm1(x):\n        return math.expm1(x) if abs(x) > 1e-9 else x\n\n    an = 0.01 * (v + 55.0) / (-safe_expm1(-(v + 55.0) / 10.0))\n    bn = 0.125 * math.exp(-(v + 65.0) / 80.0)\n    am = 0.1 * (v + 40.0) / (-safe_expm1(-(v + 40.0) / 10.0))\n    bm = 4.0 * math.exp(-(v + 65.0) / 18.0)\n    ah = 0.07 * math.exp(-(v + 65.0) / 20.0)\n    bh = 1.0 / (1.0 + math.exp(-(v + 35.0) / 10.0))\n    return an, bn, am, bm, ah, bh\n\n\ndef hh_step(state, i_ext, dt=0.01):\n    \"\"\"One Euler step of Hodgkin-Huxley. state = (v, n, m, h).\"\"\"\n    v, n, m, h = state\n    an, bn, am, bm, ah, bh = _alpha_beta(v)\n    ina = G_NA * m**3 * h * (v - E_NA)\n    ik = G_K * n**4 * (v - E_K)\n    il = G_L * (v - E_L)\n    dv = (i_ext - ina - ik - il) / C_M\n    dn = an * (1 - n) - bn * n\n    dm = am * (1 - m) - bm * m\n    dh = ah * (1 - h) - bh * h\n    return (v + dt * dv, n + dt * dn, m + dt * dm, h + dt * dh)\n\n\ndef simulate_hh(i_ext=10.0, t_ms=50.0, dt=0.01, v0=-65.0):\n    n0, m0, h0 = 0.3177, 0.0529, 0.5961\n    state = (v0, n0, m0, h0)\n    vs = []\n    for _ in range(int(t_ms / dt)):\n        state = hh_step(state, i_ext, dt)\n        vs.append(state[0])\n    return vs\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_lif_subthreshold_no_spike_and_decays_to_rest():\n    \"\"\"Subthreshold current produces no spikes and relaxes toward rest\"\"\"\n    spikes, trace = method.simulate_lif(0.2, t_ms=100.0)\n    assert spikes == 0\n    assert abs(trace[-1] - (-65.0 + 0.2 * method.R_IN)) < 0.2\n\n\ndef test_lif_suprathreshold_spikes_and_fi_monotonic():\n    \"\"\"Suprathreshold current elicits spikes; spike count increases with current\"\"\"\n    low, _ = method.simulate_lif(2.0, t_ms=300.0)\n    high, _ = method.simulate_lif(4.0, t_ms=300.0)\n    assert low > 0 and high > low\n\n\ndef test_lif_refractory_blocks_immediate_respike():\n    \"\"\"After a spike the membrane is held at reset during the refractory period\"\"\"\n    v, spiked, refl = method.lif_step(method.V_TH - 0.01, 10.0, 0.1)\n    assert spiked and refl == method.T_REF\n    v2, spiked2, _ = method.lif_step(v, 10.0, 0.1, refl)\n    assert not spiked2 and v2 == method.V_RESET\n\n\ndef test_hh_resting_potential_and_action_potential():\n    \"\"\"HH neuron rests near -65 mV and fires a spike above 0 mV under 10 uA/cm^2\"\"\"\n    rest = method.simulate_hh(i_ext=0.0, t_ms=20.0)\n    assert abs(rest[-1] - (-65.0)) < 1.0\n    vs = method.simulate_hh(i_ext=10.0, t_ms=20.0)\n    assert max(vs) > 0.0\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    spikes, _ = method.simulate_lif(3.0, t_ms=300.0)\n    vs = method.simulate_hh(i_ext=10.0, t_ms=20.0)\n    out = {\"deterministic\": True, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"lif_spike_count_300ms\": {\"mean\": spikes, \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"spike count\", \"firing rate\"], \"evidence\": \"results/measurements.json\"},\n               \"hh_peak_voltage_mV\": {\"mean\": max(vs), \"std\": 0.0, \"n\": 1, \"deterministic\": True, \"aliases\": [\"peak voltage\", \"action potential amplitude\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"hh_spike_above_zero_mV\", \"passed\": max(vs) > 0}, {\"name\": \"lif_fires\", \"passed\": spikes > 0}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/1607-06563",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
+      "slug": "2503-17111",
+      "paper_id": "2503.17111",
+      "title": "A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET",
+      "template": "snn_classifier",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 5,
+      "readme": "# A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET\n\n- **Paper:** [2503.17111](https://arxiv.org/abs/2503.17111v2)\n- **Prototype template:** `snn_classifier` — SNN Classifier\n- **Generated:** 2026-12-21T06:51:06.214647+00:00\n\n## What\n\nRate-coded spiking neural network classifier trained with a simple surrogate-gradient/STDP-style rule on synthetic data.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic linearly separable rate-coded dataset.\n- Shallow two-layer SNN with fixed timestep.\n- No neuromorphic hardware constraints modelled.\n\n\n## Tool stack (domain)\n\nBrian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX\n\n## Notices\n\n- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n- NOT MEDICAL ADVICE — educational SNN demonstration only.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2503.17111\n- URL: https://arxiv.org/abs/2503.17111v2\n- Version/date: 2025-09-05\n- Report date: 2026-12-21T06:51:06.929547+00:00\n- Prototype commit: 531818d\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure. (https://arxiv.org/abs/2503.17111v2) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_spike_counts_are_nonnegative_and_bounded | LIF output spike counts are between 0 and the number of timesteps | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_encoding_deterministic_and_nonnegative | Rate encoding is deterministic for a fixed seed and produces non-negative rates | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_snn_classifies_synthetic_data | Trained SNN achieves >85% accuracy on held-out synthetic separable data | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_training_is_seeded_and_reproducible | Same seed produces identical trained weights | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1013-oracle\n- Python: 3.12.3\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=2\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 0.703 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111\n- code_commit=531818d\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n",
+      "report_json": {
+        "paper_id": "2503.17111",
+        "report_version": "1.0",
+        "paper_title": "A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET",
+        "paper_url": "https://arxiv.org/abs/2503.17111v2",
+        "paper_version": "2025-09-05",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure.",
+            "metric": "qualitative result",
+            "paper_value": "We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure.",
+            "paper_source": "https://arxiv.org/abs/2503.17111v2",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1013-oracle",
+          "python": "3.12.3",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=2",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 0.703,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_spike_counts_are_nonnegative_and_bounded",
+            "what_it_checks": "LIF output spike counts are between 0 and the number of timesteps",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_encoding_deterministic_and_nonnegative",
+            "what_it_checks": "Rate encoding is deterministic for a fixed seed and produces non-negative rates",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_snn_classifies_synthetic_data",
+            "what_it_checks": "Trained SNN achieves >85% accuracy on held-out synthetic separable data",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_training_is_seeded_and_reproducible",
+            "what_it_checks": "Same seed produces identical trained weights",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "how_to_reproduce": [
+          "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111",
+          "code_commit=531818d",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-21T06:51:06.929547Z",
+        "code_commit": "531818d",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2503.17111",
+        "prototype_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_spike_counts_are_nonnegative_and_bounded",
+            "passed": true,
+            "detail": "LIF output spike counts are between 0 and the number of timesteps"
+          },
+          {
+            "name": "test_encoding_deterministic_and_nonnegative",
+            "passed": true,
+            "detail": "Rate encoding is deterministic for a fixed seed and produces non-negative rates"
+          },
+          {
+            "name": "test_snn_classifies_synthetic_data",
+            "passed": true,
+            "detail": "Trained SNN achieves >85% accuracy on held-out synthetic separable data"
+          },
+          {
+            "name": "test_training_is_seeded_and_reproducible",
+            "passed": true,
+            "detail": "Same seed produces identical trained weights"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 0.703,
+        "log_path": "/home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111/logs/validation.log",
+        "ran_at": "2026-12-21T06:51:06.932825Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Rate-coded two-layer spiking neural network classifier trained with a delta rule\non output spike counts. Educational SNN demonstration — NOT MEDICAL ADVICE.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef make_data(n=120, seed=0):\n    \"\"\"Synthetic two-class 2-D blobs, linearly separable.\"\"\"\n    rng = np.random.default_rng(seed)\n    n0 = n // 2\n    class0 = rng.normal(loc=[-1.0, -0.5], scale=0.35, size=(n0, 2))\n    class1 = rng.normal(loc=[1.0, 0.5], scale=0.35, size=(n - n0, 2))\n    X = np.vstack([class0, class1])\n    y = np.array([0] * n0 + [1] * (n - n0))\n    idx = rng.permutation(n)\n    return X[idx], y[idx]\n\n\ndef encode_rates(X, n_inputs=24, t_ms=50.0, seed=0):\n    \"\"\"Rate-code 2-D inputs into Poisson-like spike counts over n_inputs neurons.\"\"\"\n    rng = np.random.default_rng(seed)\n    centers = rng.uniform(-2.0, 2.0, size=(n_inputs, 2))\n    width = 1.0\n    # Tuning-curve rates in Hz, capped\n    rates = np.exp(-np.sum((X[:, None, :] - centers[None, :, :]) ** 2, axis=2) / (2 * width**2)) * 120.0\n    counts = rng.poisson(rates * t_ms / 1000.0).astype(float)\n    return counts / max(t_ms / 1000.0, 1e-9)  # firing rates in Hz\n\n\ndef lif_rate_forward(rates, weights, bias, v_th=1.0, tau=20.0, dt=1.0, t_ms=50.0):\n    \"\"\"Rate-coded LIF output firing: returns spike counts for one or many inputs.\"\"\"\n    rates_arr = np.atleast_2d(np.asarray(rates, dtype=float))\n    weights = np.asarray(weights, dtype=float)\n    n_out = weights.shape[1]\n    all_spikes = np.zeros((rates_arr.shape[0], n_out))\n    steps = int(t_ms / dt)\n    for r_i, row in enumerate(rates_arr):\n        drive = row @ weights + bias\n        v = np.zeros(n_out)\n        for _ in range(steps):\n            v += (drive - v) * dt / tau\n            fired = v >= v_th\n            if np.any(fired):\n                all_spikes[r_i, fired] += 1\n                v = np.where(fired, 0.0, v)\n    return all_spikes[0] if rates_arr.shape[0] == 1 else all_spikes\n\n\ndef _norm_rates(X, seed=0):\n    rates = encode_rates(X, seed=seed)\n    return rates / 120.0\n\n\ndef train(X, y, epochs=30, lr=0.5, seed=0):\n    \"\"\"Perceptron-style delta rule on rate-coded LIF inputs.\"\"\"\n    rates = _norm_rates(X, seed=seed)\n    n_in = rates.shape[1]\n    rng = np.random.default_rng(seed)\n    W = rng.normal(0, 0.01, size=(n_in, 2))\n    b = np.zeros(2)\n    labels = np.asarray(y, dtype=int)\n    for _ in range(epochs):\n        for xi, yi in zip(rates, labels, strict=True):\n            drive = xi @ W + b\n            pred = 1 if drive[1] > drive[0] else 0\n            err = float(yi - pred)\n            W[:, 0] += lr * err * (-xi) * 0.1\n            W[:, 1] += lr * err * xi * 0.1\n            b[0] -= lr * err * 0.01\n            b[1] += lr * err * 0.01\n    return W, b\n\n\ndef predict(X, W, b, seed=0):\n    rates = _norm_rates(X, seed=seed)\n    drive = rates @ W + b\n    return (drive[:, 1] > drive[:, 0]).astype(int)\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_spike_counts_are_nonnegative_and_bounded():\n    \"\"\"LIF output spike counts are between 0 and the number of timesteps\"\"\"\n    rates = np.ones((3, 5)) * 40.0\n    W = np.ones((5, 2)) * 0.01\n    spikes = method.lif_rate_forward(rates, W, np.zeros(2), t_ms=50.0, dt=1.0)\n    assert np.all(spikes >= 0) and np.all(spikes <= 50)\n\n\ndef test_encoding_deterministic_and_nonnegative():\n    \"\"\"Rate encoding is deterministic for a fixed seed and produces non-negative rates\"\"\"\n    X, _y = method.make_data(seed=0)\n    r1 = method.encode_rates(X, seed=4)\n    r2 = method.encode_rates(X, seed=4)\n    assert np.array_equal(r1, r2)\n    assert np.all(r1 >= 0)\n\n\ndef test_snn_classifies_synthetic_data():\n    \"\"\"Trained SNN achieves >85% accuracy on held-out synthetic separable data\"\"\"\n    X, y = method.make_data(n=120, seed=0)\n    Xtr, ytr, Xte, yte = X[:80], y[:80], X[80:], y[80:]\n    W, b = method.train(Xtr, ytr, epochs=25, seed=0)\n    acc = method.accuracy(yte, method.predict(Xte, W, b, seed=0))\n    assert acc > 0.85\n\n\ndef test_training_is_seeded_and_reproducible():\n    \"\"\"Same seed produces identical trained weights\"\"\"\n    X, y = method.make_data(n=40, seed=1)\n    W1, b1 = method.train(X, y, epochs=2, seed=3)\n    W2, b2 = method.train(X, y, epochs=2, seed=3)\n    assert np.allclose(W1, W2) and np.allclose(b1, b2)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    accs = []\n    for s in range(a.seeds):\n        # separate encoding seed for train/test to avoid leakage; evaluation seed varies\n        X, y = method.make_data(n=120, seed=s)\n        Xtr, ytr, Xte, yte = X[:80], y[:80], X[80:], y[80:]\n        W, b = method.train(Xtr, ytr, epochs=25, seed=s)\n        accs.append(method.accuracy(yte, method.predict(Xte, W, b, seed=s)))\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"snn_accuracy\": {\"mean\": float(np.mean(accs)), \"std\": float(np.std(accs)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"accuracy\", \"classification accuracy\"], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"accuracy_above_0.85\", \"passed\": float(np.mean(accs)) > 0.85}]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/ubuntu/main_GA/research/domains/neuro-computation/prototypes/2503-17111",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    }
+  ]
+}

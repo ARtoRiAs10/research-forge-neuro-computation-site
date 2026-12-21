@@ -1,0 +1,133 @@
+{
+  "domain": "neuro-computation",
+  "topics": [
+    {
+      "id": "spiking-neural-networks",
+      "name": "Spiking Neural Networks",
+      "description": "SNN models, training methods, surrogate gradients.",
+      "count": 7,
+      "paper_ids": [
+        "1603.04080",
+        "1606.00825",
+        "1705.09132",
+        "1706.04698",
+        "2001.01680",
+        "2003.11640",
+        "2503.17111"
+      ]
+    },
+    {
+      "id": "neuromorphic-hardware",
+      "name": "Neuromorphic Hardware",
+      "description": "Neuromorphic chips, memristors, in-memory computing.",
+      "count": 2,
+      "paper_ids": [
+        "1706.04698",
+        "2111.08706"
+      ]
+    },
+    {
+      "id": "brain-computer-interfaces",
+      "name": "Brain-Computer Interfaces",
+      "description": "BCI decoding, neuroprosthetics, closed-loop stimulation.",
+      "count": 3,
+      "paper_ids": [
+        "1607.06563",
+        "2012.01501",
+        "2607.27857"
+      ]
+    },
+    {
+      "id": "computational-neuroscience",
+      "name": "Computational Neuroscience Models",
+      "description": "Biophysical neuron and network models, neural dynamics.",
+      "count": 17,
+      "paper_ids": [
+        "1506.00354",
+        "1603.04080",
+        "1606.00825",
+        "1607.06563",
+        "1705.09132",
+        "1706.04698",
+        "1710.03070",
+        "1808.03958",
+        "1906.09480",
+        "1912.13490",
+        "2001.01680",
+        "2003.11640",
+        "2010.12644",
+        "2012.01501",
+        "2101.06887",
+        "2107.06446",
+        "2503.17111"
+      ]
+    },
+    {
+      "id": "neural-coding",
+      "name": "Neural Coding",
+      "description": "Population codes, information theory, representational geometry.",
+      "count": 6,
+      "paper_ids": [
+        "1808.03958",
+        "1906.09264",
+        "2003.01262",
+        "2006.12253",
+        "2007.02047",
+        "2607.27857"
+      ]
+    },
+    {
+      "id": "connectomics",
+      "name": "Connectomics",
+      "description": "Brain connectivity mapping, graph analysis, tractography.",
+      "count": 3,
+      "paper_ids": [
+        "1903.04377",
+        "1906.02076",
+        "2509.02568"
+      ]
+    },
+    {
+      "id": "brain-inspired-ml",
+      "name": "Brain-Inspired ML",
+      "description": "Biologically plausible learning, predictive coding, attention analogues.",
+      "count": 3,
+      "paper_ids": [
+        "2001.01680",
+        "2010.12644",
+        "2503.17111"
+      ]
+    },
+    {
+      "id": "eeg-fmri-analysis",
+      "name": "EEG/fMRI Analysis",
+      "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
+      "count": 9,
+      "paper_ids": [
+        "1705.09132",
+        "1808.03958",
+        "1903.04377",
+        "1906.02076",
+        "2010.12644",
+        "2203.09250",
+        "2509.02568",
+        "2605.00966",
+        "2607.27857"
+      ]
+    },
+    {
+      "id": "learning-rules",
+      "name": "Learning Rules",
+      "description": "STDP, Hebbian learning, plasticity and credit assignment.",
+      "count": 6,
+      "paper_ids": [
+        "1506.00354",
+        "1603.04080",
+        "1606.00825",
+        "1705.09132",
+        "2001.01680",
+        "2503.17111"
+      ]
+    }
+  ]
+}

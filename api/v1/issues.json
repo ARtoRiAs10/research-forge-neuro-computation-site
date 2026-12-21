@@ -1,0 +1,101 @@
+{
+  "domain": "neuro-computation",
+  "issues": [
+    {
+      "week": "2026-W52",
+      "title": "Weekly Letter — 2026-W52",
+      "date": "2026-12-21",
+      "paper_ids": [
+        "2607.27857",
+        "2101.06887",
+        "2001.01680",
+        "2509.02568",
+        "1607.06563",
+        "2503.17111",
+        "1706.04698",
+        "2003.01262",
+        "2107.06446",
+        "1603.04080",
+        "2006.12253",
+        "1606.00825",
+        "2010.12644",
+        "1705.09132",
+        "1506.00354",
+        "1906.09264",
+        "2012.01501",
+        "2605.00966",
+        "2007.02047",
+        "2203.09250",
+        "1906.09480",
+        "2111.08706",
+        "1710.03070",
+        "1912.13490",
+        "1906.02076",
+        "2003.11640",
+        "1808.03958",
+        "1903.04377"
+      ],
+      "top_picks": [
+        {
+          "paper_id": "2607.27857",
+          "rank": 1,
+          "title": "EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits",
+          "score": 0.169341,
+          "topics": [
+            "eeg-fmri-analysis",
+            "neural-coding",
+            "brain-computer-interfaces"
+          ],
+          "one_line": "Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates."
+        },
+        {
+          "paper_id": "2101.06887",
+          "rank": 2,
+          "title": "Can a Fruit Fly Learn Word Embeddings?",
+          "score": 0.11826,
+          "topics": [
+            "computational-neuroscience"
+          ],
+          "one_line": "It is shown that not only can the fruit fly network motif achieve performance comparable to existing methods in NLP, but, additionally, it uses only a fraction of the computational resources (shorter "
+        },
+        {
+          "paper_id": "2001.01680",
+          "rank": 3,
+          "title": "High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning",
+          "score": 0.117414,
+          "topics": [
+            "spiking-neural-networks",
+            "learning-rules",
+            "computational-neuroscience",
+            "brain-inspired-ml"
+          ],
+          "one_line": "In this paper, we overcome these limitations with: 1) a design of high-parallelism network architecture, inspired by the Inception module in Artificial Neural Networks (ANNs); 2) use of a Vote-for-All"
+        }
+      ],
+      "rising_topics": [
+        {
+          "topic": "computational-neuroscience",
+          "count": 17
+        },
+        {
+          "topic": "eeg-fmri-analysis",
+          "count": 9
+        },
+        {
+          "topic": "spiking-neural-networks",
+          "count": 7
+        },
+        {
+          "topic": "neural-coding",
+          "count": 6
+        },
+        {
+          "topic": "learning-rules",
+          "count": 6
+        }
+      ],
+      "text": "Weekly Letter 2026-W52: 28 papers ranked. Top picks: #1 EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits; #2 Can a Fruit Fly Learn Word Embeddings?; #3 High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning. Active topics: computational-neuroscience (17), eeg-fmri-analysis (9), spiking-neural-networks (7), neural-coding (6), learning-rules (6).",
+      "issue_number": 1
+    }
+  ]
+}

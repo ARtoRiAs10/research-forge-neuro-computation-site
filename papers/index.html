@@ -1,0 +1,790 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Research Forge — Neuro-Computation</title>
+  <meta name="description" content="Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-neuro-computation-site">
+  <link rel="stylesheet" href="/research-forge-neuro-computation-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-neuro-computation-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-neuro-computation-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-neuro-computation-site/papers/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-neuro-computation-site/" aria-label="Research Forge — Neuro-Computation home">
+      <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+      <span>Research Forge — Neuro-Computation</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-neuro-computation-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+        <a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+<section class="mast tight w">
+  <nav class="crumbs"><a href="/research-forge-neuro-computation-site/">Home</a><span aria-hidden="true">/</span><span>Papers</span></nav>
+  <p class="kicker"><i></i>Neuro-Computation<span>Week 2026-W52</span></p>
+  <h1>Papers</h1>
+  <p class="dek">28 screened papers with explainable scores, structured summaries, taxonomy labels and buildability analysis. Search, filter by topic and sort by newest, citations or score.</p>
+</section>
+<section class="w">
+  <div class="filters">
+    <input id="paper-search" type="search" placeholder="Search title, authors, abstract…" aria-label="Search papers">
+    <select id="paper-topic" aria-label="Filter by topic">
+      <option value="">All topics</option>
+      <option value="spiking-neural-networks">Spiking Neural Networks (7)</option><option value="neuromorphic-hardware">Neuromorphic Hardware (2)</option><option value="brain-computer-interfaces">Brain-Computer Interfaces (3)</option><option value="computational-neuroscience">Computational Neuroscience Models (17)</option><option value="neural-coding">Neural Coding (6)</option><option value="connectomics">Connectomics (3)</option><option value="brain-inspired-ml">Brain-Inspired ML (3)</option><option value="eeg-fmri-analysis">EEG/fMRI Analysis (9)</option><option value="learning-rules">Learning Rules (6)</option>
+    </select>
+    <select id="paper-sort" aria-label="Sort papers">
+      <option value="score">Sort: score</option>
+      <option value="newest">Sort: newest</option>
+      <option value="cited">Sort: most cited</option>
+    </select>
+    <span id="paper-count" class="fcount"></span>
+  </div>
+  <div class="chips" aria-label="Quick topic filters">
+    <button type="button" data-topic-chip="spiking-neural-networks">Spiking Neural Networks <b>7</b></button><button type="button" data-topic-chip="neuromorphic-hardware">Neuromorphic Hardware <b>2</b></button><button type="button" data-topic-chip="brain-computer-interfaces">Brain-Computer Interfaces <b>3</b></button><button type="button" data-topic-chip="computational-neuroscience">Computational Neuroscience Models <b>17</b></button><button type="button" data-topic-chip="neural-coding">Neural Coding <b>6</b></button><button type="button" data-topic-chip="connectomics">Connectomics <b>3</b></button><button type="button" data-topic-chip="brain-inspired-ml">Brain-Inspired ML <b>3</b></button><button type="button" data-topic-chip="eeg-fmri-analysis">EEG/fMRI Analysis <b>9</b></button><button type="button" data-topic-chip="learning-rules">Learning Rules <b>6</b></button>
+  </div>
+  <ol class="plist" id="paper-list">
+    
+    <li class="pr" data-id="2607.27857" data-topics="eeg-fmri-analysis neural-coding brain-computer-interfaces " data-score="0.169341" data-published="2026-07-30" data-cited="0" data-search="EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits Kaifan Zhang Lihuo He Yuqi Ji Junjie Ke Lukun Wu Tianhao You Xinbo Gao Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates. Yet such success does not reveal what visual information supports the match. A model may readily identify a cheetah among tools, plants, and vehicles, but can it still distinguish the viewed cheetah from the same scene with the cheetah replaced by a dog? Motivated by this question, we introduce EEG-EditBench, a diagnostic benchmark that examines this question through controlled edits of object identity, attributes, background, and object presence. Built from the 200 THINGS-EEG2 test images, EEG-EditBench contains 2,137 quality-controlled edits and evaluates eight representative EEG visual decoding models. Our results show that strong standard retrieval does not consistently transfer to edit-based evaluation, with fine-grained attribute changes presenting the greatest challenge. EEG-EditBench reveals model behavior hidden by aggregate retrieval accuracy and provides a controlled basis for studying what visual information EEG--image models preserve. The code and complete dataset are available through the project repository. EEG/fMRI Analysis Neural Coding Brain-Computer Interfaces ">
+      <div class="pr-d">
+        <span class="rank">1</span>
+        <span>2026-07-30</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2607-27857/">EEG-EditBench: Probing Visual Information in EEG-Image Retrieval Models with Controlled Image Edits</a></h3>
+        <p class="dek2">Recent EEG-to-image retrieval models have achieved strong performance in identifying viewed images from semantically diverse candidates.</p>
+        <div class="pm">
+          <span>Kaifan Zhang, Lihuo He, Yuqi Ji, Junjie Ke, Lukun Wu, Tianhao You, Xinbo Gao</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/">EEG/fMRI Analysis</a>
+          <span class="chip">code</span>
+          
+          <span class="chip">difficulty 1/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.169</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2101.06887" data-topics="computational-neuroscience " data-score="0.11826" data-published="2021-01-18" data-cited="0" data-search="Can a Fruit Fly Learn Word Embeddings? Yuchen Liang Chaitanya K. Ryali Benjamin Hoover Leopold Grinberg Saket Navlakha Mohammed J. Zaki Dmitry Krotov The mushroom body of the fruit fly brain is one of the best studied systems in neuroscience. At its core it consists of a population of Kenyon cells, which receive inputs from multiple sensory modalities. These cells are inhibited by the anterior paired lateral neuron, thus creating a sparse high dimensional representation of the inputs. In this work we study a mathematical formalization of this network motif and apply it to learning the correlational structure between words and their context in a corpus of unstructured text, a common natural language processing (NLP) task. We show that this network can learn semantic representations of words and can generate both static and context-dependent word embeddings. Unlike conventional methods (e.g., BERT, GloVe) that use dense representations for word embedding, our algorithm encodes semantic meaning of words and their context in the form of sparse binary hash codes. The quality of the learned representations is evaluated on word similarity analysis, word-sense disambiguation, and document classification. It is shown that not only can the fruit fly network motif achieve performance comparable to existing methods in NLP, but, additionally, it uses only a fraction of the computational resources (shorter training time and smaller memory footprint). Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">2</span>
+        <span>2021-01-18</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2101-06887/">Can a Fruit Fly Learn Word Embeddings?</a></h3>
+        <p class="dek2">It is shown that not only can the fruit fly network motif achieve performance comparable to existing methods in NLP, but, additionally, it uses only a fraction of the computational resources (shorter training time and s…</p>
+        <div class="pm">
+          <span>Yuchen Liang, Chaitanya K. Ryali, Benjamin Hoover, Leopold Grinberg, Saket Navlakha, Mohammed …</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          <span class="chip">1 dataset</span>
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.118</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2001.01680" data-topics="spiking-neural-networks learning-rules computational-neuroscience brain-inspired-ml " data-score="0.117414" data-published="2019-12-02" data-cited="0" data-search="High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning Mingyuan Meng Xingyu Yang Lei Bi Jinman Kim Shanlin Xiao Zhiyi Yu Spiking Neural Networks (SNNs) are brain-inspired, event-driven machine learning algorithms that have been widely recognized in producing ultra-high-energy-efficient hardware. Among existing SNNs, unsupervised SNNs based on synaptic plasticity, especially Spike-Timing-Dependent Plasticity (STDP), are considered to have great potential in imitating the learning process of the biological brain. Nevertheless, the existing STDP-based SNNs have limitations in constrained learning capability and/or slow learning speed. Most STDP-based SNNs adopted a slow-learning Fully-Connected (FC) architecture and used a sub-optimal vote-based scheme for spike decoding. In this paper, we overcome these limitations with: 1) a design of high-parallelism network architecture, inspired by the Inception module in Artificial Neural Networks (ANNs); 2) use of a Vote-for-All (VFA) decoding layer as a replacement to the standard vote-based spike decoding scheme, to reduce the information loss in spike decoding and, 3) a proposed adaptive repolarization (resetting) mechanism that accelerates SNNs&#39; learning by enhancing spiking activities. Our experimental results on two established benchmark datasets (MNIST/EMNIST) show that our network architecture resulted in superior performance compared to the widely used FC architecture and a more advanced Locally-Connected (LC) architecture, and that our SNN achieved competitive results with state-of-the-art unsupervised SNNs (95.64%/80.11% accuracy on the MNIST/EMNISE dataset) while having superior learning efficiency and robustness against hardware damage. Our SNN achieved great classification accuracy with only hundreds of training iterations, and random destruction of large numbers of synapses or neurons only led to negligible performance degradation. Spiking Neural Networks Learning Rules Computational Neuroscience Models Brain-Inspired ML ">
+      <div class="pr-d">
+        <span class="rank">3</span>
+        <span>2019-12-02</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2001-01680/">High-parallelism Inception-like Spiking Neural Networks for Unsupervised Feature Learning</a></h3>
+        <p class="dek2">In this paper, we overcome these limitations with: 1) a design of high-parallelism network architecture, inspired by the Inception module in Artificial Neural Networks (ANNs); 2) use of a Vote-for-All (VFA) decoding lay…</p>
+        <div class="pm">
+          <span>Mingyuan Meng, Xingyu Yang, Lei Bi, Jinman Kim, Shanlin Xiao, Zhiyi Yu</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/spiking-neural-networks/">Spiking Neural Networks</a>
+          
+          <span class="chip">2 datasets</span>
+          <span class="chip">difficulty 3/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.117</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2509.02568" data-topics="eeg-fmri-analysis connectomics " data-score="0.096738" data-published="2025-08-18" data-cited="0" data-search="EEG-MSAF: An Interpretable Microstate Framework uncovers Default-Mode Decoherence in Early Neurodegeneration Mohammad Mehedi Hasan Pedro G. Lind Hernando Ombao Anis Yazidi Rabindra Khadka Dementia (DEM) is a growing global health challenge, underscoring the need for early and accurate diagnosis. Electroencephalography (EEG) provides a non-invasive window into brain activity, but conventional methods struggle to capture its transient complexity. We present the &#92;textbf{EEG Microstate Analysis Framework (EEG-MSAF)}, an end-to-end pipeline that leverages EEG microstates discrete, quasi-stable topographies to identify DEM-related biomarkers and distinguish DEM, mild cognitive impairment (MCI), and normal cognition (NC). EEG-MSAF comprises three stages: (1) automated microstate feature extraction, (2) classification with machine learning (ML), and (3) feature ranking using Shapley Additive Explanations (SHAP) to highlight key biomarkers. We evaluate on two EEG datasets: the public Chung-Ang University EEG (CAUEEG) dataset and a clinical cohort from Thessaloniki Hospital. Our framework demonstrates strong performance and generalizability. On CAUEEG, EEG-MSAF-SVM achieves &#92;textbf{89&#92;% $&#92;pm$ 0.01 accuracy}, surpassing the deep learning baseline CEEDNET by &#92;textbf{19.3&#92;%}. On the Thessaloniki dataset, it reaches &#92;textbf{95&#92;% $&#92;pm$ 0.01 accuracy}, comparable to EEGConvNeXt. SHAP analysis identifies mean correlation and occurrence as the most informative metrics: disruption of microstate C (salience/attention network) dominates DEM prediction, while microstate F, a novel default-mode pattern, emerges as a key early biomarker for both MCI and DEM. By combining accuracy, generalizability, and interpretability, EEG-MSAF advances EEG-based dementia diagnosis and sheds light on brain dynamics across the cognitive spectrum. EEG/fMRI Analysis Connectomics ">
+      <div class="pr-d">
+        <span class="rank">4</span>
+        <span>2025-08-18</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2509-02568/">EEG-MSAF: An Interpretable Microstate Framework uncovers Default-Mode Decoherence in Early Neurodegeneration</a></h3>
+        <p class="dek2">EEG-MSAF comprises three stages: (1) automated microstate feature extraction, (2) classification with machine learning (ML), and (3) feature ranking using Shapley Additive Explanations (SHAP) to highlight key biomarkers.</p>
+        <div class="pm">
+          <span>Mohammad Mehedi Hasan, Pedro G. Lind, Hernando Ombao, Anis Yazidi, Rabindra Khadka</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/">EEG/fMRI Analysis</a>
+          
+          <span class="chip">1 dataset</span>
+          <span class="chip">difficulty 3/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.097</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1607.06563" data-topics="computational-neuroscience brain-computer-interfaces " data-score="0.08524" data-published="2016-07-22" data-cited="0" data-search="Leaky Integrate-and-Fire Neuron under Poisson Stimulation K. Kravchuk We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process. We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations. Computational Neuroscience Models Brain-Computer Interfaces ">
+      <div class="pr-d">
+        <span class="rank">5</span>
+        <span>2016-07-22</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1607-06563/">Leaky Integrate-and-Fire Neuron under Poisson Stimulation</a></h3>
+        <p class="dek2">We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</p>
+        <div class="pm">
+          <span>K. Kravchuk</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.085</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2503.17111" data-topics="spiking-neural-networks learning-rules computational-neuroscience brain-inspired-ml " data-score="0.077135" data-published="2025-03-21" data-cited="0" data-search="A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET Mikhail Kiselev During last several years, our research team worked on development of a spiking neural network (SNN) architecture, which could be used in the wide range of supervised learning classification tasks. It should work under the condition, that all participating signals (the classified object description, correct class label and SNN decision) should have spiking nature. As a result, the CoLaNET (columnar layered network) SNN architecture was invented. The distinctive feature of this architecture is a combination of prototypical network structures corresponding to different classes and significantly distinctive instances of one class (=columns) and functionally differing populations of neurons inside columns (=layers). The other distinctive feature is a novel combination of anti-Hebbian and dopamine-modulated plasticity. While CoLaNET is relatively simple, it includes several hyperparameters. Their choice for particular classification tasks is not trivial. Besides that, specific features of the data classified (e.g. classification of separate pictures like in MNIST dataset vs. classifying objects in a continuous video stream) require certain modifications of CoLaNET structure. To solve these problems, the deep mathematical exploration of CoLaNET should be carried out. However, SNNs, being stochastic discrete systems, are usually very hard for exact mathematical analysis. To make it easier, I developed a continuous numeric (non-spiking) machine learning algorithm which approximates CoLaNET behavior with satisfactory accuracy. It is described in the paper. At present, it is being studied by exact analytic methods. We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure. Spiking Neural Networks Learning Rules Computational Neuroscience Models Brain-Inspired ML ">
+      <div class="pr-d">
+        <span class="rank">6</span>
+        <span>2025-03-21</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2503-17111/">A Digital Machine Learning Algorithm Simulating Spiking Neural Network CoLaNET</a></h3>
+        <p class="dek2">We hope that the results of this study could be applied to direct calculation of CoLaNET hyperparameters and optimization of its structure.</p>
+        <div class="pm">
+          <span>Mikhail Kiselev</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/spiking-neural-networks/">Spiking Neural Networks</a>
+          
+          <span class="chip">2 datasets</span>
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.077</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1706.04698" data-topics="spiking-neural-networks neuromorphic-hardware computational-neuroscience " data-score="0.075563" data-published="2017-06-14" data-cited="0" data-search="Gradient Descent for Spiking Neural Networks Dongsung Huh Terrence J. Sejnowski Much of studies on neural computation are based on network models of static neurons that produce analog output, despite the fact that information processing in the brain is predominantly carried out by dynamic neurons that produce discrete pulses called spikes. Research in spike-based computation has been impeded by the lack of efficient supervised learning algorithm for spiking networks. Here, we present a gradient descent method for optimizing spiking network models by introducing a differentiable formulation of spiking networks and deriving the exact gradient calculation. For demonstration, we trained recurrent spiking networks on two dynamic tasks: one that requires optimizing fast (~millisecond) spike-based interactions for efficient encoding of information, and a delayed memory XOR task over extended duration (~second). The results show that our method indeed optimizes the spiking network dynamics on the time scale of individual spikes as well as behavioral time scales. In conclusion, our result offers a general purpose supervised learning algorithm for spiking neural networks, thus advancing further investigations on spike-based computation. Spiking Neural Networks Neuromorphic Hardware Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">7</span>
+        <span>2017-06-14</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1706-04698/">Gradient Descent for Spiking Neural Networks</a></h3>
+        <p class="dek2">In conclusion, our result offers a general purpose supervised learning algorithm for spiking neural networks, thus advancing further investigations on spike-based computation.</p>
+        <div class="pm">
+          <span>Dongsung Huh, Terrence J. Sejnowski</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/spiking-neural-networks/">Spiking Neural Networks</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.076</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2003.01262" data-topics="neural-coding " data-score="0.074124" data-published="2020-03-03" data-cited="0" data-search="Selectivity considered harmful: evaluating the causal impact of class selectivity in DNNs Matthew L. Leavitt Ari Morcos The properties of individual neurons are often analyzed in order to understand the biological and artificial neural networks in which they&#39;re embedded. Class selectivity-typically defined as how different a neuron&#39;s responses are across different classes of stimuli or data samples-is commonly used for this purpose. However, it remains an open question whether it is necessary and/or sufficient for deep neural networks (DNNs) to learn class selectivity in individual units. We investigated the causal impact of class selectivity on network function by directly regularizing for or against class selectivity. Using this regularizer to reduce class selectivity across units in convolutional neural networks increased test accuracy by over 2% for ResNet18 trained on Tiny ImageNet. For ResNet20 trained on CIFAR10 we could reduce class selectivity by a factor of 2.5 with no impact on test accuracy, and reduce it nearly to zero with only a small ($&#92;sim$2%) drop in test accuracy. In contrast, regularizing to increase class selectivity significantly decreased test accuracy across all models and datasets. These results indicate that class selectivity in individual units is neither sufficient nor strictly necessary, and can even impair DNN performance. They also encourage caution when focusing on the properties of single units as representative of the mechanisms by which DNNs function. Neural Coding ">
+      <div class="pr-d">
+        <span class="rank">8</span>
+        <span>2020-03-03</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2003-01262/">Selectivity considered harmful: evaluating the causal impact of class selectivity in DNNs</a></h3>
+        <p class="dek2">Using this regularizer to reduce class selectivity across units in convolutional neural networks increased test accuracy by over 2% for ResNet18 trained on Tiny ImageNet.</p>
+        <div class="pm">
+          <span>Matthew L. Leavitt, Ari Morcos</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neural-coding/">Neural Coding</a>
+          
+          <span class="chip">1 dataset</span>
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.074</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2107.06446" data-topics="computational-neuroscience " data-score="0.068801" data-published="2021-07-14" data-cited="0" data-search="Hierarchical Associative Memory Dmitry Krotov Dense Associative Memories or Modern Hopfield Networks have many appealing properties of associative memory. They can do pattern completion, store a large number of memories, and can be described using a recurrent neural network with a degree of biological plausibility and rich feedback between the neurons. At the same time, up until now all the models of this class have had only one hidden layer, and have only been formulated with densely connected network architectures, two aspects that hinder their machine learning applications. This paper tackles this gap and describes a fully recurrent model of associative memory with an arbitrary large number of layers, some of which can be locally connected (convolutional), and a corresponding energy function that decreases on the dynamical trajectory of the neurons&#39; activations. The memories of the full network are dynamically &quot;assembled&quot; using primitives encoded in the synaptic weights of the lower layers, with the &quot;assembling rules&quot; encoded in the synaptic weights of the higher layers. In addition to the bottom-up propagation of information, typical of commonly used feedforward neural networks, the model described has rich top-down feedback from higher layers that help the lower-layer neurons to decide on their response to the input stimuli. Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">9</span>
+        <span>2021-07-14</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2107-06446/">Hierarchical Associative Memory</a></h3>
+        <p class="dek2">In addition to the bottom-up propagation of information, typical of commonly used feedforward neural networks, the model described has rich top-down feedback from higher layers that help the lower-layer neurons to decid…</p>
+        <div class="pm">
+          <span>Dmitry Krotov</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.069</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1603.04080" data-topics="learning-rules spiking-neural-networks computational-neuroscience " data-score="0.068362" data-published="2016-03-13" data-cited="0" data-search="A Stochastic Approach to STDP Runchun Wang Chetan Singh Thakur Tara Julia Hamilton Jonathan Tapson André van Schaik We present a digital implementation of the Spike Timing Dependent Plasticity (STDP) learning rule. The proposed digital implementation consists of an exponential decay generator array and a STDP adaptor array. On the arrival of a pre- and post-synaptic spike, the STDP adaptor will send a digital spike to the decay generator. The decay generator will then generate an exponential decay, which will be used by the STDP adaptor to perform the weight adaption. The exponential decay, which is computational expensive, is efficiently implemented by using a novel stochastic approach, which we analyse and characterise here. We use a time multiplexing approach to achieve 8192 (8k) virtual STDP adaptors and decay generators with only one physical implementation of each. We have validated our stochastic STDP approach with measurement results of a balanced excitation/inhibition experiment. Our stochastic approach is ideal for implementing the STDP learning rule in large-scale spiking neural networks running in real time. Learning Rules Spiking Neural Networks Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">10</span>
+        <span>2016-03-13</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1603-04080/">A Stochastic Approach to STDP</a></h3>
+        <p class="dek2">We use a time multiplexing approach to achieve 8192 (8k) virtual STDP adaptors and decay generators with only one physical implementation of each.</p>
+        <div class="pm">
+          <span>Runchun Wang, Chetan Singh Thakur, Tara Julia Hamilton, Jonathan Tapson, André van Schaik</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/learning-rules/">Learning Rules</a>
+          
+          
+          <span class="chip">difficulty 3/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.068</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2006.12253" data-topics="neural-coding " data-score="0.06813" data-published="2020-06-22" data-cited="0" data-search="Advantages of biologically-inspired adaptive neural activation in RNNs during learning Victor Geadah Giancarlo Kerg Stefan Horoi Guy Wolf Guillaume Lajoie Dynamic adaptation in single-neuron response plays a fundamental role in neural coding in biological neural networks. Yet, most neural activation functions used in artificial networks are fixed and mostly considered as an inconsequential architecture choice. In this paper, we investigate nonlinear activation function adaptation over the large time scale of learning, and outline its impact on sequential processing in recurrent neural networks. We introduce a novel parametric family of nonlinear activation functions, inspired by input-frequency response curves of biological neurons, which allows interpolation between well-known activation functions such as ReLU and sigmoid. Using simple numerical experiments and tools from dynamical systems and information theory, we study the role of neural activation features in learning dynamics. We find that activation adaptation provides distinct task-specific solutions and in some cases, improves both learning speed and performance. Importantly, we find that optimal activation features emerging from our parametric family are considerably different from typical functions used in the literature, suggesting that exploiting the gap between these usual configurations can help learning. Finally, we outline situations where neural activation adaptation alone may help mitigate changes in input statistics in a given task, suggesting mechanisms for transfer learning optimization. Neural Coding ">
+      <div class="pr-d">
+        <span class="rank">11</span>
+        <span>2020-06-22</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2006-12253/">Advantages of biologically-inspired adaptive neural activation in RNNs during learning</a></h3>
+        <p class="dek2">We find that activation adaptation provides distinct task-specific solutions and in some cases, improves both learning speed and performance.</p>
+        <div class="pm">
+          <span>Victor Geadah, Giancarlo Kerg, Stefan Horoi, Guy Wolf, Guillaume Lajoie</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neural-coding/">Neural Coding</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.068</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1606.00825" data-topics="spiking-neural-networks learning-rules computational-neuroscience " data-score="0.067143" data-published="2016-06-02" data-cited="0" data-search="Training a Hidden Markov Model with a Bayesian Spiking Neural Network Amirhossein Tavanaei Anthony S Maida It is of some interest to understand how statistically based mechanisms for signal processing might be integrated with biologically motivated mechanisms such as neural networks. This paper explores a novel hybrid approach for classifying segments of sequential data, such as individual spoken works. The approach combines a hidden Markov model (HMM) with a spiking neural network (SNN). The HMM, consisting of states and transitions, forms a fixed backbone with nonadaptive transition probabilities. The SNN, however, implements a biologically based Bayesian computation that derives from the spike timing-dependent plasticity (STDP) learning rule. The emission (observation) probabilities of the HMM are represented in the SNN and trained with the STDP rule. A separate SNN, each with the same architecture, is associated with each of the states of the HMM. Because of the STDP training, each SNN implements an expectation maximization algorithm to learn the emission probabilities for one HMM state. The model was studied on synthesized spike-train data and also on spoken word data. Preliminary results suggest its performance compares favorably with other biologically motivated approaches. Because of the model&#39;s uniqueness and initial promise, it warrants further study. It provides some new ideas on how the brain might implement the equivalent of an HMM in a neural circuit. Spiking Neural Networks Learning Rules Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">12</span>
+        <span>2016-06-02</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1606-00825/">Training a Hidden Markov Model with a Bayesian Spiking Neural Network</a></h3>
+        <p class="dek2">It provides some new ideas on how the brain might implement the equivalent of an HMM in a neural circuit.</p>
+        <div class="pm">
+          <span>Amirhossein Tavanaei, Anthony S Maida</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/spiking-neural-networks/">Spiking Neural Networks</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.067</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2010.12644" data-topics="computational-neuroscience brain-inspired-ml eeg-fmri-analysis " data-score="0.060186" data-published="2020-10-23" data-cited="0" data-search="A biologically plausible neural network for Slow Feature Analysis David Lipshutz Charlie Windolf Siavash Golkar Dmitri B. Chklovskii Learning latent features from time series data is an important problem in both machine learning and brain function. One approach, called Slow Feature Analysis (SFA), leverages the slowness of many salient features relative to the rapidly varying input signals. Furthermore, when trained on naturalistic stimuli, SFA reproduces interesting properties of cells in the primary visual cortex and hippocampus, suggesting that the brain uses temporal slowness as a computational principle for learning latent features. However, despite the potential relevance of SFA for modeling brain function, there is currently no SFA algorithm with a biologically plausible neural network implementation, by which we mean an algorithm operates in the online setting and can be mapped onto a neural network with local synaptic updates. In this work, starting from an SFA objective, we derive an SFA algorithm, called Bio-SFA, with a biologically plausible neural network implementation. We validate Bio-SFA on naturalistic stimuli. Computational Neuroscience Models Brain-Inspired ML EEG/fMRI Analysis ">
+      <div class="pr-d">
+        <span class="rank">13</span>
+        <span>2020-10-23</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2010-12644/">A biologically plausible neural network for Slow Feature Analysis</a></h3>
+        <p class="dek2">We validate Bio-SFA on naturalistic stimuli.</p>
+        <div class="pm">
+          <span>David Lipshutz, Charlie Windolf, Siavash Golkar, Dmitri B. Chklovskii</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.060</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1705.09132" data-topics="learning-rules spiking-neural-networks computational-neuroscience eeg-fmri-analysis " data-score="0.053733" data-published="2017-05-25" data-cited="0" data-search="First-spike based visual categorization using reward-modulated STDP Milad Mozafari Saeed Reza Kheradpisheh Timothée Masquelier Abbas Nowzari-Dalini Mohammad Ganjtabesh Reinforcement learning (RL) has recently regained popularity, with major achievements such as beating the European game of Go champion. Here, for the first time, we show that RL can be used efficiently to train a spiking neural network (SNN) to perform object recognition in natural images without using an external classifier. We used a feedforward convolutional SNN and a temporal coding scheme where the most strongly activated neurons fire first, while less activated ones fire later, or not at all. In the highest layers, each neuron was assigned to an object category, and it was assumed that the stimulus category was the category of the first neuron to fire. If this assumption was correct, the neuron was rewarded, i.e. spike-timing-dependent plasticity (STDP) was applied, which reinforced the neuron&#39;s selectivity. Otherwise, anti-STDP was applied, which encouraged the neuron to learn something else. As demonstrated on various image datasets (Caltech, ETH-80, and NORB), this reward modulated STDP (R-STDP) approach extracted particularly discriminative visual features, whereas classic unsupervised STDP extracts any feature that consistently repeats. As a result, R-STDP outperformed STDP on these datasets. Furthermore, R-STDP is suitable for online learning, and can adapt to drastic changes such as label permutations. Finally, it is worth mentioning that both feature extraction and classification were done with spikes, using at most one spike per neuron. Thus the network is hardware friendly and energy efficient. Learning Rules Spiking Neural Networks Computational Neuroscience Models EEG/fMRI Analysis ">
+      <div class="pr-d">
+        <span class="rank">14</span>
+        <span>2017-05-25</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1705-09132/">First-spike based visual categorization using reward-modulated STDP</a></h3>
+        <p class="dek2">Reinforcement learning (RL) has recently regained popularity, with major achievements such as beating the European game of Go champion.</p>
+        <div class="pm">
+          <span>Milad Mozafari, Saeed Reza Kheradpisheh, Timothée Masquelier, Abbas Nowzari-Dalini, Mohammad G…</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/learning-rules/">Learning Rules</a>
+          
+          
+          <span class="chip">difficulty 3/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.054</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1506.00354" data-topics="learning-rules computational-neuroscience " data-score="0.05032" data-published="2015-06-01" data-cited="0" data-search="Learning with hidden variables Yasser Roudi Graham Taylor Learning and inferring features that generate sensory input is a task continuously performed by cortex. In recent years, novel algorithms and learning rules have been proposed that allow neural network models to learn such features from natural images, written text, audio signals, etc. These networks usually involve deep architectures with many layers of hidden neurons. Here we review recent advancements in this area emphasizing, amongst other things, the processing of dynamical inputs by networks with hidden nodes and the role of single neuron models. These points and the questions they arise can provide conceptual advancements in understanding of learning in the cortex and the relationship between machine learning approaches to learning with hidden nodes and those in cortical circuits. Learning Rules Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">15</span>
+        <span>2015-06-01</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1506-00354/">Learning with hidden variables</a></h3>
+        <p class="dek2">These points and the questions they arise can provide conceptual advancements in understanding of learning in the cortex and the relationship between machine learning approaches to learning with hidden nodes and those i…</p>
+        <div class="pm">
+          <span>Yasser Roudi, Graham Taylor</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/learning-rules/">Learning Rules</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.050</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1906.09264" data-topics="neural-coding " data-score="0.043263" data-published="2019-06-21" data-cited="0" data-search="Visualizing Representational Dynamics with Multidimensional Scaling Alignment Baihan Lin Marieke Mur Tim Kietzmann Nikolaus Kriegeskorte Representational similarity analysis (RSA) has been shown to be an effective framework to characterize brain-activity profiles and deep neural network activations as representational geometry by computing the pairwise distances of the response patterns as a representational dissimilarity matrix (RDM). However, how to properly analyze and visualize the representational geometry as dynamics over the time course from stimulus onset to offset is not well understood. In this work, we formulated the pipeline to understand representational dynamics with RDM movies and Procrustes-aligned Multidimensional Scaling (pMDS), and applied it to neural recording of monkey IT cortex. Our results suggest that the the multidimensional scaling alignment can genuinely capture the dynamics of the category-specific representation spaces with multiple visualization possibilities, and that object categorization may be hierarchical, multi-staged, and oscillatory (or recurrent). Neural Coding ">
+      <div class="pr-d">
+        <span class="rank">16</span>
+        <span>2019-06-21</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1906-09264/">Visualizing Representational Dynamics with Multidimensional Scaling Alignment</a></h3>
+        <p class="dek2">Our results suggest that the the multidimensional scaling alignment can genuinely capture the dynamics of the category-specific representation spaces with multiple visualization possibilities, and that object categoriza…</p>
+        <div class="pm">
+          <span>Baihan Lin, Marieke Mur, Tim Kietzmann, Nikolaus Kriegeskorte</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neural-coding/">Neural Coding</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.043</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2012.01501" data-topics="computational-neuroscience brain-computer-interfaces " data-score="0.040989" data-published="2020-12-02" data-cited="0" data-search="Moment-generating function of output stream of leaky integrate-and-fire neuron Alexander Vidybida Olha Shchur The statistics of the output activity of a neuron during its stimulation by the stream of input impulses that forms the stochastic Poisson process is studied. The leaky integrate-and-fire neuron is considered as a neuron model. A new representation of the probability distribution function of the output interspike interval durations is found. Based on it, the moment-generating function of the probability distribution is calculated explicitly. The latter, according to Curtiss theorem, completely determines the distribution itself. In particular, explicit expressions are derived from the moment-generating function for the moments of all orders. The first moment coincides with the one found earlier. Formulas for the second and third moments have been checked numerically by direct modeling of the stochastic dynamics of a neuron with specific physical parameters. Computational Neuroscience Models Brain-Computer Interfaces ">
+      <div class="pr-d">
+        <span class="rank">17</span>
+        <span>2020-12-02</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2012-01501/">Moment-generating function of output stream of leaky integrate-and-fire neuron</a></h3>
+        <p class="dek2">Formulas for the second and third moments have been checked numerically by direct modeling of the stochastic dynamics of a neuron with specific physical parameters.</p>
+        <div class="pm">
+          <span>Alexander Vidybida, Olha Shchur</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.041</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2605.00966" data-topics="eeg-fmri-analysis " data-score="0.03796" data-published="2026-05-01" data-cited="0" data-search="Robust volatility updates for Hierarchical Gaussian Filtering Christoph Mathys Nicolas Legrand Peter Thestrup Waade Nace Mikus Lilian Aline Weber Hierarchical Gaussian Filtering (HGF) networks allow for efficient updating of posterior distributions (beliefs) about hidden states of an agent&#39;s environment. HGF parent nodes can target the mean or variance of their children. New information entering at input nodes leads to a cascade of belief updates across the network according to one-step update equations for each node&#39;s mean and precision (inverse variance). However, the original form of the update equations for variance-targeting parents(volatility coupling) can in some regions of parameter space lead to negative posterior precision, a logical impossibility which causes the updating algorithm to terminate with an error. In this report, we introduce a modified quadratic approximation to the variational energy of volatility-coupled nodes that avoids negative posterior precision. The key idea is to interpolate between two quadratic expansions of the variational energy: one at the prior prediction and one at a second mode whose location is obtained in closed form via the Lambert W function. The resulting update equations are robust across the entire parameter space and faithfully track the variational posterior even for large prediction errors. EEG/fMRI Analysis ">
+      <div class="pr-d">
+        <span class="rank">18</span>
+        <span>2026-05-01</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2605-00966/">Robust volatility updates for Hierarchical Gaussian Filtering</a></h3>
+        <p class="dek2">The resulting update equations are robust across the entire parameter space and faithfully track the variational posterior even for large prediction errors.</p>
+        <div class="pm">
+          <span>Christoph Mathys, Nicolas Legrand, Peter Thestrup Waade, Nace Mikus, Lilian Aline Weber</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/">EEG/fMRI Analysis</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.038</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2007.02047" data-topics="neural-coding " data-score="0.03722" data-published="2020-07-04" data-cited="0" data-search="Relationship between manifold smoothness and adversarial vulnerability in deep learning with local errors Zijian Jiang Jianwen Zhou Haiping Huang Artificial neural networks can achieve impressive performances, and even outperform humans in some specific tasks. Nevertheless, unlike biological brains, the artificial neural networks suffer from tiny perturbations in sensory input, under various kinds of adversarial attacks. It is therefore necessary to study the origin of the adversarial vulnerability. Here, we establish a fundamental relationship between geometry of hidden representations (manifold perspective) and the generalization capability of the deep networks. For this purpose, we choose a deep neural network trained by local errors, and then analyze emergent properties of trained networks through the manifold dimensionality, manifold smoothness, and the generalization capability. To explore effects of adversarial examples, we consider independent Gaussian noise attacks and fast-gradient-sign-method (FGSM) attacks. Our study reveals that a high generalization accuracy requires a relatively fast power-law decay of the eigen-spectrum of hidden representations. Under Gaussian attacks, the relationship between generalization accuracy and power-law exponent is monotonic, while a non-monotonic behavior is observed for FGSM attacks. Our empirical study provides a route towards a final mechanistic interpretation of adversarial vulnerability under adversarial attacks. Neural Coding ">
+      <div class="pr-d">
+        <span class="rank">19</span>
+        <span>2020-07-04</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2007-02047/">Relationship between manifold smoothness and adversarial vulnerability in deep learning with local errors</a></h3>
+        <p class="dek2">Artificial neural networks can achieve impressive performances, and even outperform humans in some specific tasks.</p>
+        <div class="pm">
+          <span>Zijian Jiang, Jianwen Zhou, Haiping Huang</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neural-coding/">Neural Coding</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.037</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2203.09250" data-topics="eeg-fmri-analysis " data-score="0.034329" data-published="2022-03-17" data-cited="0" data-search="Symmetry-Based Representations for Artificial and Biological General Intelligence Irina Higgins Sébastien Racanière Danilo Rezende Biological intelligence is remarkable in its ability to produce complex behaviour in many diverse situations through data efficient, generalisable and transferable skill acquisition. It is believed that learning &quot;good&quot; sensory representations is important for enabling this, however there is little agreement as to what a good representation should look like. In this review article we are going to argue that symmetry transformations are a fundamental principle that can guide our search for what makes a good representation. The idea that there exist transformations (symmetries) that affect some aspects of the system but not others, and their relationship to conserved quantities has become central in modern physics, resulting in a more unified theoretical framework and even ability to predict the existence of new particles. Recently, symmetries have started to gain prominence in machine learning too, resulting in more data efficient and generalisable algorithms that can mimic some of the complex behaviours produced by biological intelligence. Finally, first demonstrations of the importance of symmetry transformations for representation learning in the brain are starting to arise in neuroscience. Taken together, the overwhelming positive effect that symmetries bring to these disciplines suggest that they may be an important general framework that determines the structure of the universe, constrains the nature of natural tasks and consequently shapes both biological and artificial intelligence. EEG/fMRI Analysis ">
+      <div class="pr-d">
+        <span class="rank">20</span>
+        <span>2022-03-17</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2203-09250/">Symmetry-Based Representations for Artificial and Biological General Intelligence</a></h3>
+        <p class="dek2">Taken together, the overwhelming positive effect that symmetries bring to these disciplines suggest that they may be an important general framework that determines the structure of the universe, constrains the nature of…</p>
+        <div class="pm">
+          <span>Irina Higgins, Sébastien Racanière, Danilo Rezende</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/">EEG/fMRI Analysis</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.034</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1906.09480" data-topics="computational-neuroscience " data-score="0.033004" data-published="2019-06-22" data-cited="0" data-search="A neurally plausible model learns successor representations in partially observable environments Eszter Vertes Maneesh Sahani Animals need to devise strategies to maximize returns while interacting with their environment based on incoming noisy sensory observations. Task-relevant states, such as the agent&#39;s location within an environment or the presence of a predator, are often not directly observable but must be inferred using available sensory information. Successor representations (SR) have been proposed as a middle-ground between model-based and model-free reinforcement learning strategies, allowing for fast value computation and rapid adaptation to changes in the reward function or goal locations. Indeed, recent studies suggest that features of neural responses are consistent with the SR framework. However, it is not clear how such representations might be learned and computed in partially observed, noisy environments. Here, we introduce a neurally plausible model using distributional successor features, which builds on the distributed distributional code for the representation and computation of uncertainty, and which allows for efficient value function computation in partially observed environments via the successor representation. We show that distributional successor features can support reinforcement learning in noisy environments in which direct learning of successful policies is infeasible. Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">21</span>
+        <span>2019-06-22</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1906-09480/">A neurally plausible model learns successor representations in partially observable environments</a></h3>
+        <p class="dek2">We show that distributional successor features can support reinforcement learning in noisy environments in which direct learning of successful policies is infeasible.</p>
+        <div class="pm">
+          <span>Eszter Vertes, Maneesh Sahani</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.033</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2111.08706" data-topics="neuromorphic-hardware " data-score="0.032483" data-published="2021-11-17" data-cited="0" data-search="How and When Random Feedback Works: A Case Study of Low-Rank Matrix Factorization Shivam Garg Santosh S. Vempala The success of gradient descent in ML and especially for learning neural networks is remarkable and robust. In the context of how the brain learns, one aspect of gradient descent that appears biologically difficult to realize (if not implausible) is that its updates rely on feedback from later layers to earlier layers through the same connections. Such bidirected links are relatively few in brain networks, and even when reciprocal connections exist, they may not be equi-weighted. Random Feedback Alignment (Lillicrap et al., 2016), where the backward weights are random and fixed, has been proposed as a bio-plausible alternative and found to be effective empirically. We investigate how and when feedback alignment (FA) works, focusing on one of the most basic problems with layered structure -- low-rank matrix factorization. In this problem, given a matrix $Y_{n&#92;times m}$, the goal is to find a low rank factorization $Z_{n &#92;times r}W_{r &#92;times m}$ that minimizes the error $&#92;|ZW-Y&#92;|_F$. Gradient descent solves this problem optimally. We show that FA converges to the optimal solution when $r&#92;ge &#92;mbox{rank}(Y)$. We also shed light on how FA works. It is observed empirically that the forward weight matrices and (random) feedback matrices come closer during FA updates. Our analysis rigorously derives this phenomenon and shows how it facilitates convergence of FA*, a closely related variant of FA. We also show that FA can be far from optimal when $r &lt; &#92;mbox{rank}(Y)$. This is the first provable separation result between gradient descent and FA. Moreover, the representations found by gradient descent and FA can be almost orthogonal even when their error $&#92;|ZW-Y&#92;|_F$ is approximately equal. As a corollary, these results also hold for training two-layer linear neural networks when the training input is isotropic, and the output is a linear function of the input. Neuromorphic Hardware ">
+      <div class="pr-d">
+        <span class="rank">22</span>
+        <span>2021-11-17</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2111-08706/">How and When Random Feedback Works: A Case Study of Low-Rank Matrix Factorization</a></h3>
+        <p class="dek2">Random Feedback Alignment (Lillicrap et al., 2016), where the backward weights are random and fixed, has been proposed as a bio-plausible alternative and found to be effective empirically.</p>
+        <div class="pm">
+          <span>Shivam Garg, Santosh S. Vempala</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neuromorphic-hardware/">Neuromorphic Hardware</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.032</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1710.03070" data-topics="computational-neuroscience " data-score="0.031581" data-published="2017-10-09" data-cited="0" data-search="full-FORCE: A Target-Based Method for Training Recurrent Networks Brian DePasquale Christopher J. Cueva Kanaka Rajan G. Sean Escola L. F. Abbott Trained recurrent networks are powerful tools for modeling dynamic neural computations. We present a target-based method for modifying the full connectivity matrix of a recurrent network to train it to perform tasks involving temporally complex input/output transformations. The method introduces a second network during training to provide suitable &quot;target&quot; dynamics useful for performing the task. Because it exploits the full recurrent connectivity, the method produces networks that perform tasks with fewer neurons and greater noise robustness than traditional least-squares (FORCE) approaches. In addition, we show how introducing additional input signals into the target-generating network, which act as task hints, greatly extends the range of tasks that can be learned and provides control over the complexity and nature of the dynamics of the trained, task-performing network. Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">23</span>
+        <span>2017-10-09</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1710-03070/">full-FORCE: A Target-Based Method for Training Recurrent Networks</a></h3>
+        <p class="dek2">In addition, we show how introducing additional input signals into the target-generating network, which act as task hints, greatly extends the range of tasks that can be learned and provides control over the complexity …</p>
+        <div class="pm">
+          <span>Brian DePasquale, Christopher J. Cueva, Kanaka Rajan, G. Sean Escola, L. F. Abbott</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.032</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1912.13490" data-topics="computational-neuroscience " data-score="0.031423" data-published="2019-12-31" data-cited="0" data-search="A Neurocomputational Account of Flexible Goal-directed Cognition and Consciousness: The Goal-Aligning Representation Internal Manipulation Theory (GARIM) Giovanni Granato Gianluca Baldassarre Goal-directed manipulation of representations is a key element of human flexible behaviour, while consciousness is often related to several aspects of higher-order cognition and human flexibility. Currently these two phenomena are only partially integrated (e.g., see Neurorepresentationalism) and this (a) limits our understanding of neuro-computational processes that lead conscious states to produce flexible goal-directed behaviours, (b) prevents a computational formalisation of conscious goal-directed manipulations of representations occurring in the brain, and (c) inhibits the exploitation of this knowledge for modelling and technological purposes. Addressing these issues, here we extend our `three-component theory of flexible cognition&#39; by proposing the `Goal-Aligning Representations Internal Manipulation&#39; (GARIM) theory of conscious and flexible goal-directed cognition. The central idea of the theory is that conscious states support the active manipulation of goal-relevant internal representations (e.g., of world states, objects, and action sequences) to make them more aligned with the pursued goals. This leads to the generation of the knowledge which is necessary to face novel situations/goals, thus increasing the flexibility of goal-directed behaviours. The GARIM theory integrates key aspects of the main theories of consciousness into the functional neuro-computational framework of goal-directed behaviour. Moreover, it takes into account the subjective sensation of agency that accompanies conscious goal-directed processes (`GARIM agency&#39;). The proposal has also implications for experimental studies on consciousness and clinical aspects of conscious goal-directed behaviour. Finally, the GARIM theory benefit technological fields such as autonomous robotics and machine learning (e.g., the manipulation process may describe the operations performed by systems based on transformers). Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">24</span>
+        <span>2019-12-31</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1912-13490/">A Neurocomputational Account of Flexible Goal-directed Cognition and Consciousness: The Goal-Aligning Representation Internal Manipulation Theory (GARIM)</a></h3>
+        <p class="dek2">Finally, the GARIM theory benefit technological fields such as autonomous robotics and machine learning (e.g., the manipulation process may describe the operations performed by systems based on transformers).</p>
+        <div class="pm">
+          <span>Giovanni Granato, Gianluca Baldassarre</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.031</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1906.02076" data-topics="connectomics eeg-fmri-analysis " data-score="0.030357" data-published="2019-06-05" data-cited="0" data-search="On the use of Pairwise Distance Learning for Brain Signal Classification with Limited Observations David Calhas Enrique Romero Rui Henriques The increasing access to brain signal data using electroencephalography creates new opportunities to study electrophysiological brain activity and perform ambulatory diagnoses of neuronal diseases. This work proposes a pairwise distance learning approach for Schizophrenia classification relying on the spectral properties of the signal. Given the limited number of observations (i.e. the case and/or control individuals) in clinical trials, we propose a Siamese neural network architecture to learn a discriminative feature space from pairwise combinations of observations per channel. In this way, the multivariate order of the signal is used as a form of data augmentation, further supporting the network generalization ability. Convolutional layers with parameters learned under a cosine contrastive loss are proposed to adequately explore spectral images derived from the brain signal. Results on a case-control population show that the features extracted using the proposed neural network lead to an improved Schizophrenia diagnosis (+10pp in accuracy and sensitivity) against spectral features, thus suggesting the existence of non-trivial, discriminative electrophysiological brain patterns. Connectomics EEG/fMRI Analysis ">
+      <div class="pr-d">
+        <span class="rank">25</span>
+        <span>2019-06-05</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1906-02076/">On the use of Pairwise Distance Learning for Brain Signal Classification with Limited Observations</a></h3>
+        <p class="dek2">Results on a case-control population show that the features extracted using the proposed neural network lead to an improved Schizophrenia diagnosis (+10pp in accuracy and sensitivity) against spectral features, thus sug…</p>
+        <div class="pm">
+          <span>David Calhas, Enrique Romero, Rui Henriques</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/connectomics/">Connectomics</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.030</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="2003.11640" data-topics="computational-neuroscience spiking-neural-networks " data-score="0.028934" data-published="2020-03-11" data-cited="0" data-search="Transfer between long-term and short-term memory using Conceptors Anthony Strock Nicolas Rougier Xavier Hinaut We introduce a recurrent neural network model of working memory combining short-term and long-term components. e short-term component is modelled using a gated reservoir model that is trained to hold a value from an input stream when a gate signal is on. e long-term component is modelled using conceptors in order to store inner temporal patterns (that corresponds to values). We combine these two components to obtain a model where information can go from long-term memory to short-term memory and vice-versa and we show how standard operations on conceptors allow to combine long-term memories and describe their effect on short-term memory. Computational Neuroscience Models Spiking Neural Networks ">
+      <div class="pr-d">
+        <span class="rank">26</span>
+        <span>2020-03-11</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/2003-11640/">Transfer between long-term and short-term memory using Conceptors</a></h3>
+        <p class="dek2">We combine these two components to obtain a model where information can go from long-term memory to short-term memory and vice-versa and we show how standard operations on conceptors allow to combine long-term memories …</p>
+        <div class="pm">
+          <span>Anthony Strock, Nicolas Rougier, Xavier Hinaut</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.029</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1808.03958" data-topics="neural-coding eeg-fmri-analysis computational-neuroscience " data-score="0.025815" data-published="2018-08-12" data-cited="0" data-search="Neural System Identification with Spike-triggered Non-negative Matrix Factorization Shanshan Jia Zhaofei Yu Arno Onken Yonghong Tian Tiejun Huang Jian K. Liu Neuronal circuits formed in the brain are complex with intricate connection patterns. Such complexity is also observed in the retina as a relatively simple neuronal circuit. A retinal ganglion cell receives excitatory inputs from neurons in previous layers as driving forces to fire spikes. Analytical methods are required that can decipher these components in a systematic manner. Recently a method termed spike-triggered non-negative matrix factorization (STNMF) has been proposed for this purpose. In this study, we extend the scope of the STNMF method. By using the retinal ganglion cell as a model system, we show that STNMF can detect various computational properties of upstream bipolar cells, including spatial receptive field, temporal filter, and transfer nonlinearity. In addition, we recover synaptic connection strengths from the weight matrix of STNMF. Furthermore, we show that STNMF can separate spikes of a ganglion cell into a few subsets of spikes where each subset is contributed by one presynaptic bipolar cell. Taken together, these results corroborate that STNMF is a useful method for deciphering the structure of neuronal circuits. Neural Coding EEG/fMRI Analysis Computational Neuroscience Models ">
+      <div class="pr-d">
+        <span class="rank">27</span>
+        <span>2018-08-12</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1808-03958/">Neural System Identification with Spike-triggered Non-negative Matrix Factorization</a></h3>
+        <p class="dek2">Taken together, these results corroborate that STNMF is a useful method for deciphering the structure of neuronal circuits.</p>
+        <div class="pm">
+          <span>Shanshan Jia, Zhaofei Yu, Arno Onken, Yonghong Tian, Tiejun Huang, Jian K. Liu</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/neural-coding/">Neural Coding</a>
+          
+          
+          <span class="chip">difficulty 5/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.026</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+    <li class="pr" data-id="1903.04377" data-topics="eeg-fmri-analysis connectomics " data-score="0.021405" data-published="2019-03-11" data-cited="0" data-search="SleepNet: Automated Sleep Analysis via Dense Convolutional Neural Network Using Physiological Time Series Bahareh Pourbabaee Matthew Howe-Patterson Matthew Patterson Frederic Benard In this work, a dense recurrent convolutional neural network (DRCNN) was constructed to detect sleep disorders including arousal, apnea and hypopnea using Polysomnography (PSG) measurement channels provided in the 2018 Physionet challenge database. Our model structure is composed of multiple dense convolutional units (DCU) followed by a bidirectional long-short term memory (LSTM) layer followed by a softmax output layer. The sleep events including sleep stages, arousal regions and multiple types of apnea and hypopnea are manually annotated by experts which enables us to train our proposed network using a multi-task learning mechanism. Three binary cross-entropy loss functions corresponding to sleep/wake, target arousal and apnea-hypopnea/normal detection tasks are summed up to generate our overall network loss function that is optimized using the Adam method. Our model performance was evaluated using two metrics: the area under the precision-recall curve (AUPRC) and the area under the receiver operating characteristic curve (AUROC). To measure our model generalization, 4-fold cross-validation was also performed. For training, our model was applied to full night recording data. Finally, the average AUPRC and AUROC values associated with the arousal detection task were 0.505 and 0.922, respectively on our testing dataset. An ensemble of four models trained on different data folds improved the AUPRC and AUROC to 0.543 and 0.931, respectively. Our proposed algorithm achieved the first place in the official stage of the 2018 Physionet challenge for detecting sleep arousals with AUPRC of 0.54 on the blind testing dataset. EEG/fMRI Analysis Connectomics ">
+      <div class="pr-d">
+        <span class="rank">28</span>
+        <span>2019-03-11</span>
+        <span class="src src-arxiv">arxiv</span>
+      </div>
+      <div>
+        <h3><a href="/research-forge-neuro-computation-site/papers/1903-04377/">SleepNet: Automated Sleep Analysis via Dense Convolutional Neural Network Using Physiological Time Series</a></h3>
+        <p class="dek2">In this work, a dense recurrent convolutional neural network (DRCNN) was constructed to detect sleep disorders including arousal, apnea and hypopnea using Polysomnography (PSG) measurement channels provided in the 2018 …</p>
+        <div class="pm">
+          <span>Bahareh Pourbabaee, Matthew Howe-Patterson, Matthew Patterson, Frederic Benard</span>
+          <a class="topic" href="/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/">EEG/fMRI Analysis</a>
+          
+          
+          <span class="chip">difficulty 4/5</span>
+        </div>
+      </div>
+      <div class="pr-n">
+        <span>0.021</span>
+        <small>score</small>
+        <span class="cites">0 cites</span>
+      </div>
+    </li>
+    
+  </ol>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-neuro-computation-site/">
+          <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+          <span>Research Forge — Neuro-Computation</span>
+        </a>
+        <p>Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.</p>
+        <p class="muted">Week 2026-W52 · 28 papers · 9 topics · 4 prototypes · 1 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Code Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-neuro-computation-site/library/">Datasets &amp; tools</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a><a href="/research-forge-neuro-computation-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-neuro-computation-site/assets/site.js" defer></script>
+</body>
+</html>

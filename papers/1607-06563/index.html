@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Leaky Integrate-and-Fire Neuron under Poisson Stimulation · Research Forge — Neuro-Computation</title>
+  <meta name="description" content="Leaky Integrate-and-Fire Neuron under Poisson Stimulation — We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process. We develop a method, which allows one to obtain the first passage time pr…">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-neuro-computation-site">
+  <link rel="stylesheet" href="/research-forge-neuro-computation-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-neuro-computation-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-neuro-computation-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-neuro-computation-site/papers/1607-06563/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-neuro-computation-site/" aria-label="Research Forge — Neuro-Computation home">
+      <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+      <span>Research Forge — Neuro-Computation</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-neuro-computation-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+        <a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-neuro-computation-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-neuro-computation-site/papers/">Papers</a><span aria-hidden="true">/</span><span>1607.06563</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><a href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a><span>Rank #5</span></p>
+  <h1>Leaky Integrate-and-Fire Neuron under Poisson Stimulation</h1>
+  <p class="dek">We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</p>
+  <p class="authors">K. Kravchuk</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/1607.06563v1" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/1607.06563v1" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-neuro-computation-site/papers/1607-06563/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-neuro-computation-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week 2026-W52 · rank #5 · score 0.0852 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process. We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</p>
+      
+
+      
+      
+      <h2>Structured summary</h2>
+      <div class="warnbox">Generated by the pipeline from the abstract with model <code>mock-summarizer-v1</code> · confidence 0.606 · original wording · every key number carries a source link.</div>
+      <dl class="kv">
+        <dt>Problem</dt><dd>We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process.</dd>
+        <dt>Method</dt><dd>We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</dd>
+        <dt>Key result</dt><dd>We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</dd>
+        <dt>Claimed novelty</dt><dd>We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</dd>
+        <dt>Assumptions</dt><dd><ul><li>We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process.</li></ul></dd>
+        <dt>Limitations</dt><dd><ul><li>Not explicitly stated in the abstract.</li></ul></dd>
+        <dt>Datasets</dt><dd>—</dd>
+        
+      </dl>
+      
+      
+      
+
+      
+      <h2 id="implementation">Implementation</h2>
+      <p style="font-size:14.5px;color:var(--muted)">A runnable, property-tested prototype was generated for this paper by the pipeline. Source code, tests, benchmark and the audited reproduction report are shown below and on the prototype page.</p>
+      <div class="impl-meta">
+        <span class="tag">lif_hh_simulator</span>
+        <span class="status st-not_attempted">not_attempted</span>
+        <span class="chip">5 verification tests</span><span class="chip">verdict: NOT ATTEMPTED</span>
+      </div>
+      
+      <details class="codebox" open>
+        <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>&quot;&quot;&quot;Leaky integrate-and-fire (LIF) and Hodgkin-Huxley single-compartment neuron models.
+Educational simulation of neuron models — NOT MEDICAL ADVICE.
+&quot;&quot;&quot;
+from __future__ import annotations
+import math
+
+# LIF parameters
+TAU_M = 20.0       # ms
+V_REST = -65.0     # mV
+V_TH = -50.0       # mV
+V_RESET = -70.0    # mV
+R_IN = 10.0        # MOhm -&gt; 1 nA gives 10 mV
+T_REF = 2.0        # ms refractory
+
+
+def lif_step(v, i_na, dt, refractory_left=0.0):
+    &quot;&quot;&quot;One Euler step of the LIF neuron. Returns (v, spiked, refractory_left).&quot;&quot;&quot;
+    if refractory_left &gt; 0:
+        return V_RESET, False, max(0.0, refractory_left - dt)
+    dv = (V_REST - v + R_IN * i_na) / TAU_M
+    v_new = v + dt * dv
+    if v_new &gt;= V_TH:
+        return V_RESET, True, T_REF
+    return v_new, False, 0.0
+
+
+def simulate_lif(i_na, t_ms=200.0, dt=0.05, v0=V_REST):
+    &quot;&quot;&quot;Return spike count and membrane trace for constant input current.&quot;&quot;&quot;
+    v = float(v0)
+    refl = 0.0
+    spikes = 0
+    trace = []
+    for _ in range(int(t_ms / dt)):
+        v, spiked, refl = lif_step(v, i_na, dt, refl)
+        spikes += int(spiked)
+        trace.append(v)
+    return spikes, trace
+
+
+# Hodgkin-Huxley classic squid axon parameters
+C_M = 1.0
+G_NA, G_K, G_L = 120.0, 36.0, 0.3
+E_NA, E_K, E_L = 50.0, -77.0, -54.4
+
+
+def _alpha_beta(v):
+    def safe_expm1(x):
+        return math.expm1(x) if abs(x) &gt; 1e-9 else x
+
+    an = 0.01 * (v + 55.0) / (-safe_expm1(-(v + 55.0) / 10.0))
+    bn = 0.125 * math.exp(-(v + 65.0) / 80.0)
+    am = 0.1 * (v + 40.0) / (-safe_expm1(-(v + 40.0) / 10.0))
+    bm = 4.0 * math.exp(-(v + 65.0) / 18.0)
+    ah = 0.07 * math.exp(-(v + 65.0) / 20.0)
+    bh = 1.0 / (1.0 + math.exp(-(v + 35.0) / 10.0))
+    return an, bn, am, bm, ah, bh
+
+
+def hh_step(state, i_ext, dt=0.01):
+    &quot;&quot;&quot;One Euler step of Hodgkin-Huxley. state = (v, n, m, h).&quot;&quot;&quot;
+    v, n, m, h = state
+    an, bn, am, bm, ah, bh = _alpha_beta(v)
+    ina = G_NA * m**3 * h * (v - E_NA)
+    ik = G_K * n**4 * (v - E_K)
+    il = G_L * (v - E_L)
+    dv = (i_ext - ina - ik - il) / C_M
+    dn = an * (1 - n) - bn * n
+    dm = am * (1 - m) - bm * m
+    dh = ah * (1 - h) - bh * h
+    return (v + dt * dv, n + dt * dn, m + dt * dm, h + dt * dh)
+
+
+def simulate_hh(i_ext=10.0, t_ms=50.0, dt=0.01, v0=-65.0):
+    n0, m0, h0 = 0.3177, 0.0529, 0.5961
+    state = (v0, n0, m0, h0)
+    vs = []
+    for _ in range(int(t_ms / dt)):
+        state = hh_step(state, i_ext, dt)
+        vs.append(state[0])
+    return vs
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import sys
+from pathlib import Path
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_lif_subthreshold_no_spike_and_decays_to_rest():
+    &quot;&quot;&quot;Subthreshold current produces no spikes and relaxes toward rest&quot;&quot;&quot;
+    spikes, trace = method.simulate_lif(0.2, t_ms=100.0)
+    assert spikes == 0
+    assert abs(trace[-1] - (-65.0 + 0.2 * method.R_IN)) &lt; 0.2
+
+
+def test_lif_suprathreshold_spikes_and_fi_monotonic():
+    &quot;&quot;&quot;Suprathreshold current elicits spikes; spike count increases with current&quot;&quot;&quot;
+    low, _ = method.simulate_lif(2.0, t_ms=300.0)
+    high, _ = method.simulate_lif(4.0, t_ms=300.0)
+    assert low &gt; 0 and high &gt; low
+
+
+def test_lif_refractory_blocks_immediate_respike():
+    &quot;&quot;&quot;After a spike the membrane is held at reset during the refractory period&quot;&quot;&quot;
+    v, spiked, refl = method.lif_step(method.V_TH - 0.01, 10.0, 0.1)
+    assert spiked and refl == method.T_REF
+    v2, spiked2, _ = method.lif_step(v, 10.0, 0.1, refl)
+    assert not spiked2 and v2 == method.V_RESET
+
+
+def test_hh_resting_potential_and_action_potential():
+    &quot;&quot;&quot;HH neuron rests near -65 mV and fires a spike above 0 mV under 10 uA/cm^2&quot;&quot;&quot;
+    rest = method.simulate_hh(i_ext=0.0, t_ms=20.0)
+    assert abs(rest[-1] - (-65.0)) &lt; 1.0
+    vs = method.simulate_hh(i_ext=10.0, t_ms=20.0)
+    assert max(vs) &gt; 0.0
+</code></pre>
+      </details>
+      
+      
+      <details class="codebox">
+        <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+        <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    spikes, _ = method.simulate_lif(3.0, t_ms=300.0)
+    vs = method.simulate_hh(i_ext=10.0, t_ms=20.0)
+    out = {&quot;deterministic&quot;: True, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;lif_spike_count_300ms&quot;: {&quot;mean&quot;: spikes, &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;spike count&quot;, &quot;firing rate&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;},
+               &quot;hh_peak_voltage_mV&quot;: {&quot;mean&quot;: max(vs), &quot;std&quot;: 0.0, &quot;n&quot;: 1, &quot;deterministic&quot;: True, &quot;aliases&quot;: [&quot;peak voltage&quot;, &quot;action potential amplitude&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;hh_spike_above_zero_mV&quot;, &quot;passed&quot;: max(vs) &gt; 0}, {&quot;name&quot;: &quot;lif_fires&quot;, &quot;passed&quot;: spikes &gt; 0}]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+      </details>
+      
+      <div class="runrow"><strong>Run it</strong><code>cd 1607-06563 &amp;&amp; PYTHONPATH=src python -m pytest tests -q &amp;&amp; PYTHONPATH=src python benchmark.py --out results/measurements.json</code></div>
+      <p><a class="btn pri" href="/prototypes/1607-06563/">Open full prototype &amp; reproduction report →</a></p>
+      
+
+      
+      
+      <h2>Buildability analysis</h2>
+      <div class="ratings">
+        <div class="rating"><span class="big">4/5</span><strong>Reproducibility difficulty</strong><p>baseline: method requires re-implementation from the abstract; +1: no code link found; -1: matches a domain prototype template (lif_hh_simulator); +1: no reported numeric results in the abstract</p></div>
+        <div class="rating"><span class="big">3/5</span><strong>Application potential</strong><p>baseline: potential for adaptation is plausible but unverified; +1: aligned with a practical prototype template (lif_hh_simulator)</p></div>
+      </div>
+      <dl class="kv">
+        <dt>Method family</dt><dd>lif_hh_simulator</dd>
+        <dt>Algorithm steps</dt><dd><ol><li>We consider a single Leaky integrate-and-fire neuron stimulated with Poisson process.</li><li>We develop a method, which allows one to obtain the first passage time probability density function without any additional approximations.</li></ol></dd>
+        <dt>Inputs</dt><dd>paper abstract and metadata; toy/synthetic inputs per template lif_hh_simulator</dd>
+        <dt>Outputs</dt><dd>measured properties / benchmark results; REPRODUCTION_REPORT.md</dd>
+        <dt>Compute needs</dt><dd>CPU-sufficient prototype; original compute not fully specified in the abstract.</dd>
+        <dt>Datasets</dt><dd>—</dd>
+        
+        
+      </dl>
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2016-07-22</dd></div>
+        <div><dt>Rank</dt><dd>#5 · 0.0852</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 1607.06563v1</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+        <li>
+          <div class="frow"><span>recency</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">age 3804d, half-life 45d</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>citation velocity</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0.0 cites/yr, 0 total</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>author signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">0% match to configured author signals</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>venue signal</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">venue=unknown</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>code data</span><b>0.000</b></div>
+          <div class="bar"><i style="width: 0%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">code=False, datasets=0</p>
+        </li>
+        
+        <li>
+          <div class="frow"><span>domain relevance</span><b>0.085</b></div>
+          <div class="bar"><i style="width: 8.5%"></i></div>
+          <p class="muted" style="font-size:11.5px;margin:4px 0 0">1 keyword hits, embedding similarity to 11 seeds</p>
+        </li>
+        
+      </ul>
+    </div>
+    
+    <div class="card">
+      <h3>Topics</h3>
+      <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-neuro-computation-site/topics/computational-neuroscience/">Computational Neuroscience Models</a><span style="font:600 11px var(--mono);color:var(--muted)">0.293</span></div><div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:7px"><a class="tag" href="/research-forge-neuro-computation-site/topics/brain-computer-interfaces/">Brain-Computer Interfaces</a><span style="font:600 11px var(--mono);color:var(--muted)">0.205</span></div>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Prototype &amp; report</h3>
+      <p style="font-size:13px;color:var(--muted)">Template <code>lif_hh_simulator</code></p>
+      <p><span class="status st-not_attempted">not_attempted</span></p>
+      <a class="btn" href="/research-forge-neuro-computation-site/prototypes/1607-06563/">Open prototype &amp; reproduction report →</a>
+    </div>
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/1607.06563v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-neuro-computation-site/">
+          <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+          <span>Research Forge — Neuro-Computation</span>
+        </a>
+        <p>Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.</p>
+        <p class="muted">Week 2026-W52 · 28 papers · 9 topics · 4 prototypes · 1 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Code Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-neuro-computation-site/library/">Datasets &amp; tools</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a><a href="/research-forge-neuro-computation-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-neuro-computation-site/assets/site.js" defer></script>
+</body>
+</html>

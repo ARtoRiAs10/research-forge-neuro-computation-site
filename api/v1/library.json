@@ -1,0 +1,67 @@
+{
+  "domain": "neuro-computation",
+  "library": {
+    "datasets": [
+      {
+        "name": "MATH",
+        "count": 2
+      },
+      {
+        "name": "MNIST",
+        "count": 2
+      },
+      {
+        "name": "EMNISE",
+        "count": 1
+      },
+      {
+        "name": "ImageNet",
+        "count": 1
+      },
+      {
+        "name": "Thessaloniki",
+        "count": 1
+      }
+    ],
+    "tools": [
+      "Brian2",
+      "NEST",
+      "snnTorch",
+      "MNE-Python",
+      "Nilearn",
+      "PyTorch",
+      "JAX"
+    ],
+    "sources": {
+      "arxiv_categories": [
+        "q-bio.NC",
+        "cs.NE",
+        "cs.LG",
+        "stat.ML"
+      ],
+      "arxiv_query": "cat:q-bio.NC OR cat:cs.NE OR cat:cs.LG OR cat:stat.ML",
+      "openalex": false,
+      "semantic_scholar": true,
+      "crossref": true,
+      "biorxiv": true,
+      "ntrs": false,
+      "metadata_sources": [
+        "OpenNeuro",
+        "MNE sample dataset"
+      ],
+      "max_results_per_run": 60,
+      "lookback_days": 30
+    },
+    "metadata_sources": [
+      "OpenNeuro",
+      "MNE sample dataset"
+    ],
+    "eval": {},
+    "method_families": [
+      "lif_hh_simulator",
+      "stdp_demo",
+      "eeg_decoding",
+      "snn_classifier"
+    ]
+  }
+}

@@ -1,0 +1,44 @@
+# Library — Neuro-Computation
+
+## Datasets mentioned
+
+- MATH (2 papers)
+- MNIST (2 papers)
+- EMNISE (1 papers)
+- ImageNet (1 papers)
+- Thessaloniki (1 papers)
+
+## Tool stack
+
+- Brian2
+- NEST
+- snnTorch
+- MNE-Python
+- Nilearn
+- PyTorch
+- JAX
+
+## Data sources
+
+```json
+{
+  "arxiv_categories": [
+    "q-bio.NC",
+    "cs.NE",
+    "cs.LG",
+    "stat.ML"
+  ],
+  "arxiv_query": "cat:q-bio.NC OR cat:cs.NE OR cat:cs.LG OR cat:stat.ML",
+  "openalex": false,
+  "semantic_scholar": true,
+  "crossref": true,
+  "biorxiv": true,
+  "ntrs": false,
+  "metadata_sources": [
+    "OpenNeuro",
+    "MNE sample dataset"
+  ],
+  "max_results_per_run": 60,
+  "lookback_days": 30
+}
+```
