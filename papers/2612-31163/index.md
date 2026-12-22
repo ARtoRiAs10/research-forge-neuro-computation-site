@@ -4,7 +4,7 @@
 - Authors: Shivanshi Asthana, Erwan Koch, Sven Kotlarski, Tom Beucler
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.2952
+- Rank: #42 · Score: 0.2915
 - Topics: Neuromorphic Hardware
 
 ## Abstract

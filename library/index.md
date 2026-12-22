@@ -2,12 +2,16 @@
 
 ## Datasets mentioned
 
-- MATH (3 papers)
-- CIFAR-10 (1 papers)
+- MATH (10 papers)
+- CIFAR-10 (2 papers)
+- GSM8K (2 papers)
+- CIFAR-100 (1 papers)
 - FI-2010 (1 papers)
 - ImageNet (1 papers)
+- MMLU (1 papers)
 - ONT (1 papers)
 - Penn Treebank (1 papers)
+- WikiText-103 (1 papers)
 
 ## Tool stack
 

@@ -4,7 +4,7 @@
 - Authors: Jorge Martínez Martín, Jordi Duch, Alejandro Mata Ali, Miguel Franco Hernando, Sergio Muñiz Subiñas, Javier Sedano, Kevin Monsálvez Pozo
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.3151
+- Rank: #28 · Score: 0.3114
 - Topics: Connectomics
 
 ## Abstract

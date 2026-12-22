@@ -1,0 +1,431 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Robust Cross Subject EEG Decoding via Distributional Variance Modeling · Research Forge — Neuro-Computation</title>
+  <meta name="description" content="Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-neuro-computation-site">
+  <link rel="stylesheet" href="/research-forge-neuro-computation-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-neuro-computation-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-neuro-computation-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-neuro-computation-site/prototypes/2612-35103/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-neuro-computation-site/" aria-label="Research Forge — Neuro-Computation home">
+      <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+      <span>Research Forge — Neuro-Computation</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-neuro-computation-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+        <a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-neuro-computation-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><span aria-hidden="true">/</span><span>2612-35103</span></nav>
+  <p class="kicker"><i></i>Template <code>eeg_decoding</code><span class="status st-not_attempted">not_attempted</span></p>
+  <h1>Robust Cross Subject EEG Decoding via Distributional Variance Modeling</h1>
+  <p class="dek">Property-level prototype with passing verification tests, a seeded benchmark artifact and an audited reproduction report.</p>
+  <div class="mast-foot">
+    <dl class="ticker">
+      <div><dt>Difficulty</dt><dd>4/5</dd></div>
+      <div><dt>Potential</dt><dd>4/5</dd></div>
+      <div><dt>Tests</dt><dd>4</dd></div>
+      <div><dt>Verdict</dt><dd style="font-size:20px;padding-top:6px">NOT ATTEMPTED</dd></div>
+    </dl>
+    <div class="kit">
+      <a class="btn pri" href="/research-forge-neuro-computation-site/papers/2612-35103/">Paper page →</a>
+      <a class="btn" href="/research-forge-neuro-computation-site/prototypes/2612-35103/index.md">Markdown twin</a>
+    </div>
+  </div>
+</section>
+<section class="w twocol">
+  <div class="prose">
+    <div class="warnbox">This prototype is an educational / toy-scale reproduction. Read <code>REPRODUCTION_REPORT.md</code> below before relying on any number. Reports are generated from <code>reproduction_report.json</code> and pass automated honesty checks before publication.</div>
+    
+    <h2 id="implementation">Implementation</h2>
+    <div class="impl-meta"><span class="tag">eeg_decoding</span><span class="status st-not_attempted">not_attempted</span><span class="chip">4 verification tests</span></div>
+    <details class="codebox" open>
+      <summary><span>Core implementation · <code>src/method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>&quot;&quot;&quot;Synthetic multi-subject EEG band-power decoding with subject-wise split leakage check.
+Uses synthetic public-style data only — NOT MEDICAL ADVICE. No real patient data.
+&quot;&quot;&quot;
+from __future__ import annotations
+import numpy as np
+
+
+def make_subjects(n_subjects=12, trials_per_subject=24, seed=0):
+    &quot;&quot;&quot;Synthetic band-power features (4 bands) with subject-specific gain/offset.&quot;&quot;&quot;
+    rng = np.random.default_rng(seed)
+    X, y, subjects = [], [], []
+    for s in range(n_subjects):
+        gain = rng.uniform(0.7, 1.4, size=4)
+        offset = rng.uniform(-0.5, 0.5, size=4)
+        for t in range(trials_per_subject):
+            label = t % 2
+            base = np.array([1.0, 0.4, 0.3, 0.2]) if label == 0 else np.array([0.3, 0.9, 0.7, 0.5])
+            # subject-specific amplitude and noise; signal present in all subjects
+            feat = base * gain + offset + rng.normal(0, 0.35, size=4)
+            X.append(feat)
+            y.append(label)
+            subjects.append(s)
+    return np.array(X), np.array(y), np.array(subjects)
+
+
+def leakage_check(train_subjects, test_subjects):
+    &quot;&quot;&quot;Return True iff train and test subject sets are disjoint.&quot;&quot;&quot;
+    return len(set(map(int, train_subjects)) &amp; set(map(int, test_subjects))) == 0
+
+
+def subject_split(subjects, n_train_subjects=8):
+    uniq = sorted(set(map(int, subjects)))
+    train_s = set(uniq[:n_train_subjects])
+    test_s = set(uniq[n_train_subjects:])
+    train_idx = np.array([i for i, s in enumerate(subjects) if int(s) in train_s])
+    test_idx = np.array([i for i, s in enumerate(subjects) if int(s) in test_s])
+    if not leakage_check(subjects[train_idx], subjects[test_idx]):
+        raise AssertionError(&quot;subject leakage detected&quot;)
+    return train_idx, test_idx
+
+
+class NearestCentroid:
+    def fit(self, X, y):
+        self.classes_ = sorted(set(map(int, y)))
+        self.centroids_ = {c: X[np.asarray(y) == c].mean(axis=0) for c in self.classes_}
+        return self
+
+    def predict(self, X):
+        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)
+        return np.array(self.classes_)[np.argmin(dists, axis=1)]
+
+
+def accuracy(y_true, y_pred):
+    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))
+
+
+def run_decoding(seed=0):
+    X, y, subjects = make_subjects(seed=seed)
+    tr, te = subject_split(subjects)
+    clf = NearestCentroid().fit(X[tr], y[tr])
+    acc = accuracy(y[te], clf.predict(X[te]))
+    # Permutation baseline: shuffle test labels
+    rng = np.random.default_rng(seed + 123)
+    perm_acc = accuracy(rng.permutation(y[te]), clf.predict(X[te]))
+    return {&quot;accuracy&quot;: acc, &quot;permutation_accuracy&quot;: perm_acc, &quot;n_train&quot;: int(len(tr)), &quot;n_test&quot;: int(len(te)), &quot;leakage_free&quot;: True}
+</code></pre>
+    </details>
+    
+    <details class="codebox">
+      <summary><span>Verification tests · <code>tests/test_method.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>import sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / &quot;src&quot;))
+import method
+
+
+def test_subject_wise_split_has_no_leakage():
+    &quot;&quot;&quot;Subject-wise train/test split keeps subjects disjoint (leakage check passes)&quot;&quot;&quot;
+    X, y, subjects = method.make_subjects(seed=0)
+    tr, te = method.subject_split(subjects)
+    assert len(tr) &gt; 0 and len(te) &gt; 0
+    assert method.leakage_check(subjects[tr], subjects[te])
+    assert set(subjects[tr]).isdisjoint(set(subjects[te]))
+
+
+def test_leakage_check_detects_overlap():
+    &quot;&quot;&quot;Leakage check returns False when a subject appears in both splits&quot;&quot;&quot;
+    assert method.leakage_check([0, 1, 2], [2, 3]) is False
+    assert method.leakage_check([0, 1], [2, 3]) is True
+
+
+def test_decoding_above_chance_on_synthetic_data():
+    &quot;&quot;&quot;Subject-wise decoding accuracy clearly exceeds chance (0.5)&quot;&quot;&quot;
+    res = method.run_decoding(seed=0)
+    assert res[&quot;accuracy&quot;] &gt; 0.7
+    assert res[&quot;permutation_accuracy&quot;] &lt; 0.75
+
+
+def test_feature_dimensions():
+    &quot;&quot;&quot;Feature matrix has 4 band-power features per trial; labels are binary&quot;&quot;&quot;
+    X, y, subjects = method.make_subjects(seed=0)
+    assert X.shape[1] == 4
+    assert set(y.tolist()) == {0, 1}
+    assert len(X) == len(y) == len(subjects)
+</code></pre>
+    </details>
+    
+    
+    <details class="codebox">
+      <summary><span>Benchmark · <code>benchmark.py</code></span><button class="copy-btn" type="button" data-copy>Copy</button></summary>
+      <pre class="code"><code>import argparse, json, sys
+from pathlib import Path
+import numpy as np
+sys.path.insert(0, &quot;src&quot;)
+import method
+
+def main():
+    ap = argparse.ArgumentParser(); ap.add_argument(&quot;--seeds&quot;, type=int, default=5); ap.add_argument(&quot;--out&quot;, default=&quot;results/measurements.json&quot;)
+    a = ap.parse_args()
+    accs, perms = [], []
+    for s in range(a.seeds):
+        r = method.run_decoding(seed=s)
+        accs.append(r[&quot;accuracy&quot;]); perms.append(r[&quot;permutation_accuracy&quot;])
+    out = {&quot;deterministic&quot;: False, &quot;seeds&quot;: list(range(a.seeds)),
+           &quot;measurements&quot;: {
+               &quot;subjectwise_accuracy&quot;: {&quot;mean&quot;: float(np.mean(accs)), &quot;std&quot;: float(np.std(accs)), &quot;n&quot;: a.seeds, &quot;deterministic&quot;: False, &quot;aliases&quot;: [&quot;accuracy&quot;, &quot;decoding accuracy&quot;, &quot;classification accuracy&quot;], &quot;evidence&quot;: &quot;results/measurements.json&quot;},
+               &quot;permutation_baseline_accuracy&quot;: {&quot;mean&quot;: float(np.mean(perms)), &quot;std&quot;: float(np.std(perms)), &quot;n&quot;: a.seeds, &quot;deterministic&quot;: False, &quot;aliases&quot;: [], &quot;evidence&quot;: &quot;results/measurements.json&quot;}},
+           &quot;properties&quot;: [{&quot;name&quot;: &quot;subject_wise_split_leakage_free&quot;, &quot;passed&quot;: True}],
+           &quot;missing_inputs&quot;: [&quot;Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.&quot;]}
+    Path(a.out).parent.mkdir(parents=True, exist_ok=True)
+    Path(a.out).write_text(json.dumps(out, indent=2))
+if __name__ == &quot;__main__&quot;:
+    main()
+</code></pre>
+    </details>
+    
+    
+    <h2>README</h2>
+    <pre class="md"># Robust Cross Subject EEG Decoding via Distributional Variance Modeling
+
+- **Paper:** [2612.35103](https://arxiv.org/abs/2612.35103v1)
+- **Prototype template:** `eeg_decoding` — EEG Decoding Pipeline (with leakage check)
+- **Generated:** 2026-12-22T14:43:55.710268+00:00
+
+## What
+
+Synthetic multi-subject EEG band-power decoding pipeline with an explicit subject-wise split leakage check and label-permutation baseline.
+
+Pipeline summary of the paper (original wording, from the abstract only):
+
+&gt; The current challenges for further improvement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantly impacts the model&#39;s performance on signals from unseen subjects; 2) unidentified sources of noise and corruptions pose challenge towards the robustness and generalization ability of the model; 3) the scale of brain signal datasets is usually limited owing to data gathering and labeling expenses, making it necessary to mitigate overfitting during the training process.
+
+## Why
+
+This prototype re-implements the core mathematical or algorithmic mechanism at
+toy / property-test scale so that its behaviour can be tested against analytic
+limits. It is **not** a full-scale reproduction of the paper&#39;s experiments.
+
+## How
+
+```bash
+PYTHONPATH=src python -m pytest tests -q
+PYTHONPATH=src python benchmark.py --out results/measurements.json
+```
+
+Open `demo.ipynb` for a notebook walkthrough. Results are written to
+`results/measurements.json`; verification logs to `logs/validation.log`; the
+audited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.
+
+## Assumptions
+
+- Synthetic multi-subject band-power features standing in for public de-identified data.
+- Subject-wise train/test split verified by an explicit leakage check.
+- Simple linear classifier; results are not clinical findings.
+
+
+## Tool stack (domain)
+
+Brian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX
+
+## Notices
+
+- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.
+- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.
+- NOT MEDICAL ADVICE — educational decoding pipeline on synthetic public-style data.
+
+
+## Reproduction status
+
+See `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts
+and pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.
+</pre>
+    <h2 id="reproduction-report">Reproduction Report</h2>
+    <pre class="md"># Reproduction Report: Robust Cross Subject EEG Decoding via Distributional Variance Modeling
+
+## 0. Summary
+
+Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.
+
+## 1. Metadata
+
+- Paper id: 2612.35103
+- URL: https://arxiv.org/abs/2612.35103v1
+- Version/date: 2026-12-21
+- Report date: 2026-12-22T14:43:57.892124+00:00
+- Prototype commit: 1ec831f
+- Generator: research-forge-reproduction/1.0
+- Report JSON: reproduction_report.json (report_version 1.0)
+
+## 2. Scope
+
+Claims in scope and out of scope (see table in section 3). &quot;Reproduction&quot; here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.
+
+- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.
+
+## 3. Results vs Paper
+
+| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |
+|---|---|---|---|---|---|---|---|
+| C1 | qualitative result | [PAPER] The current challenges for further improvement of decoding performance involve: 1) substantial variability in signal patterns across different subjects which significantly impacts the model&#39;s performa (https://arxiv.org/abs/2612.35103v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |
+
+No figure is generated for a claim with no measured value.
+
+## 4. Verification Tests
+
+| Test | What it checks | Result | Command |
+|---|---|---|---|
+| test_subject_wise_split_has_no_leakage | Subject-wise train/test split keeps subjects disjoint (leakage check passes) | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_leakage_check_detects_overlap | Leakage check returns False when a subject appears in both splits | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_decoding_above_chance_on_synthetic_data | Subject-wise decoding accuracy clearly exceeds chance (0.5) | PASS | PYTHONPATH=src python -m pytest tests -q |
+| test_feature_dimensions | Feature matrix has 4 band-power features per trial; labels are binary | PASS | PYTHONPATH=src python -m pytest tests -q |
+
+## 5. Implementation Fidelity
+
+| Item | Status | Note |
+|---|---|---|
+| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |
+| Official reference code | Not compared | No reference code was executed in this run |
+
+## 6. Deviations Log
+
+- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.
+
+## 7. Failure &amp; Discrepancy Analysis
+
+- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.
+
+## 8. Experimental Environment
+
+- OS: Linux 7.0.0-1024-azure
+- Python: 3.12.16
+- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4
+- Hardware: x86_64; CPUs=4
+- Seeds: [0, 1, 2, 3, 4]
+- Total runtime: 1.557 s; approximate cost: $0.00
+
+## 9. How to Reproduce
+
+```bash
+cd /home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-35103
+PYTHONPATH=src python -m pytest tests -q
+PYTHONPATH=src python benchmark.py --out results/measurements.json
+```
+
+Commands were verified by execution.
+
+## 10. Limitations &amp; Threats to Validity
+
+- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.
+- The paper&#39;s full datasets, compute budget and proprietary details were not available.
+- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.
+- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.
+- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.
+
+## 11. Application Notes
+
+- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.
+- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.
+
+## 12. Provenance &amp; Audit Trail
+
+- prototype_path=/home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-35103
+- code_commit=1ec831f
+- generated_by=research-forge reproduction auditor
+- llm_provider=mock (no cost)
+- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.
+- Missing input: Official reference code was not executed.
+- Missing input: Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.
+- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.
+- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.
+</pre>
+  </div>
+  <aside class="side">
+    
+    <div class="card">
+      <h3>Audit summary</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Overall verdict</dt><dd>NOT ATTEMPTED</dd></div>
+        <div><dt>Confidence</dt><dd>Medium</dd></div>
+        <div><dt>Claims scoped</dt><dd>1</dd></div>
+        <div><dt>Verification tests</dt><dd>4</dd></div>
+      </dl>
+    </div>
+    
+    <div class="card">
+      <h3>Files</h3>
+      <ul class="tlist">
+        <li><code>README.md</code></li><li><code>benchmark.py</code></li><li><code>demo.ipynb</code></li><li><code>requirements.txt</code></li><li><code>src/method.py</code></li><li><code>tests/test_method.py</code></li>
+      </ul>
+    </div>
+  </aside>
+</section>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-neuro-computation-site/">
+          <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+          <span>Research Forge — Neuro-Computation</span>
+        </a>
+        <p>Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.</p>
+        <p class="muted">Week 2026-W52 · 180 papers · 9 topics · 2 prototypes · 22 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Code Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-neuro-computation-site/library/">Datasets &amp; tools</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a><a href="/research-forge-neuro-computation-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-neuro-computation-site/assets/site.js" defer></script>
+</body>
+</html>

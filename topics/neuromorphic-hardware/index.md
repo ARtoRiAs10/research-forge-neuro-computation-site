@@ -2,5 +2,6 @@
 
 Neuromorphic chips, memristors, in-memory computing.
 
-- [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](/research-forge-neuro-computation-site/papers/2612-31163/index.md) — score 0.295
-- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-neuro-computation-site/papers/2612-31335/index.md) — score 0.361
+- [Orthopoxvirus in a Bronze Age human](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774904/index.md) — score 0.292
+- [ALP-FINEv1.0: Investigating kilometre-scale super-resolution for bias-corrected climate projections over Switzerland](/research-forge-neuro-computation-site/papers/2612-31163/index.md) — score 0.292
+- [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-neuro-computation-site/papers/2612-31335/index.md) — score 0.357

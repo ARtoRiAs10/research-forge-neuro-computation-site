@@ -4,7 +4,7 @@
 - Authors: Levon Papikyan, Elliot Lichtman, Awni Altabaa, John Lafferty
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #8 · Score: 0.3666
+- Rank: #18 · Score: 0.3630
 - Topics: Computational Neuroscience Models
 
 ## Abstract

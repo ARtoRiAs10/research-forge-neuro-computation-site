@@ -4,7 +4,7 @@
 - Authors: Serantes, D., Gallo, D., Garcia, A., Gonzalez, J., Mendoza, M., Lagos, P., Torterolo, P., Cavelli, M. L.
 - Published: 2026-12-18 · Venue: bioRxiv
 - Citations: 1 (0 influential)
-- Rank: #22 · Score: 0.2894
+- Rank: #44 · Score: 0.2858
 - Topics: Connectomics
 
 ## Abstract
