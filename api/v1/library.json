@@ -4,26 +4,42 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 10
+        "count": 16
       },
       {
         "name": "CIFAR-10",
-        "count": 2
+        "count": 3
       },
       {
         "name": "GSM8K",
-        "count": 2
+        "count": 3
       },
       {
         "name": "CIFAR-100",
-        "count": 1
+        "count": 2
+      },
+      {
+        "name": "MNIST",
+        "count": 2
       },
       {
         "name": "FI-2010",
         "count": 1
       },
       {
+        "name": "HotpotQA",
+        "count": 1
+      },
+      {
+        "name": "HumanEval",
+        "count": 1
+      },
+      {
         "name": "ImageNet",
+        "count": 1
+      },
+      {
+        "name": "MBPP",
         "count": 1
       },
       {
@@ -36,6 +52,10 @@
       },
       {
         "name": "Penn Treebank",
+        "count": 1
+      },
+      {
+        "name": "SQuAD",
         "count": 1
       },
       {

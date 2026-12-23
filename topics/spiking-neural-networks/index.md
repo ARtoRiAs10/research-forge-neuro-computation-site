@@ -3,4 +3,4 @@
 SNN models, training methods, surrogate gradients.
 
 - [FennecLens: Open Estimation of Age, Sex, Height and Weight from CT](/research-forge-neuro-computation-site/papers/2612-31303/index.md) — score 0.310
-- [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](/research-forge-neuro-computation-site/papers/2612-35007/index.md) — score 0.313
+- [Flexible Reveal-Orders for Reinforcement Learning of Masked Diffusion Language Models](/research-forge-neuro-computation-site/papers/2612-35007/index.md) — score 0.309

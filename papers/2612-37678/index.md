@@ -1,0 +1,16 @@
+# Source-Relative Conditioning for Learning Solution Operators in Heterogeneous Media
+
+- Paper: [2612.37678](https://arxiv.org/abs/2612.37678v1)
+- Authors: Junheng Gao, Qi Xie, Jiangjun Peng
+- Published: 2026-12-22 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+A surrogate for a localized source must predict how the entire solution field changes when the source moves. We study how to communicate the source position to a convolutional network that also receives a heterogeneous coefficient field. At each of five resolutions, we map the signed displacement from the source to each feature location into channelwise multipliers. We compare this construction with broadcasting a learned source vector at the same five sites in a quarter-turn equivariant architecture. We train separate models for first-arrival traveltimes and steady heat conduction. When both the OpenFWI velocity family and source region change, relative conditioning reduces mean absolute traveltime error by 35.2% and 22.8% in the two transfer directions, averaged over three training seeds. For heat conduction, a single training seed gives mean relative $L^2$ errors of 6.560% versus 7.407% on familiar correlation lengths and 5.258% versus 5.785% on longer ones. Restricting heat sources to the central region during training leaves large peripheral errors. Moreover, conditioning at five resolutions increases mean heat imbalance relative to conditioning only at the coarsest resolution. These results distinguish the benefits of spatial source information from the effects of source coverage and discrete conservation.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,31 +4,31 @@
 
 Weekly screened research for the Neuro-Computation domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-neuro-computation-site/api/v1/index.json`.
 
-Counts: 180 papers, 9 topics, 2 prototypes, 22 repositories, 1 issue(s).
+Counts: 270 papers, 9 topics, 2 prototypes, 35 repositories, 1 issue(s).
 
 ## This week
 
-- [Weekly Letter — 2026-W52](/research-forge-neuro-computation-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts. Active topics: eeg-fmri-analysis (16), computational-neuroscience (14), connectomics (12), neural-coding (5), brain-computer-interfaces (5).
+- [Weekly Letter — 2026-W52](/research-forge-neuro-computation-site/issues/2026-W52/index.md): Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference. Active topics: computational-neuroscience (19), eeg-fmri-analysis (12), connectomics (9), brain-computer-interfaces (6), neural-coding (6).
 
 ## Topics
 
 - [Spiking Neural Networks](/research-forge-neuro-computation-site/topics/spiking-neural-networks/index.md): 2 papers. SNN models, training methods, surrogate gradients.
-- [Neuromorphic Hardware](/research-forge-neuro-computation-site/topics/neuromorphic-hardware/index.md): 3 papers. Neuromorphic chips, memristors, in-memory computing.
-- [Brain-Computer Interfaces](/research-forge-neuro-computation-site/topics/brain-computer-interfaces/index.md): 9 papers. BCI decoding, neuroprosthetics, closed-loop stimulation.
-- [Computational Neuroscience Models](/research-forge-neuro-computation-site/topics/computational-neuroscience/index.md): 22 papers. Biophysical neuron and network models, neural dynamics.
-- [Neural Coding](/research-forge-neuro-computation-site/topics/neural-coding/index.md): 9 papers. Population codes, information theory, representational geometry.
-- [Connectomics](/research-forge-neuro-computation-site/topics/connectomics/index.md): 18 papers. Brain connectivity mapping, graph analysis, tractography.
+- [Neuromorphic Hardware](/research-forge-neuro-computation-site/topics/neuromorphic-hardware/index.md): 5 papers. Neuromorphic chips, memristors, in-memory computing.
+- [Brain-Computer Interfaces](/research-forge-neuro-computation-site/topics/brain-computer-interfaces/index.md): 11 papers. BCI decoding, neuroprosthetics, closed-loop stimulation.
+- [Computational Neuroscience Models](/research-forge-neuro-computation-site/topics/computational-neuroscience/index.md): 31 papers. Biophysical neuron and network models, neural dynamics.
+- [Neural Coding](/research-forge-neuro-computation-site/topics/neural-coding/index.md): 11 papers. Population codes, information theory, representational geometry.
+- [Connectomics](/research-forge-neuro-computation-site/topics/connectomics/index.md): 23 papers. Brain connectivity mapping, graph analysis, tractography.
 - [Brain-Inspired ML](/research-forge-neuro-computation-site/topics/brain-inspired-ml/index.md): 1 papers. Biologically plausible learning, predictive coding, attention analogues.
-- [EEG/fMRI Analysis](/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/index.md): 27 papers. Signal processing, decoding and statistical analysis of EEG/fMRI.
-- [Learning Rules](/research-forge-neuro-computation-site/topics/learning-rules/index.md): 4 papers. STDP, Hebbian learning, plasticity and credit assignment.
+- [EEG/fMRI Analysis](/research-forge-neuro-computation-site/topics/eeg-fmri-analysis/index.md): 31 papers. Signal processing, decoding and statistical analysis of EEG/fMRI.
+- [Learning Rules](/research-forge-neuro-computation-site/topics/learning-rules/index.md): 5 papers. STDP, Hebbian learning, plasticity and credit assignment.
 
 ## Top papers
 
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.437, 0 citations
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.431, 0 citations
-- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-neuro-computation-site/papers/2612-31348/index.md) — score 0.420, 0 citations
-- [Weight-Space Programming Doesn't Replace Thinking, But It Can Decide When to Think: Steerable Activation Nudge Decoding](/research-forge-neuro-computation-site/papers/2612-35187/index.md) — score 0.417, 0 citations
-- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.417, 0 citations
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.433, 0 citations
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.427, 0 citations
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-neuro-computation-site/papers/2612-37607/index.md) — score 0.424, 0 citations
+- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-neuro-computation-site/papers/2612-37616/index.md) — score 0.423, 0 citations
+- [Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts](/research-forge-neuro-computation-site/papers/2612-31348/index.md) — score 0.417, 0 citations
 
 ## Prototypes
 

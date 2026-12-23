@@ -1,0 +1,16 @@
+# A developmental transcriptomic atlas of a paper wasp reveals when, where, and in which sex odorant receptors are expressed
+
+- Paper: [10-64898-2026-12-16-774538](https://www.biorxiv.org/content/10.64898/2026.12.16.774538v1)
+- Authors: Brown, R. D., Behrens, C. B., Legan, A. W., Sheehan, M. J.
+- Published: 2026-12-20 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Paper wasps are models for social behavior, communication, and cognition, but the temporal and spatial dynamics of their gene expression are largely undescribed. Here, we leverage a developmental transcriptomic atlas of Polistes fuscatus, spanning first-instar larvae to adult gynes and males across multiple body segments, to explore patterns of gene expression across development. Genes annotated only as uncharacterized proteins were more tissue- and stage-specific than annotated genes and were over-represented among genes upregulated during metamorphosis, indicating that functional annotation is least complete for this developmental period. As a contrast to uncharacterized genes discovered through automated annotation, we examined when, where, and in which sex the manually-annotated odorant receptor is expressed. Given the importance of this gene family for mediating many behaviors in social insects, substantial work has focused on OR evolution and less on its expression patterns. Larvae expressed few ORs, suggesting limited olfactory capabilities. Most ORs and the co-receptor Orco sharply increase expression just before the pupal molt. OR expression was primarily restricted to the antenna, but a small set of ORs was expressed broadly stages and tissues despite minimal non-antennal Orco expression. Broadly expressed ORs exhibited lower synonymous and non-synonymous substitution rates than antenna-restricted ORs, despite similar dN/dS, suggesting reduced sequence divergence without comparable shifts in selection. Unlike ants and social bees, paper wasps showed little sex bias in OR expression, including in the 9-exon subfamily implicated in cuticular hydrocarbon detection, consistent with the extended social lives of Polistes males. A general-purpose atlas can thus delimit sensory capacities and generate hypotheses about gene function in a non-model social insect.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

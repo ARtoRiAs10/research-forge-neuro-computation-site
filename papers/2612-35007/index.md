@@ -4,7 +4,7 @@
 - Authors: Fadhel Ayed, Tomás Hüttebräucker, Mohamed Sana, Nicola Piovesan, Tareq Si Salem, Antonio De Domenico
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #27 · Score: 0.3130
+- Rank: #50 · Score: 0.3092
 - Topics: Spiking Neural Networks
 
 ## Abstract

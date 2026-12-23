@@ -15,18 +15,20 @@
       "id": "neuromorphic-hardware",
       "name": "Neuromorphic Hardware",
       "description": "Neuromorphic chips, memristors, in-memory computing.",
-      "count": 3,
+      "count": 5,
       "paper_ids": [
         "10-64898-2026-12-17-774904",
         "2612.31163",
-        "2612.31335"
+        "2612.31335",
+        "2612.37294",
+        "2612.37509"
       ]
     },
     {
       "id": "brain-computer-interfaces",
       "name": "Brain-Computer Interfaces",
       "description": "BCI decoding, neuroprosthetics, closed-loop stimulation.",
-      "count": 9,
+      "count": 11,
       "paper_ids": [
         "10-64898-2026-02-23-707511",
         "10-64898-2026-12-16-774522",
@@ -36,14 +38,16 @@
         "2612.31173",
         "2612.35103",
         "2612.35187",
-        "2612.35527"
+        "2612.35527",
+        "2612.37206",
+        "2612.37607"
       ]
     },
     {
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 22,
+      "count": 31,
       "paper_ids": [
         "10-64898-2026-09-13-751332",
         "10-64898-2026-12-11-773451",
@@ -66,14 +70,23 @@
         "2612.35161",
         "2612.35213",
         "2612.35368",
-        "2612.35476"
+        "2612.35476",
+        "2612.37146",
+        "2612.37173",
+        "2612.37417",
+        "2612.37502",
+        "2612.37547",
+        "2612.37570",
+        "2612.37616",
+        "2612.37670",
+        "2612.37744"
       ]
     },
     {
       "id": "neural-coding",
       "name": "Neural Coding",
       "description": "Population codes, information theory, representational geometry.",
-      "count": 9,
+      "count": 11,
       "paper_ids": [
         "2612.30953",
         "2612.31014",
@@ -83,18 +96,21 @@
         "2612.31348",
         "2612.35103",
         "2612.35187",
-        "2612.35527"
+        "2612.35527",
+        "2612.37392",
+        "2612.37607"
       ]
     },
     {
       "id": "connectomics",
       "name": "Connectomics",
       "description": "Brain connectivity mapping, graph analysis, tractography.",
-      "count": 18,
+      "count": 23,
       "paper_ids": [
         "10-1101-2025-11-04-686664",
         "10-64898-2026-12-04-771344",
         "10-64898-2026-12-11-773234",
+        "10-64898-2026-12-16-774504",
         "10-64898-2026-12-16-774668",
         "10-64898-2026-12-17-774946",
         "2612.30929",
@@ -109,7 +125,11 @@
         "2612.35451",
         "2612.35464",
         "2612.35469",
-        "2612.35501"
+        "2612.35501",
+        "2612.37213",
+        "2612.37342",
+        "2612.37345",
+        "2612.37426"
       ]
     },
     {
@@ -125,7 +145,7 @@
       "id": "eeg-fmri-analysis",
       "name": "EEG/fMRI Analysis",
       "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
-      "count": 27,
+      "count": 31,
       "paper_ids": [
         "10-64898-2026-12-16-774522",
         "10-64898-2026-12-16-774617",
@@ -153,19 +173,24 @@
         "2612.35404",
         "2612.35431",
         "2612.35464",
-        "2612.35475"
+        "2612.35475",
+        "2612.37237",
+        "2612.37426",
+        "2612.37501",
+        "2612.37641"
       ]
     },
     {
       "id": "learning-rules",
       "name": "Learning Rules",
       "description": "STDP, Hebbian learning, plasticity and credit assignment.",
-      "count": 4,
+      "count": 5,
       "paper_ids": [
         "2612.30929",
         "2612.31148",
         "2612.31328",
-        "2612.35406"
+        "2612.35406",
+        "2612.37545"
       ]
     }
   ]

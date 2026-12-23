@@ -4,7 +4,7 @@
 - Authors: Incarnato, D., Rivas, E.
 - Published: 2026-12-19 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.3820
+- Rank: #18 · Score: 0.3784
 - Topics: Computational Neuroscience Models
 
 ## Abstract

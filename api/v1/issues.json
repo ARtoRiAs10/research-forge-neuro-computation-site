@@ -4,19 +4,31 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-22",
+      "date": "2026-12-23",
       "paper_ids": [
         "2612.35161",
         "2612.35476",
+        "2612.37607",
+        "2612.37616",
         "2612.31348",
         "2612.35187",
         "10-64898-2026-12-17-774797",
         "2612.31108",
+        "2612.37501",
+        "2612.37237",
         "2612.35527",
+        "2612.37570",
+        "2612.37744",
         "2612.35475",
+        "2612.37670",
         "2612.35149",
+        "2612.37547",
         "10-64898-2026-12-15-773945",
+        "2612.37146",
+        "2612.37417",
+        "2612.37206",
         "2612.31135",
+        "2612.37173",
         "2612.35076",
         "2612.31030",
         "10-64898-2026-12-14-773791",
@@ -27,42 +39,30 @@
         "2612.31169",
         "2612.31173",
         "2612.31335",
+        "2612.37502",
+        "2612.37641",
         "2612.35213",
+        "2612.37345",
+        "2612.37213",
+        "2612.37545",
+        "2612.37294",
         "2612.31146",
+        "2612.37392",
         "2612.35010",
+        "2612.37509",
+        "2612.37426",
+        "2612.37342",
         "2612.35464",
         "2612.35132",
-        "2612.35007",
-        "2612.30995",
-        "2612.30934",
-        "2612.35406",
-        "2612.31303",
-        "2612.31237",
-        "2612.31170",
-        "2612.31148",
-        "10-64898-2026-12-18-775361",
-        "2612.35103",
-        "2612.30987",
-        "2612.35451",
-        "2612.35404",
-        "2612.35034",
-        "10-64898-2026-12-17-774904",
-        "2612.31163",
-        "2612.31324",
-        "10-1101-2025-11-04-686664",
-        "2612.35431",
-        "2612.35021",
-        "2612.35355",
-        "2612.35298",
-        "2612.35501",
-        "2612.35469"
+        "10-64898-2026-12-16-774504",
+        "2612.35007"
       ],
       "top_picks": [
         {
           "paper_id": "2612.35161",
           "rank": 1,
           "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-          "score": 0.4372,
+          "score": 0.433437,
           "topics": [
             "computational-neuroscience"
           ],
@@ -72,46 +72,47 @@
           "paper_id": "2612.35476",
           "rank": 2,
           "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-          "score": 0.431217,
+          "score": 0.427454,
           "topics": [
             "computational-neuroscience"
           ],
           "one_line": "Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier editors dismantle RL-hardened safety on Qwen3-4B-SafeRL ($+41.9 \\pm 5.9"
         },
         {
-          "paper_id": "2612.31348",
+          "paper_id": "2612.37607",
           "rank": 3,
-          "title": "Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts",
-          "score": 0.420226,
+          "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
+          "score": 0.423975,
           "topics": [
+            "brain-computer-interfaces",
             "neural-coding"
           ],
-          "one_line": "To demonstrate its utility, we apply SCD on single-cell RNA sequencing (scRNA-seq) and bulk RNA-seq datasets for development, cell differentiation, and cancer gene expression, and find that SCD outper"
+          "one_line": "At 12,288 incoming tokens, AttuneKV achieves a 2.92x TTFT speedup over dense prefill, 1.45x over RelayCaching, and 1.12x over CacheBlend."
         }
       ],
       "rising_topics": [
         {
-          "topic": "eeg-fmri-analysis",
-          "count": 16
-        },
-        {
           "topic": "computational-neuroscience",
-          "count": 14
+          "count": 19
         },
         {
-          "topic": "connectomics",
+          "topic": "eeg-fmri-analysis",
           "count": 12
         },
         {
-          "topic": "neural-coding",
-          "count": 5
+          "topic": "connectomics",
+          "count": 9
         },
         {
           "topic": "brain-computer-interfaces",
-          "count": 5
+          "count": 6
+        },
+        {
+          "topic": "neural-coding",
+          "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 Modeling Unseen Data with Structural Curvature Decomposition Generates Accurate Predictions of Gene Expression in Diverse Contexts. Active topics: eeg-fmri-analysis (16), computational-neuroscience (14), connectomics (12), neural-coding (5), brain-computer-interfaces (5).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference. Active topics: computational-neuroscience (19), eeg-fmri-analysis (12), connectomics (9), brain-computer-interfaces (6), neural-coding (6).",
       "issue_number": 1
     }
   ]

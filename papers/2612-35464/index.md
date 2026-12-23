@@ -4,7 +4,7 @@
 - Authors: Oriol Balló-Gimbernat, Marcelo Sánchez, Fernando Vilariño
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3159
+- Rank: #47 · Score: 0.3122
 - Topics: EEG/fMRI Analysis, Connectomics
 
 ## Abstract
