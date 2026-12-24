@@ -4,26 +4,38 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-23",
+      "date": "2026-12-24",
       "paper_ids": [
         "2612.35161",
         "2612.35476",
         "2612.37607",
         "2612.37616",
         "2612.31348",
-        "2612.35187",
+        "2612.39702",
         "10-64898-2026-12-17-774797",
+        "2612.35187",
         "2612.31108",
+        "2612.39526",
+        "2612.39637",
+        "2612.39699",
+        "2612.39707",
+        "2612.39524",
         "2612.37501",
         "2612.37237",
         "2612.35527",
+        "2612.39725",
         "2612.37570",
+        "2612.39698",
+        "2612.39254",
         "2612.37744",
         "2612.35475",
         "2612.37670",
+        "2612.39367",
         "2612.35149",
+        "2612.39371",
         "2612.37547",
         "10-64898-2026-12-15-773945",
+        "2612.39741",
         "2612.37146",
         "2612.37417",
         "2612.37206",
@@ -31,6 +43,7 @@
         "2612.37173",
         "2612.35076",
         "2612.31030",
+        "2612.39455",
         "10-64898-2026-12-14-773791",
         "2612.31191",
         "2612.35368",
@@ -39,30 +52,17 @@
         "2612.31169",
         "2612.31173",
         "2612.31335",
+        "2612.39443",
         "2612.37502",
-        "2612.37641",
-        "2612.35213",
-        "2612.37345",
-        "2612.37213",
-        "2612.37545",
-        "2612.37294",
-        "2612.31146",
-        "2612.37392",
-        "2612.35010",
-        "2612.37509",
-        "2612.37426",
-        "2612.37342",
-        "2612.35464",
-        "2612.35132",
-        "10-64898-2026-12-16-774504",
-        "2612.35007"
+        "2612.39494",
+        "2612.37641"
       ],
       "top_picks": [
         {
           "paper_id": "2612.35161",
           "rank": 1,
           "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-          "score": 0.433437,
+          "score": 0.429732,
           "topics": [
             "computational-neuroscience"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.35476",
           "rank": 2,
           "title": "When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space",
-          "score": 0.427454,
+          "score": 0.423749,
           "topics": [
             "computational-neuroscience"
           ],
@@ -82,7 +82,7 @@
           "paper_id": "2612.37607",
           "rank": 3,
           "title": "AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference",
-          "score": 0.423975,
+          "score": 0.420212,
           "topics": [
             "brain-computer-interfaces",
             "neural-coding"
@@ -93,26 +93,26 @@
       "rising_topics": [
         {
           "topic": "computational-neuroscience",
-          "count": 19
+          "count": 21
         },
         {
           "topic": "eeg-fmri-analysis",
-          "count": 12
+          "count": 14
         },
         {
-          "topic": "connectomics",
+          "topic": "neural-coding",
           "count": 9
         },
         {
           "topic": "brain-computer-interfaces",
-          "count": 6
+          "count": 7
         },
         {
-          "topic": "neural-coding",
-          "count": 6
+          "topic": "connectomics",
+          "count": 7
         }
       ],
-      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference. Active topics: computational-neuroscience (19), eeg-fmri-analysis (12), connectomics (9), brain-computer-interfaces (6), neural-coding (6).",
+      "text": "Weekly Letter 2026-W52: 50 papers ranked. Top picks: #1 On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study; #2 When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space; #3 AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference. Active topics: computational-neuroscience (21), eeg-fmri-analysis (14), neural-coding (9), brain-computer-interfaces (7), connectomics (7).",
       "issue_number": 1
     }
   ]

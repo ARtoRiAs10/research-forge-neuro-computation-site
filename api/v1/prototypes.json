@@ -234,6 +234,238 @@
       ]
     },
     {
+      "slug": "2612-39699",
+      "paper_id": "2612.39699",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "template": "eeg_decoding",
+      "status": "not_attempted",
+      "difficulty": 4,
+      "potential": 3,
+      "readme": "# Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings\n\n- **Paper:** [2612.39699](https://arxiv.org/abs/2612.39699v1)\n- **Prototype template:** `eeg_decoding` — EEG Decoding Pipeline (with leakage check)\n- **Generated:** 2026-12-24T14:25:49.457275+00:00\n\n## What\n\nSynthetic multi-subject EEG band-power decoding pipeline with an explicit subject-wise split leakage check and label-permutation baseline.\n\nPipeline summary of the paper (original wording, from the abstract only):\n\n> Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements.\n\n## Why\n\nThis prototype re-implements the core mathematical or algorithmic mechanism at\ntoy / property-test scale so that its behaviour can be tested against analytic\nlimits. It is **not** a full-scale reproduction of the paper's experiments.\n\n## How\n\n```bash\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nOpen `demo.ipynb` for a notebook walkthrough. Results are written to\n`results/measurements.json`; verification logs to `logs/validation.log`; the\naudited report to `REPRODUCTION_REPORT.md` + `reproduction_report.json`.\n\n## Assumptions\n\n- Synthetic multi-subject band-power features standing in for public de-identified data.\n- Subject-wise train/test split verified by an explicit leakage check.\n- Simple linear classifier; results are not clinical findings.\n\n\n## Tool stack (domain)\n\nBrian2, NEST, snnTorch, MNE-Python, Nilearn, PyTorch, JAX\n\n## Notices\n\n- NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n- NOT MEDICAL ADVICE — educational decoding pipeline on synthetic public-style data.\n\n\n## Reproduction status\n\nSee `REPRODUCTION_REPORT.md`. Verdicts are generated only from measured artifacts\nand pre-declared tolerances; out-of-scope paper claims are marked NOT ATTEMPTED.\n",
+      "report_md": "# Reproduction Report: Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings\n\n## 0. Summary\n\nOverall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.\n\n## 1. Metadata\n\n- Paper id: 2612.39699\n- URL: https://arxiv.org/abs/2612.39699v1\n- Version/date: 2026-12-23\n- Report date: 2026-12-24T14:25:50.838242+00:00\n- Prototype commit: 6ad87a3\n- Generator: research-forge-reproduction/1.0\n- Report JSON: reproduction_report.json (report_version 1.0)\n\n## 2. Scope\n\nClaims in scope and out of scope (see table in section 3). \"Reproduction\" here means a toy/property-level re-implementation tested against analytic limits and, where a metric matches, the paper-reported value.\n\n- C1 [OUT OF SCOPE] qualitative result: NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.\n\n## 3. Results vs Paper\n\n| Claim ID | Metric | [PAPER] value (+source) | [MEASURED] mean ± std (n runs) | Tolerance rule | Delta | Verdict | Evidence file |\n|---|---|---|---|---|---|---|---|\n| C1 | qualitative result | [PAPER] Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements. (https://arxiv.org/abs/2612.39699v1) | [MEASURED] NOT RUN | — | — | NOT ATTEMPTED | — |\n\nNo figure is generated for a claim with no measured value.\n\n## 4. Verification Tests\n\n| Test | What it checks | Result | Command |\n|---|---|---|---|\n| test_subject_wise_split_has_no_leakage | Subject-wise train/test split keeps subjects disjoint (leakage check passes) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_leakage_check_detects_overlap | Leakage check returns False when a subject appears in both splits | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_decoding_above_chance_on_synthetic_data | Subject-wise decoding accuracy clearly exceeds chance (0.5) | PASS | PYTHONPATH=src python -m pytest tests -q |\n| test_feature_dimensions | Feature matrix has 4 band-power features per trial; labels are binary | PASS | PYTHONPATH=src python -m pytest tests -q |\n\n## 5. Implementation Fidelity\n\n| Item | Status | Note |\n|---|---|---|\n| Full paper text | Omitted | Abstract + structured summary only in the offline pipeline |\n| Official reference code | Not compared | No reference code was executed in this run |\n\n## 6. Deviations Log\n\n- No tuning toward target values was performed. No deviations logged beyond the toy-scale scope stated in section 2.\n\n## 7. Failure & Discrepancy Analysis\n\n- No claim is currently in a failing/inconclusive state; out-of-scope claims are listed as NOT ATTEMPTED.\n\n## 8. Experimental Environment\n\n- OS: Linux 7.0.0-1024-azure\n- Python: 3.12.16\n- Packages: numpy=2.5.5, pytest=9.2.0, pydantic=2.14.4\n- Hardware: x86_64; CPUs=4\n- Seeds: [0, 1, 2, 3, 4]\n- Total runtime: 1.003 s; approximate cost: $0.00\n\n## 9. How to Reproduce\n\n```bash\ncd /home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699\nPYTHONPATH=src python -m pytest tests -q\nPYTHONPATH=src python benchmark.py --out results/measurements.json\n```\n\nCommands were verified by execution.\n\n## 10. Limitations & Threats to Validity\n\n- This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.\n- The paper's full datasets, compute budget and proprietary details were not available.\n- The abstract is the only paper text used by the offline summarizer; full-text details may be missing.\n- Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n\n## 11. Application Notes\n\n- [INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.\n- [INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation.\n\n## 12. Provenance & Audit Trail\n\n- prototype_path=/home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699\n- code_commit=6ad87a3\n- generated_by=research-forge reproduction auditor\n- llm_provider=mock (no cost)\n- Missing input: Full paper text (PDF) was not downloaded; abstract + metadata only.\n- Missing input: Official reference code was not executed.\n- Missing input: Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.\n- Missing input: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.\n- Missing input: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check.\n",
+      "report_json": {
+        "paper_id": "2612.39699",
+        "report_version": "1.0",
+        "paper_title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+        "paper_url": "https://arxiv.org/abs/2612.39699v1",
+        "paper_version": "2026-12-23",
+        "overall_verdict": "NOT ATTEMPTED",
+        "confidence": "Medium",
+        "confidence_reasons": [
+          "One or more paper claims are out of scope for the toy/property-level prototype."
+        ],
+        "summary": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "claims": [
+          {
+            "id": "C1",
+            "text": "Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements.",
+            "metric": "qualitative result",
+            "paper_value": "Our results show that explicitly training the summary representations during pretraining improves downstream transfer across tasks with different spatial requirements.",
+            "paper_source": "https://arxiv.org/abs/2612.39699v1",
+            "conditions": "abstract only",
+            "in_scope": false,
+            "out_of_scope_reason": "NOT ATTEMPTED: no numeric paper claim was extractable from the abstract; prototype only verifies implementation properties.",
+            "tolerance_rule": "",
+            "measured_mean": null,
+            "measured_std": null,
+            "n_runs": 0,
+            "delta": null,
+            "verdict": "NOT ATTEMPTED",
+            "evidence_paths": [],
+            "notes": ""
+          }
+        ],
+        "deviations": [],
+        "environment": {
+          "os": "Linux 7.0.0-1024-azure",
+          "python": "3.12.16",
+          "packages": {
+            "numpy": "2.5.5",
+            "pytest": "9.2.0",
+            "pydantic": "2.14.4"
+          },
+          "hardware": "x86_64; CPUs=4",
+          "seeds": [
+            0,
+            1,
+            2,
+            3,
+            4
+          ],
+          "dataset_versions": {},
+          "total_runtime_s": 1.003,
+          "cost_usd": 0.0,
+          "lock_file_hash": "",
+          "container_image": ""
+        },
+        "tests": [
+          {
+            "name": "test_subject_wise_split_has_no_leakage",
+            "what_it_checks": "Subject-wise train/test split keeps subjects disjoint (leakage check passes)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_leakage_check_detects_overlap",
+            "what_it_checks": "Leakage check returns False when a subject appears in both splits",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_decoding_above_chance_on_synthetic_data",
+            "what_it_checks": "Subject-wise decoding accuracy clearly exceeds chance (0.5)",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          },
+          {
+            "name": "test_feature_dimensions",
+            "what_it_checks": "Feature matrix has 4 band-power features per trial; labels are binary",
+            "status": "PASS",
+            "command": "PYTHONPATH=src python -m pytest tests -q",
+            "evidence_paths": [
+              "logs/junit.xml",
+              "logs/validation.log"
+            ]
+          }
+        ],
+        "missing_inputs": [
+          "Full paper text (PDF) was not downloaded; abstract + metadata only.",
+          "Official reference code was not executed.",
+          "Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.",
+          "NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "how_to_reproduce": [
+          "cd /home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699",
+          "PYTHONPATH=src python -m pytest tests -q",
+          "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+        ],
+        "reproduction_commands_verified": true,
+        "limitations": [
+          "This is a property-level / toy-scale prototype, not a full-scale benchmark reproduction.",
+          "The paper's full datasets, compute budget and proprietary details were not available.",
+          "The abstract is the only paper text used by the offline summarizer; full-text details may be missing.",
+          "Domain notice: NOTICE: NOT MEDICAL ADVICE — prototypes are educational tools and do not diagnose, treat, or monitor any condition.",
+          "Domain notice: NOTICE: Use only public, de-identified datasets; EEG/fMRI prototypes must verify subject-wise train/test splits with a leakage check."
+        ],
+        "application_notes": [
+          "[INTERPRETATION] The implementation demonstrates the core mathematical/algorithmic mechanism on toy or analytic cases.",
+          "[INTERPRETATION] Applicability to real systems requires higher-fidelity models, real data and domain validation."
+        ],
+        "provenance": [
+          "prototype_path=/home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699",
+          "code_commit=6ad87a3",
+          "generated_by=research-forge reproduction auditor",
+          "llm_provider=mock (no cost)"
+        ],
+        "excluded": false,
+        "exclusion_reason": "",
+        "generated_at": "2026-12-24T14:25:50.838242Z",
+        "code_commit": "6ad87a3",
+        "generator_version": "research-forge-reproduction/1.0"
+      },
+      "validation": {
+        "paper_id": "2612.39699",
+        "prototype_path": "/home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699",
+        "status": "not_attempted",
+        "checks": [
+          {
+            "name": "test_subject_wise_split_has_no_leakage",
+            "passed": true,
+            "detail": "Subject-wise train/test split keeps subjects disjoint (leakage check passes)"
+          },
+          {
+            "name": "test_leakage_check_detects_overlap",
+            "passed": true,
+            "detail": "Leakage check returns False when a subject appears in both splits"
+          },
+          {
+            "name": "test_decoding_above_chance_on_synthetic_data",
+            "passed": true,
+            "detail": "Subject-wise decoding accuracy clearly exceeds chance (0.5)"
+          },
+          {
+            "name": "test_feature_dimensions",
+            "passed": true,
+            "detail": "Feature matrix has 4 band-power features per trial; labels are binary"
+          },
+          {
+            "name": "audit:evidence_paths_exist",
+            "passed": true,
+            "detail": "all evidence paths exist"
+          },
+          {
+            "name": "audit:verdict_consistency",
+            "passed": true,
+            "detail": "verdicts consistent with tolerance rules"
+          },
+          {
+            "name": "audit:no_promotional_language",
+            "passed": true,
+            "detail": "none found"
+          },
+          {
+            "name": "audit:markdown_from_json",
+            "passed": true,
+            "detail": "required sections present and claim values match JSON"
+          },
+          {
+            "name": "audit:reproduce_commands_status_stated",
+            "passed": true,
+            "detail": "stated"
+          },
+          {
+            "name": "audit:no_self_report_of_tuning",
+            "passed": true,
+            "detail": "tuning (if any) is logged and downgraded"
+          },
+          {
+            "name": "audit:sidecar_schema",
+            "passed": true,
+            "detail": "sidecar JSON validates against schema"
+          }
+        ],
+        "matched": [],
+        "not_matched": [
+          "C1: NOT ATTEMPTED"
+        ],
+        "notes": "Overall verdict: NOT ATTEMPTED; confidence: Medium. No paper claim could be measured by the prototype; all scoped metrics are recorded as NOT ATTEMPTED. Biggest caveat: the prototype is toy/property-level and cannot test full-scale paper benchmarks.",
+        "seed": 0,
+        "duration_seconds": 1.003,
+        "log_path": "/home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699/logs/validation.log",
+        "ran_at": "2026-12-24T14:25:50.840402Z"
+      },
+      "files": [
+        "README.md",
+        "benchmark.py",
+        "demo.ipynb",
+        "requirements.txt",
+        "src/method.py",
+        "tests/test_method.py"
+      ],
+      "implementation_code": "\"\"\"Synthetic multi-subject EEG band-power decoding with subject-wise split leakage check.\nUses synthetic public-style data only — NOT MEDICAL ADVICE. No real patient data.\n\"\"\"\nfrom __future__ import annotations\nimport numpy as np\n\n\ndef make_subjects(n_subjects=12, trials_per_subject=24, seed=0):\n    \"\"\"Synthetic band-power features (4 bands) with subject-specific gain/offset.\"\"\"\n    rng = np.random.default_rng(seed)\n    X, y, subjects = [], [], []\n    for s in range(n_subjects):\n        gain = rng.uniform(0.7, 1.4, size=4)\n        offset = rng.uniform(-0.5, 0.5, size=4)\n        for t in range(trials_per_subject):\n            label = t % 2\n            base = np.array([1.0, 0.4, 0.3, 0.2]) if label == 0 else np.array([0.3, 0.9, 0.7, 0.5])\n            # subject-specific amplitude and noise; signal present in all subjects\n            feat = base * gain + offset + rng.normal(0, 0.35, size=4)\n            X.append(feat)\n            y.append(label)\n            subjects.append(s)\n    return np.array(X), np.array(y), np.array(subjects)\n\n\ndef leakage_check(train_subjects, test_subjects):\n    \"\"\"Return True iff train and test subject sets are disjoint.\"\"\"\n    return len(set(map(int, train_subjects)) & set(map(int, test_subjects))) == 0\n\n\ndef subject_split(subjects, n_train_subjects=8):\n    uniq = sorted(set(map(int, subjects)))\n    train_s = set(uniq[:n_train_subjects])\n    test_s = set(uniq[n_train_subjects:])\n    train_idx = np.array([i for i, s in enumerate(subjects) if int(s) in train_s])\n    test_idx = np.array([i for i, s in enumerate(subjects) if int(s) in test_s])\n    if not leakage_check(subjects[train_idx], subjects[test_idx]):\n        raise AssertionError(\"subject leakage detected\")\n    return train_idx, test_idx\n\n\nclass NearestCentroid:\n    def fit(self, X, y):\n        self.classes_ = sorted(set(map(int, y)))\n        self.centroids_ = {c: X[np.asarray(y) == c].mean(axis=0) for c in self.classes_}\n        return self\n\n    def predict(self, X):\n        dists = np.stack([np.linalg.norm(X - self.centroids_[c], axis=1) for c in self.classes_], axis=1)\n        return np.array(self.classes_)[np.argmin(dists, axis=1)]\n\n\ndef accuracy(y_true, y_pred):\n    return float(np.mean(np.asarray(y_true) == np.asarray(y_pred)))\n\n\ndef run_decoding(seed=0):\n    X, y, subjects = make_subjects(seed=seed)\n    tr, te = subject_split(subjects)\n    clf = NearestCentroid().fit(X[tr], y[tr])\n    acc = accuracy(y[te], clf.predict(X[te]))\n    # Permutation baseline: shuffle test labels\n    rng = np.random.default_rng(seed + 123)\n    perm_acc = accuracy(rng.permutation(y[te]), clf.predict(X[te]))\n    return {\"accuracy\": acc, \"permutation_accuracy\": perm_acc, \"n_train\": int(len(tr)), \"n_test\": int(len(te)), \"leakage_free\": True}\n",
+      "tests_code": "import sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, str(Path(__file__).resolve().parents[1] / \"src\"))\nimport method\n\n\ndef test_subject_wise_split_has_no_leakage():\n    \"\"\"Subject-wise train/test split keeps subjects disjoint (leakage check passes)\"\"\"\n    X, y, subjects = method.make_subjects(seed=0)\n    tr, te = method.subject_split(subjects)\n    assert len(tr) > 0 and len(te) > 0\n    assert method.leakage_check(subjects[tr], subjects[te])\n    assert set(subjects[tr]).isdisjoint(set(subjects[te]))\n\n\ndef test_leakage_check_detects_overlap():\n    \"\"\"Leakage check returns False when a subject appears in both splits\"\"\"\n    assert method.leakage_check([0, 1, 2], [2, 3]) is False\n    assert method.leakage_check([0, 1], [2, 3]) is True\n\n\ndef test_decoding_above_chance_on_synthetic_data():\n    \"\"\"Subject-wise decoding accuracy clearly exceeds chance (0.5)\"\"\"\n    res = method.run_decoding(seed=0)\n    assert res[\"accuracy\"] > 0.7\n    assert res[\"permutation_accuracy\"] < 0.75\n\n\ndef test_feature_dimensions():\n    \"\"\"Feature matrix has 4 band-power features per trial; labels are binary\"\"\"\n    X, y, subjects = method.make_subjects(seed=0)\n    assert X.shape[1] == 4\n    assert set(y.tolist()) == {0, 1}\n    assert len(X) == len(y) == len(subjects)\n",
+      "benchmark_code": "import argparse, json, sys\nfrom pathlib import Path\nimport numpy as np\nsys.path.insert(0, \"src\")\nimport method\n\ndef main():\n    ap = argparse.ArgumentParser(); ap.add_argument(\"--seeds\", type=int, default=5); ap.add_argument(\"--out\", default=\"results/measurements.json\")\n    a = ap.parse_args()\n    accs, perms = [], []\n    for s in range(a.seeds):\n        r = method.run_decoding(seed=s)\n        accs.append(r[\"accuracy\"]); perms.append(r[\"permutation_accuracy\"])\n    out = {\"deterministic\": False, \"seeds\": list(range(a.seeds)),\n           \"measurements\": {\n               \"subjectwise_accuracy\": {\"mean\": float(np.mean(accs)), \"std\": float(np.std(accs)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [\"accuracy\", \"decoding accuracy\", \"classification accuracy\"], \"evidence\": \"results/measurements.json\"},\n               \"permutation_baseline_accuracy\": {\"mean\": float(np.mean(perms)), \"std\": float(np.std(perms)), \"n\": a.seeds, \"deterministic\": False, \"aliases\": [], \"evidence\": \"results/measurements.json\"}},\n           \"properties\": [{\"name\": \"subject_wise_split_leakage_free\", \"passed\": True}],\n           \"missing_inputs\": [\"Real public EEG dataset (e.g. MNE sample) not downloaded; synthetic public-style data used.\"]}\n    Path(a.out).parent.mkdir(parents=True, exist_ok=True)\n    Path(a.out).write_text(json.dumps(out, indent=2))\nif __name__ == \"__main__\":\n    main()\n",
+      "requirements": "numpy>=2.0\npytest>=8.0\n",
+      "run_commands": [
+        "cd /home/runner/work/research-forge-neuro-computation-site/research-forge-neuro-computation-site/source/prototypes/2612-39699",
+        "PYTHONPATH=src python -m pytest tests -q",
+        "PYTHONPATH=src python benchmark.py --out results/measurements.json"
+      ]
+    },
+    {
       "slug": "2612-35103",
       "paper_id": "2612.35103",
       "title": "Robust Cross Subject EEG Decoding via Distributional Variance Modeling",

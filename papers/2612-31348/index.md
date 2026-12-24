@@ -4,7 +4,7 @@
 - Authors: Jason Z. Kim, Nicolas Perrin-Gilbert, Erkan Narmanli, Alexandre Lanau, Philippe Martin, Christopher R. Myers, Itai Cohen, Joshua J. Waterfall, James P. Sethna
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.4166
+- Rank: #5 · Score: 0.4131
 - Topics: Neural Coding
 
 ## Abstract

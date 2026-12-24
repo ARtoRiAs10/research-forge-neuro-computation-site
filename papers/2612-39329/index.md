@@ -1,0 +1,16 @@
+# Evaluating Antimicrobial Resistance Prediction Across Bacterial Pathogens and Unseen Lineages
+
+- Paper: [2612.39329](https://arxiv.org/abs/2612.39329v1)
+- Authors: Kshitiz Regmi
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Randomly splitting bacterial isolates into training and test sets does not account for genetic relationships between isolates. Closely related bacteria often have many genes in common. This can cause us to overestimate how well patterns we discover apply to unseen bacterial types or lineages. In this study, we investigated the effect of this problem using association rule mining and antibiotic resistance prediction. We analyzed 4,775 unique isolates sampled from 1.84 million NCBI Pathogen Detection records across five bacterial species. Using multilocus sequence typing (MLST), we grouped closely related isolates into families and compared three data splitting strategies: random, sequence-type, and family-based splitting. On average, 86.8% of test isolates had close relatives in the training set under random splitting and 68.0% under sequence-type splitting, while family-based splitting eliminated this overlap. We applied the FP-Growth algorithm to discover resistance gene associations in the training set and evaluated their validity in the test set. Across the five species, median association rule retention averaged 81.5%, 69.3%, and 63.8% under the three splitting strategies, respectively. We also evaluated four classification algorithms for predicting resistance to gentamicin and ciprofloxacin. Using only acquired resistance genes, balanced accuracy averaged across the four classifiers decreased from 91.3% to 88.0% for gentamicin and from 85.8% to 70.5% for ciprofloxacin when moving from random to family-based splitting. Including point mutations raised the four-classifier average for ciprofloxacin to 87.9% under family-based splitting. These findings highlight the importance of lineage-aware data splitting when evaluating whether gene associations and antibiotic resistance predictions generalize to unseen bacterial lineages.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

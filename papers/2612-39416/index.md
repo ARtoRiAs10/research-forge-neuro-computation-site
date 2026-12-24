@@ -1,0 +1,16 @@
+# Active Estimation and Inference for Logistic Regression with Imbalanced Data
+
+- Paper: [2612.39416](https://arxiv.org/abs/2612.39416v1)
+- Authors: Lehao Fu, Yang Ning
+- Published: 2026-12-23 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+We study logistic regression with a vanishing minority class proportion $δ$ when covariates are available for a pool of $N$ observations but only $n$ labels can be acquired in expectation. We propose a two-stage active sampling algorithm that first obtains a pilot estimator from a random sample and then samples observations from an active set near the estimated Bayes decision boundary. Our results reveal that active sampling substantially alleviates the degeneracy of the Fisher information under severe class imbalance, but the scarcity of informative observations in the unlabeled pool emerges as a new statistical bottleneck. The interplay between these two phenomena gives rise to a phase transition in estimation accuracy. Specifically, suppressing logarithmic factors throughout, we show that the $L_2$ estimation error of the active sampling estimator is $O_p(\sqrt{d/\min\{n,NP_S\}})$, where $d$ is the parameter dimension and $P_S$ is the probability mass of the active set. When the pool is sufficiently large, the estimator achieves the rate $O_p(\sqrt{d/n})$, substantially improving upon the random sampling rate $O_p(\sqrt{d/(nδ)})$. For smaller pools, however, active sampling can yield a slower convergence rate than random sampling. We therefore develop a budget-adaptive algorithm that achieves the rate $O_p(\sqrt{d/\min\{n,NP_S+nδ\}})$, retaining the advantages of active sampling while guaranteeing a rate at least as fast as that of random sampling across all regimes. A matching local minimax lower bound establishes the rate optimality of the budget-adaptive estimator and reveals how $n$, $N$, and $δ$ jointly determine the fundamental limits of estimation accuracy. We further establish the asymptotic normality of both estimators and construct asymptotically valid confidence intervals for the regression parameters.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

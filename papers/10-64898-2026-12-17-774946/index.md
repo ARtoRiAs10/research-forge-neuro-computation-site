@@ -4,7 +4,7 @@
 - Authors: Balicki, A., Jorgensen, A., Vogel, N., Rubin, J., Sackett, P. W., Renaud, G.
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3630
+- Rank: #42 · Score: 0.3595
 - Topics: Connectomics
 
 ## Abstract

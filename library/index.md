@@ -2,15 +2,16 @@
 
 ## Datasets mentioned
 
-- MATH (16 papers)
-- CIFAR-10 (3 papers)
-- GSM8K (3 papers)
-- CIFAR-100 (2 papers)
-- MNIST (2 papers)
+- MATH (20 papers)
+- CIFAR-10 (4 papers)
+- GSM8K (4 papers)
+- CIFAR-100 (3 papers)
+- MNIST (3 papers)
 - FI-2010 (1 papers)
 - HotpotQA (1 papers)
 - HumanEval (1 papers)
 - ImageNet (1 papers)
+- LibriSpeech (1 papers)
 - MBPP (1 papers)
 - MMLU (1 papers)
 - ONT (1 papers)

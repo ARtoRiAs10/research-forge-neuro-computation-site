@@ -4,23 +4,23 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 16
+        "count": 20
       },
       {
         "name": "CIFAR-10",
-        "count": 3
+        "count": 4
       },
       {
         "name": "GSM8K",
-        "count": 3
+        "count": 4
       },
       {
         "name": "CIFAR-100",
-        "count": 2
+        "count": 3
       },
       {
         "name": "MNIST",
-        "count": 2
+        "count": 3
       },
       {
         "name": "FI-2010",
@@ -36,6 +36,10 @@
       },
       {
         "name": "ImageNet",
+        "count": 1
+      },
+      {
+        "name": "LibriSpeech",
         "count": 1
       },
       {

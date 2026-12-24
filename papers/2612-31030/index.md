@@ -4,7 +4,7 @@
 - Authors: Patrik P. Süli, Gergő Szabó, György Eigner, Nándor Fodor, Roland Hollós
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #25 · Score: 0.3718
+- Rank: #37 · Score: 0.3683
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

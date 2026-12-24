@@ -4,7 +4,7 @@
 - Authors: Leiyue Chen, Hailun Xu, Kun Xu, Kanchan Sarkar
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #4 · Score: 0.4225
+- Rank: #4 · Score: 0.4187
 - Topics: Computational Neuroscience Models
 
 ## Abstract

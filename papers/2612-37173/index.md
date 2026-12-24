@@ -4,7 +4,7 @@
 - Authors: Liyao Wu, Gutao Tao, Ruixuan Zhang, Daming Cao, Chonghan Liu, Jiahao Zheng, Chongyang Gao, Yiguo Qiao, Xu Yang
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3737
+- Rank: #35 · Score: 0.3699
 - Topics: Computational Neuroscience Models
 
 ## Abstract

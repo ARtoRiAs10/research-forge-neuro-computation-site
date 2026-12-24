@@ -4,7 +4,7 @@
 - Authors: Lio, P.
 - Published: 2026-12-19 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3702
+- Rank: #39 · Score: 0.3666
 - Topics: Computational Neuroscience Models
 
 ## Abstract
