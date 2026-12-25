@@ -1,0 +1,16 @@
+# Disconnect Between Succinate, Succinyl-CoA, and Histone Succinylation in Cells and Gastrointestinal Stromal Tumors with Succinate Dehydrogenase Deficiency
+
+- Paper: [10-64898-2026-10-05-756882](https://www.biorxiv.org/content/10.64898/2026.10.05.756882v2)
+- Authors: Chatoff, A., Gullapudi, T., Venkat, S., Chaudhry, T., Marcinkiewicz, M., Koshy, J., Hackey, K., Cai, K. Q., Graff, S., Stransky, S., Sidoli, S., Rink, L., Snyder, N. W.
+- Published: 2026-12-22 · Venue: bioRxiv
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Background: Succinate dehydrogenase (SDH) is a heterotetrameric enzyme in both the tricarboxylic acid (TCA) cycle and the electron transport chain. SDH-deficiency has been shown to drive the oncogenesis of cancer types including gastrointestinal stromal tumors (GIST), paraganglioma/pheochromocytoma, and clear cell renal cell carcinoma. Previous work on SDH loss has shown increases in succinate, decreases in fumarate, as well as increase in the succinate to -ketoglutarate ratio, and correlated these changes to metabolite signaling and epigenetic dysregulation. Alterations to other TCA intermediates, including succinyl-CoA, the acyl-donor for succinylation, and the resulting cellular effects has not been fully explored. Methods: We used liquid chromatography high resolution mass spectrometry to quantify TCA cycle metabolites across the NCI-60 panel of cell lines, three SDH-competent and SDH-deficient model systems, and human tumor samples. We measured histone post-translational modifications in SHD-deficient and SDH-competent models and examined the correlation and potential pharmacological targeting of described desuccinylase enzymes by protein and cell assays. Results: We found an increase in succinyl-CoA in multiple SDH-deficient models, but no correlation between succinate to fumarate ratio and succinyl-CoA concentrations in the NCI-60. Interestingly, we found that while there was an increase in succinyl-CoA in the SDH-deficient cells, there was no corresponding increase in histone succinylation. We also observed a decrease in lysine malonylation and glutarylation, two other anionic lysine modifications. Cell viability and clonogenic assays revealed very weak or no selective effect of desuccinylase targeting in SDH-deficient models. Similarly, using SDH-deficient versus SDH-competent GIST patient samples, we examined both protein expression and metabolite abundance at the bulk tumor level and found no significant increase in succinyl-CoA or desuccinylase expression, despite the increase in succinate to fumarate ratio. Conclusions: We found that SDH-deficiency led to altered central carbon metabolism including increases to succinate and succinyl-CoA. Despite data that suggested the upregulation of desuccinylases may mediate a disconnect between succinyl-CoA concentration and histone succinylation, we found weak or no reductions in cell viability in response to pharmacological inhibition of desuccinylases. Additionally, no correlation of SDH loss with desuccinylase expression and succinyl-CoA in bulk tumor samples was observed.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

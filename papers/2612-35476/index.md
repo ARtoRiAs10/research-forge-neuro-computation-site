@@ -4,7 +4,7 @@
 - Authors: Baiyang Dai, Yuanda Xu
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #2 · Score: 0.4237
+- Rank: #4 · Score: 0.4201
 - Topics: Computational Neuroscience Models
 
 ## Abstract

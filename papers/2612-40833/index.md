@@ -1,0 +1,16 @@
+# A Spectral Theory of Explanations: Connecting SHAP Values with Formal Explanations
+
+- Paper: [2612.40833](https://arxiv.org/abs/2612.40833v1)
+- Authors: Marcelo Arenas, Ricardo Rodriguez-Reveco, María Alejandra Schild
+- Published: 2026-12-24 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Recent work has derived a closed-form expression for SHAP values in terms of the Walsh-Hadamard representation of Boolean functions. Motivated by this connection, we develop a unified spectral framework for comparing explanation notions defined in fundamentally different ways, including SHAP values, abductive explanations, and formal feature irrelevance. We represent Boolean classifiers as sign functions and use their Fourier expansions to express these notions in a common language; throughout, SHAP denotes interventional SHAP under a uniform background distribution. This reveals that their disagreement arises from different ways of combining the same spectral terms: SHAP reweights interactions by their order, whereas irrelevance is governed by exact cancellations. The framework yields bounds on the SHAP value of an irrelevant feature, with dimension-free guarantees for decision trees and majority-vote tree ensembles. We further show that several attribution indices used in practice are linear functionals of the Fourier coefficients. This motivates the question of whether one can define a linear index whose score vanishes exactly for irrelevant features. We prove that this is impossible in general. Finally, we move beyond linearity and construct a polynomial index that does vanish exactly for irrelevant features.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

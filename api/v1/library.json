@@ -4,14 +4,18 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 20
-      },
-      {
-        "name": "CIFAR-10",
-        "count": 4
+        "count": 23
       },
       {
         "name": "GSM8K",
+        "count": 6
+      },
+      {
+        "name": "CIFAR-10",
+        "count": 5
+      },
+      {
+        "name": "MNIST",
         "count": 4
       },
       {
@@ -19,8 +23,24 @@
         "count": 3
       },
       {
-        "name": "MNIST",
+        "name": "MMLU",
         "count": 3
+      },
+      {
+        "name": "COCO",
+        "count": 2
+      },
+      {
+        "name": "HumanEval",
+        "count": 2
+      },
+      {
+        "name": "ImageNet",
+        "count": 2
+      },
+      {
+        "name": "MBPP",
+        "count": 2
       },
       {
         "name": "FI-2010",
@@ -31,11 +51,7 @@
         "count": 1
       },
       {
-        "name": "HumanEval",
-        "count": 1
-      },
-      {
-        "name": "ImageNet",
+        "name": "ImageNet-21K",
         "count": 1
       },
       {
@@ -43,15 +59,11 @@
         "count": 1
       },
       {
-        "name": "MBPP",
-        "count": 1
-      },
-      {
-        "name": "MMLU",
-        "count": 1
-      },
-      {
         "name": "ONT",
+        "count": 1
+      },
+      {
+        "name": "OpenWebText",
         "count": 1
       },
       {

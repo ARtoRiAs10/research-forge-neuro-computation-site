@@ -5,23 +5,27 @@
       "id": "spiking-neural-networks",
       "name": "Spiking Neural Networks",
       "description": "SNN models, training methods, surrogate gradients.",
-      "count": 2,
+      "count": 3,
       "paper_ids": [
         "2612.31303",
-        "2612.35007"
+        "2612.35007",
+        "2612.41432"
       ]
     },
     {
       "id": "neuromorphic-hardware",
       "name": "Neuromorphic Hardware",
       "description": "Neuromorphic chips, memristors, in-memory computing.",
-      "count": 5,
+      "count": 8,
       "paper_ids": [
         "10-64898-2026-12-17-774904",
         "2612.31163",
         "2612.31335",
         "2612.37294",
-        "2612.37509"
+        "2612.37509",
+        "2612.40897",
+        "2612.40924",
+        "2612.41268"
       ]
     },
     {
@@ -48,12 +52,13 @@
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 34,
+      "count": 39,
       "paper_ids": [
         "10-64898-2026-09-13-751332",
         "10-64898-2026-12-11-773451",
         "10-64898-2026-12-14-773791",
         "10-64898-2026-12-15-773945",
+        "10-64898-2026-12-16-774561",
         "10-64898-2026-12-17-774882",
         "2612.30987",
         "2612.30997",
@@ -83,14 +88,18 @@
         "2612.37744",
         "2612.39254",
         "2612.39637",
-        "2612.39702"
+        "2612.39702",
+        "2612.40961",
+        "2612.41057",
+        "2612.41131",
+        "2612.41143"
       ]
     },
     {
       "id": "neural-coding",
       "name": "Neural Coding",
       "description": "Population codes, information theory, representational geometry.",
-      "count": 15,
+      "count": 16,
       "paper_ids": [
         "2612.30953",
         "2612.31014",
@@ -106,7 +115,8 @@
         "2612.39443",
         "2612.39455",
         "2612.39526",
-        "2612.39699"
+        "2612.39699",
+        "2612.41014"
       ]
     },
     {
@@ -157,7 +167,7 @@
       "id": "eeg-fmri-analysis",
       "name": "EEG/fMRI Analysis",
       "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
-      "count": 37,
+      "count": 40,
       "paper_ids": [
         "10-64898-2026-12-16-774522",
         "10-64898-2026-12-16-774617",
@@ -195,7 +205,10 @@
         "2612.39699",
         "2612.39707",
         "2612.39725",
-        "2612.39741"
+        "2612.39741",
+        "2612.40842",
+        "2612.40854",
+        "2612.41309"
       ]
     },
     {
