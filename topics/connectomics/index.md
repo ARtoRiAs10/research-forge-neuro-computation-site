@@ -12,8 +12,8 @@ Brain connectivity mapping, graph analysis, tractography.
 - [3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning](/research-forge-neuro-computation-site/papers/2612-30951/index.md) — score 0.278
 - [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-neuro-computation-site/papers/2612-30995/index.md) — score 0.311
 - [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](/research-forge-neuro-computation-site/papers/2612-31040/index.md) — score 0.272
-- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.405
-- [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-neuro-computation-site/papers/2612-31135/index.md) — score 0.369
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.402
+- [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-neuro-computation-site/papers/2612-31135/index.md) — score 0.365
 - [Decentralized Free-Support Wasserstein Barycenter](/research-forge-neuro-computation-site/papers/2612-35021/index.md) — score 0.285
 - [Reinforcement Learning for Multitype Epidemic Control](/research-forge-neuro-computation-site/papers/2612-35298/index.md) — score 0.284
 - [When the Population Prior Is the Ceiling: On the Recoverability of Individual Affective Differences in EEG-fNIRS Continuous Emotion Regression under Small-Cohort Data](/research-forge-neuro-computation-site/papers/2612-35404/index.md) — score 0.296
@@ -25,7 +25,7 @@ Brain connectivity mapping, graph analysis, tractography.
 - [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](/research-forge-neuro-computation-site/papers/2612-37342/index.md) — score 0.313
 - [Shattering, Stars, and Thresholds](/research-forge-neuro-computation-site/papers/2612-37345/index.md) — score 0.327
 - [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](/research-forge-neuro-computation-site/papers/2612-37426/index.md) — score 0.315
-- [Cluster Structure Predicts and Improves Transfer Across Graphs](/research-forge-neuro-computation-site/papers/2612-39367/index.md) — score 0.373
-- [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-neuro-computation-site/papers/2612-39524/index.md) — score 0.380
-- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-neuro-computation-site/papers/2612-39698/index.md) — score 0.375
-- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.392
+- [Cluster Structure Predicts and Improves Transfer Across Graphs](/research-forge-neuro-computation-site/papers/2612-39367/index.md) — score 0.369
+- [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-neuro-computation-site/papers/2612-39524/index.md) — score 0.376
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-neuro-computation-site/papers/2612-39698/index.md) — score 0.371
+- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.388

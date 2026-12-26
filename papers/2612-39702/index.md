@@ -4,7 +4,7 @@
 - Authors: Zechen Zhang, Yikun Ding, Junkai Wang, Junyuan Hong, Jingjia Peng, Takuma Akimoto, Fien Apers, Sk Ruhul Azgor, Andrea Crisanti, Emine Ertugrul, Zhen-Mu Hong, Tomoi Koide, Matthias Lanzinger, Yao Li, Juan Miguel Nieto García, Matteo Paoluzzi, Trifce Sandev, Zhanchun Tu, Antoine Vinciguerra, Pengcheng Wei, Kewen Wu, Yilin Ye, Xin Zheng, Yan Zhong, Hong Zhou, Dianzhuo Wang
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #9 · Score: 0.4086
+- Rank: #9 · Score: 0.4049
 - Topics: Computational Neuroscience Models
 
 ## Abstract

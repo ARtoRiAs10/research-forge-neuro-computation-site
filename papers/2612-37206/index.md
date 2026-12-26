@@ -4,7 +4,7 @@
 - Authors: Chen Lin, Hongwei Wang, Yiyang Tu, Jiacheng Zhou, Shuangkang Fang, Bin Li
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #45 · Score: 0.3690
+- Rank: #45 · Score: 0.3654
 - Topics: Brain-Computer Interfaces
 
 ## Abstract

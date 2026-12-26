@@ -4,7 +4,7 @@
 - Authors: Recep Kerem Çelik, Can Göloğlu
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #3 · Score: 0.4246
+- Rank: #3 · Score: 0.4209
 - Topics: Neuromorphic Hardware
 
 ## Abstract

@@ -7,6 +7,6 @@ Neuromorphic chips, memristors, in-memory computing.
 - [One Bond Away: In Silico Training Spectra Turn De Novo Structure Elucidation Into Analog Recall](/research-forge-neuro-computation-site/papers/2612-31335/index.md) — score 0.350
 - [When Does Blocking a Copy Repair Code in Masked Diffusion Language Models?](/research-forge-neuro-computation-site/papers/2612-37294/index.md) — score 0.318
 - [Sparse Quantum Linear Bandits with Polylogarithmic Regret](/research-forge-neuro-computation-site/papers/2612-37509/index.md) — score 0.315
-- [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-neuro-computation-site/papers/2612-40897/index.md) — score 0.414
-- [Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents](/research-forge-neuro-computation-site/papers/2612-40924/index.md) — score 0.375
-- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-neuro-computation-site/papers/2612-41268/index.md) — score 0.425
+- [How Many Bits Does Intelligence Need? A Three-Term First-Principles Law Connecting Bit-Plane Arithmetic, Fisher Water-Filling, and Decision Flips](/research-forge-neuro-computation-site/papers/2612-40897/index.md) — score 0.410
+- [Reinforcement Learning from Outcomes Underpays Checking Evidence and Withholding Rare Forbidden Actions in Tool-Using Agents](/research-forge-neuro-computation-site/papers/2612-40924/index.md) — score 0.371
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-neuro-computation-site/papers/2612-41268/index.md) — score 0.421

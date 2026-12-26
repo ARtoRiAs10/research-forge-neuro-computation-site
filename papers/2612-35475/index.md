@@ -4,7 +4,7 @@
 - Authors: Pablo Torrijos, Óscar Alcarria, José A. Gámez, José M. Puerta
 - Published: 2026-12-21 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #31 · Score: 0.3740
+- Rank: #31 · Score: 0.3704
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

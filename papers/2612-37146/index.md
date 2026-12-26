@@ -4,7 +4,7 @@
 - Authors: Damin Kühn, Michael T. Schaub
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #43 · Score: 0.3704
+- Rank: #43 · Score: 0.3668
 - Topics: Computational Neuroscience Models
 
 ## Abstract

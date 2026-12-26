@@ -4,7 +4,7 @@
 - Authors: Shengda Fan, Zihao Tang, Shengze Huang, Murong Ma, Haizhen Huang, Weiwei Deng, Yeyun Gong, Jian Jiao, Yankai Lin
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #26 · Score: 0.3753
+- Rank: #26 · Score: 0.3717
 - Topics: Computational Neuroscience Models
 
 ## Abstract

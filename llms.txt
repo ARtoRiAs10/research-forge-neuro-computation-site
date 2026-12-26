@@ -4,7 +4,7 @@
 
 Weekly screened research for the Neuro-Computation domain. Every page has a Markdown twin (append `index.md` to the route). JSON for everything: `/research-forge-neuro-computation-site/api/v1/index.json`.
 
-Counts: 420 papers, 9 topics, 4 prototypes, 60 repositories, 1 issue(s).
+Counts: 449 papers, 9 topics, 4 prototypes, 60 repositories, 1 issue(s).
 
 ## This week
 
@@ -24,11 +24,11 @@ Counts: 420 papers, 9 topics, 4 prototypes, 60 repositories, 1 issue(s).
 
 ## Top papers
 
-- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.438, 0 citations
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.426, 0 citations
-- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-neuro-computation-site/papers/2612-41268/index.md) — score 0.425, 0 citations
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.420, 0 citations
-- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-neuro-computation-site/papers/2612-37607/index.md) — score 0.417, 0 citations
+- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.434, 0 citations
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.422, 0 citations
+- [Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-neuro-computation-site/papers/2612-41268/index.md) — score 0.421, 0 citations
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.417, 0 citations
+- [AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-neuro-computation-site/papers/2612-37607/index.md) — score 0.413, 0 citations
 
 ## Prototypes
 
