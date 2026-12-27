@@ -4,7 +4,7 @@
     {
       "week": "2026-W52",
       "title": "Weekly Letter — 2026-W52",
-      "date": "2026-12-26",
+      "date": "2026-12-27",
       "paper_ids": [
         "2612.41143",
         "2612.35161",
@@ -39,9 +39,9 @@
         "2612.35475",
         "2612.41014",
         "2612.37670",
-        "2612.40854",
-        "2612.39367",
         "2612.35149",
+        "2612.39367",
+        "2612.40854",
         "2612.39371",
         "2612.37547",
         "2612.41309",
@@ -50,8 +50,8 @@
         "2612.39741",
         "2612.37146",
         "2612.37417",
-        "2612.37206",
         "2612.31135",
+        "2612.37206",
         "2612.37173",
         "2612.35076",
         "2612.40961",
@@ -62,7 +62,7 @@
           "paper_id": "2612.41143",
           "rank": 1,
           "title": "Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models",
-          "score": 0.433842,
+          "score": 0.430137,
           "topics": [
             "computational-neuroscience"
           ],
@@ -72,7 +72,7 @@
           "paper_id": "2612.35161",
           "rank": 2,
           "title": "On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study",
-          "score": 0.42249,
+          "score": 0.418952,
           "topics": [
             "computational-neuroscience"
           ],
@@ -82,7 +82,7 @@
           "paper_id": "2612.41268",
           "rank": 3,
           "title": "Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs",
-          "score": 0.420861,
+          "score": 0.417156,
           "topics": [
             "neuromorphic-hardware"
           ],

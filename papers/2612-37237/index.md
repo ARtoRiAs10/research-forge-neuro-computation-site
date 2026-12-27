@@ -4,7 +4,7 @@
 - Authors: Kristofher Sergio Muñoz Rojas, Sergio Francisco Aguilera Marinovic, Enrique Antonio Lorca Ponce
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3749
+- Rank: #22 · Score: 0.3713
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

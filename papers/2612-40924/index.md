@@ -4,7 +4,7 @@
 - Authors: Yannick Limmer
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3708
+- Rank: #29 · Score: 0.3671
 - Topics: Neuromorphic Hardware
 
 ## Abstract

@@ -4,7 +4,7 @@
 - Authors: Honglin Li, Ang Li, Haifeng Liu, Longjie Ran, Zhenyu Wang, Honglin Hu
 - Published: 2026-12-18 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.4016
+- Rank: #12 · Score: 0.3983
 - Topics: EEG/fMRI Analysis, Connectomics
 
 ## Abstract
