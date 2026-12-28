@@ -4,7 +4,7 @@
 - Authors: Chongjun Tu, Wei Cheng, Peng Ye, Yicheng Rong, Gang Yu, Difan Zou, Tao Chen
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3672
+- Rank: #29 · Score: 0.3637
 - Topics: Computational Neuroscience Models
 
 ## Abstract

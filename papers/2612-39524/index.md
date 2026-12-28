@@ -4,7 +4,7 @@
 - Authors: Johannes Hertrich, Erich Kobler, Lisa Krimbacher, Sebastian Neumayer
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #20 · Score: 0.3728
+- Rank: #21 · Score: 0.3692
 - Topics: Connectomics
 
 ## Abstract

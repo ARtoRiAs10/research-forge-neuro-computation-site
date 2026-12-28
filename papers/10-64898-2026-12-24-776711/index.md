@@ -1,0 +1,16 @@
+# Dual-modified mRNAs with streamlined production and attenuated host response
+
+- Paper: [10-64898-2026-12-24-776711](https://www.biorxiv.org/content/10.64898/2026.12.24.776711v1)
+- Authors: Thu, C. T., Mitchell, R. J., Thalalla Gamage, S., Dhar, N., Suazo, K. F., Andresson, T., Schnermann, M. J., Eroshenko, N., Meier, J. L.
+- Published: 2026-12-25 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Modified nucleobases are a cornerstone of modern synthetic messenger RNA (mRNA) therapeutics. While the field has converged on the use of N1-methylpseudouridine (m1{Psi}), many other modifications from nature's palette remain to be explored. Here we report the characterization of a dual-modified mRNA architecture that combines N4-acetylcytidine (ac4C) and 5-hydroxymethyluridine (hm5U). Quantitative proteomic profiling reveals that m1{Psi}, ac4C, and dual-modified transcripts engage distinct repertoires of RNA-binding proteins, with dual modification producing a distinct reduction in engagement. Dual modification suppresses the formation of double-stranded RNA (dsRNA) during in vitro transcription (IVT), yielding mRNAs with reduced immunostimulatory contaminants without chromatographic purification. In vitro and in vivo analysis indicates this property enables dual-modified reporter mRNAs to maintain consistent protein production without additional purification steps in vitro and in vivo. A dual-modified mRNA construct is well tolerated at doses up to 40 micrograms in mice, with expression increasing with dose. These data provide an independent assessment of a modification chemistry entering human testing and demonstrate that nucleobase modifications can be leveraged to reduce the need for downstream processing, providing an additional tool for synthetic mRNA applications prioritizing manufacturing simplicity or tolerability.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -4,7 +4,7 @@
 - Authors: Kaibo Xiang, Qingfeng Liu
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #30 · Score: 0.3670
+- Rank: #30 · Score: 0.3634
 - Topics: Computational Neuroscience Models
 
 ## Abstract

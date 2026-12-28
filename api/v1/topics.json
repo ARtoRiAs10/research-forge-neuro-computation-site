@@ -52,7 +52,7 @@
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 39,
+      "count": 40,
       "paper_ids": [
         "10-64898-2026-09-13-751332",
         "10-64898-2026-12-11-773451",
@@ -60,6 +60,7 @@
         "10-64898-2026-12-15-773945",
         "10-64898-2026-12-16-774561",
         "10-64898-2026-12-17-774882",
+        "10-64898-2026-12-20-775544",
         "2612.30987",
         "2612.30997",
         "2612.31051",
