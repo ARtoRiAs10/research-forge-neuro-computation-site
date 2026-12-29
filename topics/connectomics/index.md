@@ -12,7 +12,7 @@ Brain connectivity mapping, graph analysis, tractography.
 - [3-Colorability of Graphs of Diameter 2 in Quasi-Polynomial Time via PAC List Learning](/research-forge-neuro-computation-site/papers/2612-30951/index.md) — score 0.278
 - [Beyond Weight Reconstruction: Layer-Wise Compression Sensitivity in Large Language Models](/research-forge-neuro-computation-site/papers/2612-30995/index.md) — score 0.311
 - [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](/research-forge-neuro-computation-site/papers/2612-31040/index.md) — score 0.272
-- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.395
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.392
 - [CLASP: Elastic Shape Clustering of Closed Curves](/research-forge-neuro-computation-site/papers/2612-31135/index.md) — score 0.359
 - [Decentralized Free-Support Wasserstein Barycenter](/research-forge-neuro-computation-site/papers/2612-35021/index.md) — score 0.285
 - [Reinforcement Learning for Multitype Epidemic Control](/research-forge-neuro-computation-site/papers/2612-35298/index.md) — score 0.284
@@ -25,7 +25,8 @@ Brain connectivity mapping, graph analysis, tractography.
 - [Foundation Models and Natural Benchmarks for Image Vertical Federated Learning: When Is One Upload Enough?](/research-forge-neuro-computation-site/papers/2612-37342/index.md) — score 0.313
 - [Shattering, Stars, and Thresholds](/research-forge-neuro-computation-site/papers/2612-37345/index.md) — score 0.327
 - [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](/research-forge-neuro-computation-site/papers/2612-37426/index.md) — score 0.315
-- [Cluster Structure Predicts and Improves Transfer Across Graphs](/research-forge-neuro-computation-site/papers/2612-39367/index.md) — score 0.362
-- [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-neuro-computation-site/papers/2612-39524/index.md) — score 0.369
-- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-neuro-computation-site/papers/2612-39698/index.md) — score 0.364
-- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.381
+- [Cluster Structure Predicts and Improves Transfer Across Graphs](/research-forge-neuro-computation-site/papers/2612-39367/index.md) — score 0.358
+- [Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems](/research-forge-neuro-computation-site/papers/2612-39524/index.md) — score 0.366
+- [What Does Domain Knowledge Add to a Small Protein Language Model?](/research-forge-neuro-computation-site/papers/2612-39698/index.md) — score 0.361
+- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.378
+- [When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies](/research-forge-neuro-computation-site/papers/2612-45337/index.md) — score 0.371

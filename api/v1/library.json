@@ -4,22 +4,34 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 23
+        "count": 33
       },
       {
         "name": "GSM8K",
-        "count": 6
+        "count": 8
       },
       {
         "name": "CIFAR-10",
-        "count": 5
+        "count": 6
       },
       {
         "name": "MNIST",
-        "count": 4
+        "count": 6
       },
       {
         "name": "CIFAR-100",
+        "count": 3
+      },
+      {
+        "name": "COCO",
+        "count": 3
+      },
+      {
+        "name": "ImageNet",
+        "count": 3
+      },
+      {
+        "name": "MBPP",
         "count": 3
       },
       {
@@ -27,19 +39,7 @@
         "count": 3
       },
       {
-        "name": "COCO",
-        "count": 2
-      },
-      {
         "name": "HumanEval",
-        "count": 2
-      },
-      {
-        "name": "ImageNet",
-        "count": 2
-      },
-      {
-        "name": "MBPP",
         "count": 2
       },
       {
@@ -63,7 +63,15 @@
         "count": 1
       },
       {
+        "name": "Kinetics-400",
+        "count": 1
+      },
+      {
         "name": "LibriSpeech",
+        "count": 1
+      },
+      {
+        "name": "Multiregion",
         "count": 1
       },
       {
@@ -80,6 +88,10 @@
       },
       {
         "name": "SQuAD",
+        "count": 1
+      },
+      {
+        "name": "VGP",
         "count": 1
       },
       {

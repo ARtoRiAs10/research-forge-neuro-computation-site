@@ -5,11 +5,13 @@
       "id": "spiking-neural-networks",
       "name": "Spiking Neural Networks",
       "description": "SNN models, training methods, surrogate gradients.",
-      "count": 3,
+      "count": 5,
       "paper_ids": [
         "2612.31303",
         "2612.35007",
-        "2612.41432"
+        "2612.41432",
+        "2612.45097",
+        "2612.45098"
       ]
     },
     {
@@ -32,7 +34,7 @@
       "id": "brain-computer-interfaces",
       "name": "Brain-Computer Interfaces",
       "description": "BCI decoding, neuroprosthetics, closed-loop stimulation.",
-      "count": 12,
+      "count": 13,
       "paper_ids": [
         "10-64898-2026-02-23-707511",
         "10-64898-2026-12-16-774522",
@@ -45,14 +47,15 @@
         "2612.35527",
         "2612.37206",
         "2612.37607",
-        "2612.39699"
+        "2612.39699",
+        "2612.45238"
       ]
     },
     {
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 40,
+      "count": 45,
       "paper_ids": [
         "10-64898-2026-09-13-751332",
         "10-64898-2026-12-11-773451",
@@ -93,14 +96,19 @@
         "2612.40961",
         "2612.41057",
         "2612.41131",
-        "2612.41143"
+        "2612.41143",
+        "2612.45002",
+        "2612.45085",
+        "2612.45126",
+        "2612.45161",
+        "2612.45376"
       ]
     },
     {
       "id": "neural-coding",
       "name": "Neural Coding",
       "description": "Population codes, information theory, representational geometry.",
-      "count": 16,
+      "count": 17,
       "paper_ids": [
         "2612.30953",
         "2612.31014",
@@ -117,14 +125,15 @@
         "2612.39455",
         "2612.39526",
         "2612.39699",
-        "2612.41014"
+        "2612.41014",
+        "2612.45238"
       ]
     },
     {
       "id": "connectomics",
       "name": "Connectomics",
       "description": "Brain connectivity mapping, graph analysis, tractography.",
-      "count": 27,
+      "count": 28,
       "paper_ids": [
         "10-1101-2025-11-04-686664",
         "10-64898-2026-12-04-771344",
@@ -152,24 +161,28 @@
         "2612.39367",
         "2612.39524",
         "2612.39698",
-        "2612.39699"
+        "2612.39699",
+        "2612.45337"
       ]
     },
     {
       "id": "brain-inspired-ml",
       "name": "Brain-Inspired ML",
       "description": "Biologically plausible learning, predictive coding, attention analogues.",
-      "count": 1,
+      "count": 3,
       "paper_ids": [
-        "2612.35132"
+        "2612.35132",
+        "2612.45236",
+        "2612.45238"
       ]
     },
     {
       "id": "eeg-fmri-analysis",
       "name": "EEG/fMRI Analysis",
       "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
-      "count": 40,
+      "count": 43,
       "paper_ids": [
+        "10-64898-2026-01-29-702677",
         "10-64898-2026-12-16-774522",
         "10-64898-2026-12-16-774617",
         "10-64898-2026-12-16-774647",
@@ -209,7 +222,9 @@
         "2612.39741",
         "2612.40842",
         "2612.40854",
-        "2612.41309"
+        "2612.41309",
+        "2612.45248",
+        "2612.45328"
       ]
     },
     {

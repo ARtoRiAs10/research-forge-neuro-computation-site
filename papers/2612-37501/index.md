@@ -4,7 +4,7 @@
 - Authors: Weibin Chen, Taos Transue, Bohan Chen, Hong Zhang, Bao Wang, So Takao
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #22 · Score: 0.3689
+- Rank: #35 · Score: 0.3654
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

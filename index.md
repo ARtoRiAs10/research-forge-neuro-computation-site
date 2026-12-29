@@ -2,15 +2,15 @@
 
 > Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.
 
-Week: 2026-W53 · Papers: 507 · Prototypes: 4 · Topics: 9
+Week: 2026-W53 · Papers: 597 · Prototypes: 4 · Topics: 9
 
 ## Top picks
 
-- [1. Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.426
-- [2. On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.415
-- [3. Beyond Full Rank: Jacobian Volume Inversion in Gaussianized JEPAs](/research-forge-neuro-computation-site/papers/2612-41268/index.md) — score 0.414
-- [4. When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.409
-- [5. AttuneKV: Receiver-Aware KV-Cache Handoff for Efficient Multi-Agent Inference](/research-forge-neuro-computation-site/papers/2612-37607/index.md) — score 0.406
+- [1. RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-neuro-computation-site/papers/2612-45376/index.md) — score 0.432
+- [2. Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-neuro-computation-site/papers/2612-45126/index.md) — score 0.428
+- [3. Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-neuro-computation-site/papers/2612-45161/index.md) — score 0.426
+- [4. Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.423
+- [5. Efficient Agnostic Learning of DNFs with Queries](/research-forge-neuro-computation-site/papers/2612-45248/index.md) — score 0.422
 
 ## Pages
 

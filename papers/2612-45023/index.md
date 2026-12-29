@@ -1,0 +1,16 @@
+# Cryptanalytic Extraction of Multi-Layer Mixture-of-Experts Transformers
+
+- Paper: [2612.45023](https://arxiv.org/abs/2612.45023v1)
+- Authors: Shi Tang, Zirui Chen, Jiaqi Zheng, Xiaoyang Dong
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Cryptanalytic extraction recovers the parameters of a neural network from its answers to chosen queries. Recent attacks reach multi-layer Transformers, mostly with dense feed-forward layers. Many current language models instead use a mixture of experts (MoE), where a router in every layer sends each token to a few of many experts. The routing makes the output of the model discontinuous, and each expert is used only on the inputs that select it. We study the extraction of a multi-layer MoE Transformer through an interface that accepts input embeddings and returns logits in float64. When the input has a large norm, all layers read the same normalized input. Crossing a routing boundary of one layer then changes the logits by the difference of two experts of that layer, and at first order all other layers cancel. We use these jumps to recover the router of every layer and the order of the layers, then the neurons of the experts from the second derivatives of each jump, and finally the attention layers. We run the attack on tiny-mixtral-30m, a public trained model with four MoE layers and eight experts per layer. We recover all expert neurons, the routers, the attention maps and the readout. On 100,352 positions of TinyStories validation text, the extracted model predicts the same next token as the original at 99.803% of positions. The true weights are used only to score the extracted model.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._
