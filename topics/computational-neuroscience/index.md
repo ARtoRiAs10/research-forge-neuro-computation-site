@@ -8,7 +8,7 @@ Biophysical neuron and network models, neural dynamics.
 - [RFviewJS: an all-in-one library for RNA secondary structure interactive drawing with chemical probing and covariation annotations](/research-forge-neuro-computation-site/papers/10-64898-2026-12-15-773945/index.md) — score 0.361
 - [Cellular ion homeostasis: modeling the autonomous regulation of cell volume and membrane tension](/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774561/index.md) — score 0.360
 - [Scaling agentic discovery reveals anomalous biological phenomena](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774882/index.md) — score 0.284
-- [US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs](/research-forge-neuro-computation-site/papers/10-64898-2026-12-20-775544/index.md) — score 0.373
+- [US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs](/research-forge-neuro-computation-site/papers/10-64898-2026-12-20-775544/index.md) — score 0.370
 - [One Calibration, Many Requests: Amortized Black-Box Multimodal Jailbreaking via Cross-Model Refusal Coordinates](/research-forge-neuro-computation-site/papers/2612-30987/index.md) — score 0.297
 - [iPFN: Prior-Fitted Networks for Individualized and Average Causal Effect Estimation under Network Interference](/research-forge-neuro-computation-site/papers/2612-30997/index.md) — score 0.284
 - [State-Space, Attention or Hybrid? PRIMA: A Family of Foundation Models for Protein-Protein Interactions](/research-forge-neuro-computation-site/papers/2612-31051/index.md) — score 0.274
@@ -22,28 +22,33 @@ Biophysical neuron and network models, neural dynamics.
 - [CaRP: Confidence and Reliability in Parsing](/research-forge-neuro-computation-site/papers/2612-31361/index.md) — score 0.275
 - [Mixture of Components (MoC): Composable Models and Efficient Serving for Long-Horizon Physical AI Inference](/research-forge-neuro-computation-site/papers/2612-35034/index.md) — score 0.295
 - [Tunnel-Taught: Mirroring Frontier Rankings in a Wind Tunnel, Then Matching Them for $5.82](/research-forge-neuro-computation-site/papers/2612-35076/index.md) — score 0.355
-- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.412
+- [On Validation-Guided Control of Activation-Aware Iterative Unstructured Pruning: An Empirical Study](/research-forge-neuro-computation-site/papers/2612-35161/index.md) — score 0.409
 - [UniRL: A Unified Framework for Generative Reinforcement Learning](/research-forge-neuro-computation-site/papers/2612-35213/index.md) — score 0.333
 - [Portable In-Context Sets for Tabular Foundation Models via Derivative-Free Evolutionary Prototype Generation](/research-forge-neuro-computation-site/papers/2612-35368/index.md) — score 0.360
-- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.406
+- [When the Model Holds the Scalpel: Breaking and Locking LLM Alignment in Weight Space](/research-forge-neuro-computation-site/papers/2612-35476/index.md) — score 0.403
 - [Scalable Supervised Optimal Transport of Gaussian Mixture Models](/research-forge-neuro-computation-site/papers/2612-37146/index.md) — score 0.360
 - [KV Thickets: Task Experts from Random Prefix-Cache Perturbations](/research-forge-neuro-computation-site/papers/2612-37173/index.md) — score 0.355
 - [Two-pass Trajectory Calibration for Post-training Quantization](/research-forge-neuro-computation-site/papers/2612-37417/index.md) — score 0.359
 - [Which Weights Should Change, and by How Much? Machine Unlearning with Language Agents](/research-forge-neuro-computation-site/papers/2612-37502/index.md) — score 0.344
 - [Wasserstein-Barycenter Parts for Robust Visual Retrieval](/research-forge-neuro-computation-site/papers/2612-37547/index.md) — score 0.361
 - [Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning](/research-forge-neuro-computation-site/papers/2612-37570/index.md) — score 0.361
-- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-neuro-computation-site/papers/2612-37616/index.md) — score 0.401
+- [Evidence Grounding Without the Global Caution Shortcut](/research-forge-neuro-computation-site/papers/2612-37616/index.md) — score 0.397
 - [OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths](/research-forge-neuro-computation-site/papers/2612-37670/index.md) — score 0.359
 - [Nested-MoE: Learning a Model Family Across Memory Budgets from One Pretrained MoE](/research-forge-neuro-computation-site/papers/2612-37744/index.md) — score 0.360
 - [MV-JEPA: A World Model for Planning across Observation Conditions](/research-forge-neuro-computation-site/papers/2612-39254/index.md) — score 0.360
-- [SPAR: Learning VLM Risk from Structured Peer Agreement](/research-forge-neuro-computation-site/papers/2612-39637/index.md) — score 0.382
-- [ResearchTree: Measuring the Research Horizon of Language Models](/research-forge-neuro-computation-site/papers/2612-39702/index.md) — score 0.394
+- [SPAR: Learning VLM Risk from Structured Peer Agreement](/research-forge-neuro-computation-site/papers/2612-39637/index.md) — score 0.378
+- [ResearchTree: Measuring the Research Horizon of Language Models](/research-forge-neuro-computation-site/papers/2612-39702/index.md) — score 0.391
 - [How Much of the Satellite-Poverty Temporal Gap Is Survey Noise? Measuring and Respecting the Label-Noise Ceiling](/research-forge-neuro-computation-site/papers/2612-40961/index.md) — score 0.358
-- [Nesterov Policy Optimization](/research-forge-neuro-computation-site/papers/2612-41057/index.md) — score 0.371
-- [How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations](/research-forge-neuro-computation-site/papers/2612-41131/index.md) — score 0.368
-- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.423
-- [SimProgrammer: Simulating Human Behaviors with LLM-generated Programs](/research-forge-neuro-computation-site/papers/2612-45002/index.md) — score 0.386
-- [Reading Activation States for Early Hyperparameter Selection](/research-forge-neuro-computation-site/papers/2612-45085/index.md) — score 0.397
-- [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-neuro-computation-site/papers/2612-45126/index.md) — score 0.428
-- [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-neuro-computation-site/papers/2612-45161/index.md) — score 0.426
-- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-neuro-computation-site/papers/2612-45376/index.md) — score 0.432
+- [Nesterov Policy Optimization](/research-forge-neuro-computation-site/papers/2612-41057/index.md) — score 0.367
+- [How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations](/research-forge-neuro-computation-site/papers/2612-41131/index.md) — score 0.365
+- [Good Readers Can Be Poor Writers: KV Cache Reuse in Looped Language Models](/research-forge-neuro-computation-site/papers/2612-41143/index.md) — score 0.419
+- [SimProgrammer: Simulating Human Behaviors with LLM-generated Programs](/research-forge-neuro-computation-site/papers/2612-45002/index.md) — score 0.383
+- [Reading Activation States for Early Hyperparameter Selection](/research-forge-neuro-computation-site/papers/2612-45085/index.md) — score 0.393
+- [Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code](/research-forge-neuro-computation-site/papers/2612-45126/index.md) — score 0.424
+- [Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification](/research-forge-neuro-computation-site/papers/2612-45161/index.md) — score 0.422
+- [RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded](/research-forge-neuro-computation-site/papers/2612-45376/index.md) — score 0.428
+- [LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery](/research-forge-neuro-computation-site/papers/2612-46862/index.md) — score 0.424
+- [Towards Efficient Consistency Models via Variance-Reduced Distillation](/research-forge-neuro-computation-site/papers/2612-47028/index.md) — score 0.375
+- [TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting](/research-forge-neuro-computation-site/papers/2612-47039/index.md) — score 0.374
+- [Clew: Using Predicted Flag Effects to Reduce Code Size](/research-forge-neuro-computation-site/papers/2612-47047/index.md) — score 0.372
+- [Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching](/research-forge-neuro-computation-site/papers/2612-47173/index.md) — score 0.370

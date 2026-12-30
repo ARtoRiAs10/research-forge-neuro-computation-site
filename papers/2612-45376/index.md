@@ -4,7 +4,7 @@
 - Authors: Ely Sheikh
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4321
+- Rank: #1 · Score: 0.4283
 - Topics: Computational Neuroscience Models
 
 ## Abstract

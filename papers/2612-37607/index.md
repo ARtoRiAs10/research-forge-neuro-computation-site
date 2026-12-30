@@ -4,7 +4,7 @@
 - Authors: Hung-Chun Lin, Ching-Lun Tai, Cheng-Yeh Chen, Yuan-Hsiang Lu, Raghupathy Sivakumar
 - Published: 2026-12-22 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #10 · Score: 0.4022
+- Rank: #11 · Score: 0.3988
 - Topics: Brain-Computer Interfaces, Neural Coding
 
 ## Abstract

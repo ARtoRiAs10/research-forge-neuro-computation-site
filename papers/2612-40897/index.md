@@ -4,7 +4,7 @@
 - Authors: Keyao Zhang
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #12 · Score: 0.3992
+- Rank: #13 · Score: 0.3957
 - Topics: Neuromorphic Hardware
 
 ## Abstract

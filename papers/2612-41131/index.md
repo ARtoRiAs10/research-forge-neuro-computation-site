@@ -4,7 +4,7 @@
 - Authors: Hennadii Kutomanov
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #30 · Score: 0.3682
+- Rank: #40 · Score: 0.3647
 - Topics: Computational Neuroscience Models
 
 ## Abstract

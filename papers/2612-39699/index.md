@@ -4,7 +4,7 @@
 - Authors: Mohammad Hosseini, Enes Burak Bilgin, Eray Erturk, Alireza Habibzadeh, Alper Ozdemir, Saba Hashemi, Parastoo Azizeddin, Didem Zeynep Unal, Lucine L. Oganesian, Maryam M. Shanechi
 - Published: 2026-12-23 · Venue: ICLR 2027
 - Citations: 0 (0 influential)
-- Rank: #23 · Score: 0.3776
+- Rank: #30 · Score: 0.3742
 - Topics: EEG/fMRI Analysis, Brain-Computer Interfaces, Connectomics, Neural Coding
 
 ## Abstract

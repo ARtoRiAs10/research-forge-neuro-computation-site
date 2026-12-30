@@ -2,8 +2,8 @@
 
 ## Datasets mentioned
 
-- MATH (33 papers)
-- GSM8K (8 papers)
+- MATH (36 papers)
+- GSM8K (9 papers)
 - CIFAR-10 (6 papers)
 - MNIST (6 papers)
 - CIFAR-100 (3 papers)
@@ -12,7 +12,9 @@
 - MBPP (3 papers)
 - MMLU (3 papers)
 - HumanEval (2 papers)
+- SQuAD (2 papers)
 - C4 (1 papers)
+- Disease (1 papers)
 - FI-2010 (1 papers)
 - GLUE (1 papers)
 - HotpotQA (1 papers)
@@ -23,7 +25,6 @@
 - ONT (1 papers)
 - OpenWebText (1 papers)
 - Penn Treebank (1 papers)
-- SQuAD (1 papers)
 - VGP (1 papers)
 - WikiText-103 (1 papers)
 

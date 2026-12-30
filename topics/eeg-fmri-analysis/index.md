@@ -2,12 +2,13 @@
 
 Signal processing, decoding and statistical analysis of EEG/fMRI.
 
-- [ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays](/research-forge-neuro-computation-site/papers/10-64898-2026-01-29-702677/index.md) — score 0.377
+- [ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays](/research-forge-neuro-computation-site/papers/10-64898-2026-01-29-702677/index.md) — score 0.374
+- [MIMoSA: A Tool for Model-Independent Comparison of Transcription Factor Binding Motifs](/research-forge-neuro-computation-site/papers/10-64898-2026-05-13-725009/index.md) — score 0.361
 - [EthoPACER estimates the 3D scene state of interacting mice under physical constraints](/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774522/index.md) — score 0.272
 - [CaliciTyper: a command-line tool for dual genotyping and genomic surveillance of noroviruses and sapoviruses](/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774617/index.md) — score 0.281
 - [Alignment of embedding spaces using linear transformation to enable multi-modal cancer data projection](/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774647/index.md) — score 0.274
 - [Behavioral and neuroimaging methods reveal improved brain and communication function with novel hearing aid noise management](/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774668/index.md) — score 0.282
-- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.392
+- [From DMPs to DMRs: CMEnt, Characterization of Methylation through positional ENTanglement](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774797/index.md) — score 0.389
 - [Iterative Structure-Guided Design of Small Molecules That Disrupt a Pathogenic RNA-Protein Interaction](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774848/index.md) — score 0.276
 - [Beyond per-plate QC: tracking assay stability and cell line health across longitudinal screening campaigns with CORAL](/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774969/index.md) — score 0.274
 - [Water based hypotonic lysis as a detergent-free alternative to freeze thaw lysis for recombinant adeno-associated virus recovery](/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775361/index.md) — score 0.299
@@ -16,7 +17,7 @@ Signal processing, decoding and statistical analysis of EEG/fMRI.
 - [Challenging the Limits of Reliable CNN Classification for a Hidden Long-Range Order](/research-forge-neuro-computation-site/papers/2612-31014/index.md) — score 0.271
 - [Syxplain: A language-model agent system for interpretable equation discovery with symbolic regression](/research-forge-neuro-computation-site/papers/2612-31030/index.md) — score 0.355
 - [Convergence-theory-aligned learning for multigrid smoothers: generalization from minimal data](/research-forge-neuro-computation-site/papers/2612-31040/index.md) — score 0.272
-- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.392
+- [Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining](/research-forge-neuro-computation-site/papers/2612-31108/index.md) — score 0.388
 - [FlashTransducer: Memory-Efficient RNN-T with IO Awareness](/research-forge-neuro-computation-site/papers/2612-31146/index.md) — score 0.318
 - [Discovery of Adversarial Endgame Chess Positions](/research-forge-neuro-computation-site/papers/2612-31237/index.md) — score 0.303
 - [A comprehensive benchmark for water with foundation machine learned interatomic potentials](/research-forge-neuro-computation-site/papers/2612-31292/index.md) — score 0.273
@@ -30,18 +31,23 @@ Signal processing, decoding and statistical analysis of EEG/fMRI.
 - [Simultaneous Estimation and Uncertainty Quantification for Physics-Constrained Machine Learning using Variational Inference](/research-forge-neuro-computation-site/papers/2612-35431/index.md) — score 0.285
 - [Statistical and numerical precision for scaling classical IQP training on GPUs](/research-forge-neuro-computation-site/papers/2612-35464/index.md) — score 0.312
 - [scikit-bayes: Generative and Hybrid Semi-Naive Bayesian Classifiers in Python](/research-forge-neuro-computation-site/papers/2612-35475/index.md) — score 0.360
-- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-neuro-computation-site/papers/2612-37237/index.md) — score 0.364
+- [Exploring Simple Emergent Intelligence through Organic Learning](/research-forge-neuro-computation-site/papers/2612-37237/index.md) — score 0.361
 - [Beyond the Smoothness-Recall Paradox: Dual-Regime Composable NTK Memory for Long-Context Transformers](/research-forge-neuro-computation-site/papers/2612-37426/index.md) — score 0.315
-- [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](/research-forge-neuro-computation-site/papers/2612-37501/index.md) — score 0.365
+- [Sequential Data Assimilation using Rolling Diffusion Models with Editable History](/research-forge-neuro-computation-site/papers/2612-37501/index.md) — score 0.362
 - [Unified Adversarial Discovery of Discrete and Continuous Symmetries](/research-forge-neuro-computation-site/papers/2612-37641/index.md) — score 0.329
 - [M2E: Lightweight Motion-to-Emotion Inference for Edge-Oriented Micro-Expression Recognition](/research-forge-neuro-computation-site/papers/2612-39371/index.md) — score 0.361
 - [Learning Dynamics Reveal Adversarial Distance and Membership Risk](/research-forge-neuro-computation-site/papers/2612-39494/index.md) — score 0.332
-- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.378
-- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-neuro-computation-site/papers/2612-39707/index.md) — score 0.367
-- [Axisymmetry-informed Neural Operators](/research-forge-neuro-computation-site/papers/2612-39725/index.md) — score 0.363
+- [Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings](/research-forge-neuro-computation-site/papers/2612-39699/index.md) — score 0.374
+- [Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance](/research-forge-neuro-computation-site/papers/2612-39707/index.md) — score 0.364
+- [Axisymmetry-informed Neural Operators](/research-forge-neuro-computation-site/papers/2612-39725/index.md) — score 0.360
 - [DESA: Delivered-Energy Spectral Allocation for Merging Reinforced Experts](/research-forge-neuro-computation-site/papers/2612-39741/index.md) — score 0.360
-- [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](/research-forge-neuro-computation-site/papers/2612-40842/index.md) — score 0.366
+- [Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction](/research-forge-neuro-computation-site/papers/2612-40842/index.md) — score 0.362
 - [Handling Numeric Attribute Noise in Tables with a Corruption Prior](/research-forge-neuro-computation-site/papers/2612-40854/index.md) — score 0.358
 - [cinnamon: A Python Library for Declaring, Checking, and Reusing Configuration Spaces in Machine Learning](/research-forge-neuro-computation-site/papers/2612-41309/index.md) — score 0.361
-- [Efficient Agnostic Learning of DNFs with Queries](/research-forge-neuro-computation-site/papers/2612-45248/index.md) — score 0.422
-- [AcceleGrad#: Adaptive Geometry-Aware Acceleration](/research-forge-neuro-computation-site/papers/2612-45328/index.md) — score 0.368
+- [Efficient Agnostic Learning of DNFs with Queries](/research-forge-neuro-computation-site/papers/2612-45248/index.md) — score 0.418
+- [AcceleGrad#: Adaptive Geometry-Aware Acceleration](/research-forge-neuro-computation-site/papers/2612-45328/index.md) — score 0.364
+- [Neural Network Programming Across Architectures and Modalities](/research-forge-neuro-computation-site/papers/2612-46933/index.md) — score 0.391
+- [Orbit: State Tracking with Orthogonal and Triangular State-Space Models](/research-forge-neuro-computation-site/papers/2612-47027/index.md) — score 0.385
+- [ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090](/research-forge-neuro-computation-site/papers/2612-47041/index.md) — score 0.381
+- [Selection Regret: Validating Automatic Evaluators for Robot Policies](/research-forge-neuro-computation-site/papers/2612-47170/index.md) — score 0.386
+- [Toner: Improving Muon and AdamW with Input Geometry](/research-forge-neuro-computation-site/papers/2612-47176/index.md) — score 0.382

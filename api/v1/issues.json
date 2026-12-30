@@ -4,10 +4,11 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-29",
+      "date": "2026-12-30",
       "paper_ids": [
         "2612.45376",
         "2612.45126",
+        "2612.46862",
         "2612.45161",
         "2612.41143",
         "2612.45248",
@@ -20,18 +21,27 @@
         "2612.40897",
         "2612.45085",
         "2612.31348",
+        "2612.46933",
         "2612.39702",
         "10-64898-2026-12-17-774797",
         "2612.31108",
         "2612.35187",
+        "2612.47170",
         "2612.45097",
+        "2612.47027",
         "2612.39526",
         "2612.45002",
+        "2612.47176",
+        "2612.47041",
         "2612.39637",
+        "2612.47028",
         "2612.39699",
+        "2612.47039",
         "10-64898-2026-01-29-702677",
+        "2612.47047",
         "2612.45098",
         "2612.45236",
+        "2612.47173",
         "10-64898-2026-12-20-775544",
         "2612.45337",
         "2612.41057",
@@ -41,28 +51,18 @@
         "2612.40842",
         "2612.39524",
         "2612.37501",
+        "10-64898-2026-05-13-725009",
         "2612.37237",
         "2612.35527",
         "2612.39725",
-        "2612.41432",
-        "2612.37570",
-        "2612.39698",
-        "2612.37744",
-        "2612.35475",
-        "2612.39254",
-        "2612.40924",
-        "2612.41014",
-        "2612.37670",
-        "2612.35149",
-        "2612.39367",
-        "2612.40854"
+        "2612.41432"
       ],
       "top_picks": [
         {
           "paper_id": "2612.45376",
           "rank": 1,
           "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.432088,
+          "score": 0.428325,
           "topics": [
             "computational-neuroscience"
           ],
@@ -72,46 +72,46 @@
           "paper_id": "2612.45126",
           "rank": 2,
           "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-          "score": 0.427844,
+          "score": 0.424081,
           "topics": [
             "computational-neuroscience"
           ],
           "one_line": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2"
         },
         {
-          "paper_id": "2612.45161",
+          "paper_id": "2612.46862",
           "rank": 3,
-          "title": "Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification",
-          "score": 0.426108,
+          "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+          "score": 0.423999,
           "topics": [
             "computational-neuroscience"
           ],
-          "one_line": "Additional clustering diagnostics and additional baselines show higher mean purity for FPN on MNIST and USPS, while FPN and SwAV are comparable on Fashion-MNIST."
+          "one_line": "On LLM-SRBench under shared limits, SR-Cert surpasses SRHarness by 9.2-16.7 percentage points in symbolic accuracy across two LLMs, using only 4.4-6.8% as many recorded tokens and achieving 95.3% prec"
         }
       ],
       "rising_topics": [
         {
           "topic": "computational-neuroscience",
-          "count": 18
+          "count": 19
         },
         {
           "topic": "eeg-fmri-analysis",
-          "count": 14
+          "count": 17
         },
         {
           "topic": "neural-coding",
-          "count": 8
-        },
-        {
-          "topic": "connectomics",
-          "count": 6
+          "count": 7
         },
         {
           "topic": "brain-computer-interfaces",
           "count": 5
+        },
+        {
+          "topic": "connectomics",
+          "count": 4
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code; #3 Fuzzy Prototype Network for Unsupervised Discovery of Compact Prototypes for Minimal-Supervision Classification. Active topics: computational-neuroscience (18), eeg-fmri-analysis (14), neural-coding (8), connectomics (6), brain-computer-interfaces (5).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code; #3 LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery. Active topics: computational-neuroscience (19), eeg-fmri-analysis (17), neural-coding (7), brain-computer-interfaces (5), connectomics (4).",
       "issue_number": 1
     },
     {

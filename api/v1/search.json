@@ -9,7 +9,7 @@
         "computational-neuroscience"
       ],
       "abstract": "Developers say what their language models were rewarded for, and outsiders have to take it on trust; even the log can be lost, incomplete or wrong. Copies saved during reinforcement learning hold a second record, and it can be unscrambled. Between two copies, training mixes thousands of responses into one weight change. Each trained response pushes its words up if it scored above average and down ",
-      "score": 0.432088,
+      "score": 0.428325,
       "citations": 0
     },
     {
@@ -20,7 +20,18 @@
         "computational-neuroscience"
       ],
       "abstract": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2004 and 2011 around Kolmogorov's superposition theorem (KST), with learnable piecewise-linear or B-spline functions on the network connections. Kolmogorov-Arnold Networks (KANs; Liu et al., 2024) shar",
-      "score": 0.427844,
+      "score": 0.424081,
+      "citations": 0
+    },
+    {
+      "id": "2612.46862",
+      "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46862/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Large language models (LLMs) are increasingly used in symbolic regression to propose equations from scientific text and observations. Nevertheless, proposing and fitting candidates is only half the task: a system must also decide when the data justify accepting an equation and ending the search. Existing systems rely on either global average-error thresholds, which ignore how error tolerances vary",
+      "score": 0.423999,
       "citations": 0
     },
     {
@@ -31,7 +42,7 @@
         "computational-neuroscience"
       ],
       "abstract": "We present the Fuzzy Prototype Network (FPN), a compact convolutional encoder with explicit fuzzy prototype terms. Training uses augmented views and a self-supervised objective without ground-truth class labels. We evaluate minimal supervision, in which labels are supplied for a small set of selected training images at the readout stage. On MNIST, USPS, and Fashion-MNIST, fixed-budget experiments ",
-      "score": 0.426108,
+      "score": 0.422345,
       "citations": 0
     },
     {
@@ -42,7 +53,7 @@
         "computational-neuroscience"
       ],
       "abstract": "A looped Transformer reuses its layers across $R$ passes per token, writing new keys and values (KV) each pass. As each pass reads earlier KV and forwards its hidden state, even a discarded pass reshapes later writes, coupling how well a policy reads a cache with the cache it builds. Separating roles on frozen Ouro and ARLoop shows strong readers can be poor writers: on Ouro-1.4B (1,280 MMLU-Pro i",
-      "score": 0.422895,
+      "score": 0.419357,
       "citations": 0
     },
     {
@@ -53,7 +64,7 @@
         "eeg-fmri-analysis"
       ],
       "abstract": "We consider the task of agnostically learning $s$-term DNFs with membership queries up to error $\\varepsilon > 0.$ Our main result is an algorithm that runs in time $n^{O(\\log n / \\log\\log n)}$ when $s=n$ and $\\varepsilon = 1/n$. This improves over the prior best result of $n^{O(\\log n \\log\\log n)}$ in the same regime, as well as over the $n^{O(\\log n)}$ runtime one would get from using the Fourie",
-      "score": 0.422209,
+      "score": 0.418447,
       "citations": 0
     },
     {
@@ -66,7 +77,7 @@
         "neural-coding"
       ],
       "abstract": "Diffusion Large Language Models (dLLMs) have emerged as a promising non-autoregressive paradigm for text generation, offering parallel decoding and bidirectional context modeling. However, aligning dLLMs with reinforcement learning (RL) remains a significant challenge, as the marginal likelihood of sequences in masked diffusion is typically intractable, rendering standard policy gradient methods u",
-      "score": 0.415079,
+      "score": 0.411316,
       "citations": 0
     },
     {
@@ -77,7 +88,7 @@
         "computational-neuroscience"
       ],
       "abstract": "Iterative unstructured pruning must determine which weights to remove and how much sparsity to introduce without degrading generalization. This study evaluates an iterative pruning procedure combining layer-wise activation-RMS weight scoring with a validation-loss-guided multiplicative controller. At each attempt, a fraction of active weights is pruned independently in convolutional and linear lay",
-      "score": 0.412037,
+      "score": 0.408659,
       "citations": 0
     },
     {
@@ -88,7 +99,7 @@
         "neuromorphic-hardware"
       ],
       "abstract": "Joint-embedding models such as LeJEPA train an encoder to map data to a standard Gaussian while giving augmented views the same embedding. If an invertible encoder met the Gaussian goal exactly, the volume change measured by its Jacobian would track data density. JEPA-SCORE exploits this link, using the Jacobian log-volume as a zero-shot density score, e.g. for out-of-distribution (OOD) detection.",
-      "score": 0.409914,
+      "score": 0.406376,
       "citations": 0
     },
     {
@@ -99,7 +110,7 @@
         "computational-neuroscience"
       ],
       "abstract": "Reinforcement learning can harden LLM safety against static, one-shot weight attacks, yet this barrier collapses when frontier models act as interactive Weight-Space Programmers (WSP), inspecting activations and rewriting neural weights via code without gradient descent. Inside an isolated sandbox with fixed query budgets, validation utility gates, and sealed held-out evaluation, external frontier",
-      "score": 0.406054,
+      "score": 0.402676,
       "citations": 0
     },
     {
@@ -111,7 +122,7 @@
         "neural-coding"
       ],
       "abstract": "Multi-agent large language model (LLM) systems frequently process messages generated by other agents. When agents share a model, the sender's key-value (KV) cache can be transferred to avoid redundant prefilling, but the imported cache is context-dependent and may not match the receiver's context. Moreover, the receiver may need only part of the message during decoding. KV handoff therefore poses ",
-      "score": 0.402242,
+      "score": 0.398812,
       "citations": 0
     },
     {
@@ -122,7 +133,7 @@
         "computational-neuroscience"
       ],
       "abstract": "Teaching models to answer with evidence and abstain without it should be simple, yet supervised fine-tuning (SFT) on minimal pairs still leaves them refusing answerables while missing omissions. Across three 7B backbones, we trace this to a global caution shortcut in cross-entropy (CE) from shared-context gradients; within-pair ranking cancels it by scattering question baselines. We introduce WITN",
-      "score": 0.400778,
+      "score": 0.397347,
       "citations": 0
     },
     {
@@ -133,7 +144,7 @@
         "neuromorphic-hardware"
       ],
       "abstract": "Low-bit LLM quantization faces two confounded obstacles: non-associative floating-point accumulation drifts across batch sizes, parallel splits, and hardware, while aggregate accuracy masks 5%--15% per-sample decision flips even when |Delta Acc| < 1 pp. We decouple computation drift from representation loss via associative fixed-point integer accumulation (Q32, KL_compute = 0) over columnar, hole-",
-      "score": 0.399213,
+      "score": 0.395675,
       "citations": 0
     },
     {
@@ -144,7 +155,7 @@
         "computational-neuroscience"
       ],
       "abstract": "When choosing learning rates and regularization strengths, a limited training budget may allow only a few candidate runs to finish. We study how to choose which runs to continue using measurements collected early in training. Our rule combines early task evaluation with information about how activation states vary across inputs. For each monitored hidden unit, we count how often its response is po",
-      "score": 0.396755,
+      "score": 0.392992,
       "citations": 0
     },
     {
@@ -155,7 +166,18 @@
         "neural-coding"
       ],
       "abstract": "Natural systems with emergent behaviors often organize along low-dimensional and nonlinear manifolds of high-dimensional spaces. For example, despite the tens of thousands of genes in the human genome, the principled study of genomics is fruitful because cells rely on coordinated gene programs that result in lower dimensional phenotypes. To uncover this organization from data, many nonlinear dimen",
-      "score": 0.396199,
+      "score": 0.392974,
+      "citations": 0
+    },
+    {
+      "id": "2612.46933",
+      "title": "Neural Network Programming Across Architectures and Modalities",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46933/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "A trained neural network contains many high-level functions that are difficult for humans to implement through conventional programming. A general mechanism for people to understand, extract, and invoke these functions directly has long been lacking. We propose a method for programming neural networks that uses techniques including unsupervised concept discovery and unpaired semantic alignment to ",
+      "score": 0.391273,
       "citations": 0
     },
     {
@@ -166,7 +188,7 @@
         "computational-neuroscience"
       ],
       "abstract": "How capable are language models at research? We measure how much of existing human research a model can reconstruct on its own, from a single step up to a whole paper. We introduce ResearchTree, which turns a research paper into a tree of self-contained problems, from its main result down to atomic steps with solutions taken from the paper. The model under test answers every problem independently,",
-      "score": 0.39411,
+      "score": 0.390626,
       "citations": 0
     },
     {
@@ -177,7 +199,7 @@
         "eeg-fmri-analysis"
       ],
       "abstract": "Motivation: DNA methylation changes often affect neighboring CpGs. Regional analysis requires methods that can assemble independently selected differentially methylated positions (DMPs) while retaining links to their supporting evidence. Results: We present CMEnt (Characterization of Methylation through positional Entanglement), an R/Bioconductor package that assembles differentially methylated re",
-      "score": 0.392485,
+      "score": 0.389259,
       "citations": 0
     },
     {
@@ -189,7 +211,7 @@
         "connectomics"
       ],
       "abstract": "EEG foundation models aim to learn general-purpose latent representations from raw recordings, yet different physiological structures are not equally easy to discover in a single signal space. We study feature-space mismatch: under finite data, model capacity, optimization, and readout budgets, a task-relevant structure may be present in the EEG signal, yet pretraining struggles to learn latent fe",
-      "score": 0.391659,
+      "score": 0.388433,
       "citations": 0
     },
     {
@@ -201,7 +223,18 @@
         "brain-computer-interfaces"
       ],
       "abstract": "Hybrid reasoning models, which may either answer directly or reason first, have become widely adopted, allowing a single model to trade inference cost for accuracy on demand. For such models, reasoning often significantly improves accuracy, yet may cost thousands of additional generated tokens per query. Recently, weight-space programming (WSP) has been shown to correct reasoning failures of hybri",
-      "score": 0.391597,
+      "score": 0.388218,
+      "citations": 0
+    },
+    {
+      "id": "2612.47170",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47170/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Automatic evaluators choose which robot policy to deploy, yet they are validated by rank correlation with real-robot success over three to eight policies. A rank correlation does not say whether the evaluator's top pick is the best policy or what a wrong pick costs. We introduce a decision-level audit. It reports the pick, its selection regret (how much worse the pick is than the best policy under",
+      "score": 0.386291,
       "citations": 0
     },
     {
@@ -212,54 +245,18 @@
         "spiking-neural-networks"
       ],
       "abstract": "Could a language model too large for any one home computer run on a swarm of volunteers, each hosting a bunch of its neurons and exchanging nothing but spikes? We test the idea in simulation on GPT-2 small, cut into 720 pieces, with machines that die, machines that lie, and messages that get lost. With ordinary activations, three copies and 30% of machines dead, the result depends on what the rece",
-      "score": 0.389934,
+      "score": 0.386172,
       "citations": 0
     },
     {
-      "id": "2612.39526",
-      "title": "Machine learning holomorphic modular forms via eta products",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39526/",
+      "id": "2612.47027",
+      "title": "Orbit: State Tracking with Orthogonal and Triangular State-Space Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47027/",
       "topics": [
-        "neural-coding"
+        "eeg-fmri-analysis"
       ],
-      "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also ",
-      "score": 0.386752,
-      "citations": 0
-    },
-    {
-      "id": "2612.45002",
-      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
-      "url": "/research-forge-neuro-computation-site/papers/2612-45002/",
-      "topics": [
-        "computational-neuroscience"
-      ],
-      "abstract": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the ",
-      "score": 0.386451,
-      "citations": 0
-    },
-    {
-      "id": "2612.39637",
-      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39637/",
-      "topics": [
-        "computational-neuroscience"
-      ],
-      "abstract": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same me",
-      "score": 0.381773,
-      "citations": 0
-    },
-    {
-      "id": "2612.39699",
-      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39699/",
-      "topics": [
-        "eeg-fmri-analysis",
-        "brain-computer-interfaces",
-        "connectomics",
-        "neural-coding"
-      ],
-      "abstract": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure ",
-      "score": 0.377644,
+      "abstract": "We study state tracking where tokens name group elements and targets depend on their running product. We prove that some continuous stack of $d$ linear-recurrent layers with given block sizes decides a finite group if and only if it has a subgroup chain of length $d$ whose successive coset actions are quotients of finite groups of orthogonal matrices with these block sizes; uniformly decaying bloc",
+      "score": 0.385268,
       "citations": 0
     },
     {
@@ -275,15 +272,15 @@
       "citations": 0
     },
     {
-      "id": "10-64898-2026-01-29-702677",
-      "title": "ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays",
-      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-01-29-702677/",
+      "id": "2612.39526",
+      "title": "Machine learning holomorphic modular forms via eta products",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39526/",
       "topics": [
-        "eeg-fmri-analysis"
+        "neural-coding"
       ],
-      "abstract": "\\textbf{Motivation:} Reduced representation bisulfite sequencing (RRBS) offers a cost-effective alternative to whole-genome bisulfite sequencing (WGBS), but profiles only a small fraction of the genome biased towards CpG islands, limiting cross-platform integration. \\\\ \\textbf{Results:} We introduce ARUNA, a self-supervised framework that reconstructs genome-wide methylomes from sparse RRBS withou",
-      "score": 0.377262,
-      "citations": 1
+      "abstract": "We address the question of whether machines can learn to reconstruct holomorphic modular forms from a finite set of sequential Fourier coefficients. Under the assumption of modularity, we show that a transformer architecture that we trained on a suitable dataset can reliably reproduce and predict eta products and sums of eta products. We discuss applications and extensions of our methods. We also ",
+      "score": 0.383268,
+      "citations": 0
     },
     {
       "id": "2612.31082",
@@ -297,14 +294,14 @@
       "citations": 0
     },
     {
-      "id": "2612.45098",
-      "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
-      "url": "/research-forge-neuro-computation-site/papers/2612-45098/",
+      "id": "2612.45002",
+      "title": "SimProgrammer: Simulating Human Behaviors with LLM-generated Programs",
+      "url": "/research-forge-neuro-computation-site/papers/2612-45002/",
       "topics": [
-        "spiking-neural-networks"
+        "computational-neuroscience"
       ],
-      "abstract": "The idea is a game in which playing changes the weights of a neural network, while the network resists. The network is a small language model, Gemma 3 270M, converted so that its artificial neurons signal in spikes, short pulses like a brain's. Each player is an intruder, one extra spike racing through the model's layers, and the first across picks the next word of a sentence that starts \"There's ",
-      "score": 0.374708,
+      "abstract": "This paper introduces SimProgrammer, a general-purpose framework for simulating human decision-making using programs generated by large language models (LLMs). Given a task description, our framework uses an LLM to generate both a simulation environment and an optimized program that models how human participants make decisions within that environment. It then runs the simulation and evaluates the ",
+      "score": 0.382688,
       "citations": 0
     },
     {
@@ -319,14 +316,14 @@
       "citations": 0
     },
     {
-      "id": "2612.45236",
-      "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
-      "url": "/research-forge-neuro-computation-site/papers/2612-45236/",
+      "id": "2612.47176",
+      "title": "Toner: Improving Muon and AdamW with Input Geometry",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47176/",
       "topics": [
-        "brain-inspired-ml"
+        "eeg-fmri-analysis"
       ],
-      "abstract": "Probabilistic forecasts of the geomagnetic Dst index are most valuable during intense storms, which are rare and poorly represented in training data. We present PHINN-2, a generative forecaster that conditions a flow-matching network on two summaries of a storm: its severity s (the negated Dst minimum), drawn from a generalized Pareto model fitted to the 1957-2025 storm record, and an event skelet",
-      "score": 0.374085,
+      "abstract": "In transformers, layer inputs are strongly anisotropic: they have much larger components along a few directions than along the rest. Yet standard pretraining optimizers such as Muon and AdamW do not explicitly account for this input geometry. We introduce Toner, a lightweight preconditioning rule that uses each layer's running input second moment to construct updates in transformed coordinates whe",
+      "score": 0.382207,
       "citations": 0
     },
     {
@@ -341,14 +338,14 @@
       "citations": 0
     },
     {
-      "id": "10-64898-2026-12-20-775544",
-      "title": "US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs",
-      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-20-775544/",
+      "id": "2612.47041",
+      "title": "ZeroLattice: Running a 95B Language Model at 2M Context on a Single 32 GB RTX 5090",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47041/",
       "topics": [
-        "computational-neuroscience"
+        "eeg-fmri-analysis"
       ],
-      "abstract": "The rapid expansion of structural data in the post-AlphaFold era, coupled with intrinsic macromolecular flexibility, poses significant challenges for conventional rigid-body alignment methods to detect remote homologs across conformational shifts. This issue is particularly pronounced for RNAs and RNA-protein complexes, which generally demonstrate a greater level of flexibility compared to protein",
-      "score": 0.373339,
+      "abstract": "Mistral 5 Nano is a 95.2B-parameter language model that needs 58 GB in native 4-bit precision--nearly twice the 32 GB memory of a consumer RTX 5090. Spilling weights to system RAM collapses speed to 3.3 tok/s. Yet shrinking the routed Mixture-of-Experts weights alone misses the bigger problem: 87.7% of the bytes read per token are non-MoE, while Python overhead, KV-cache growth, and recurrent-stat",
+      "score": 0.381155,
       "citations": 0
     },
     {
@@ -364,14 +361,14 @@
       "citations": 0
     },
     {
-      "id": "2612.45337",
-      "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
-      "url": "/research-forge-neuro-computation-site/papers/2612-45337/",
+      "id": "2612.39637",
+      "title": "SPAR: Learning VLM Risk from Structured Peer Agreement",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39637/",
       "topics": [
-        "connectomics"
+        "computational-neuroscience"
       ],
-      "abstract": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronun",
-      "score": 0.371022,
+      "abstract": "Vision--language models can be confidently wrong, and their confidence scales transfer poorly across architectures and tasks. We study fixed-focal selective prediction, where heterogeneous peers help decide whether to accept or abstain on the fixed answer of a designated model (the focal VLM). Common multi-VLM uncertainty scores compress this evidence into scalar agreement, even though the same me",
+      "score": 0.378289,
       "citations": 0
     },
     {
@@ -397,14 +394,14 @@
       "citations": 0
     },
     {
-      "id": "2612.41057",
-      "title": "Nesterov Policy Optimization",
-      "url": "/research-forge-neuro-computation-site/papers/2612-41057/",
+      "id": "2612.47028",
+      "title": "Towards Efficient Consistency Models via Variance-Reduced Distillation",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47028/",
       "topics": [
         "computational-neuroscience"
       ],
-      "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-tr",
-      "score": 0.370622,
+      "abstract": "Diffusion models have demonstrated remarkable performance across a wide range of generative tasks; however, their high sampling cost remains a critical bottleneck. To address this, Consistency Distillation was proposed, offering a reduction in sampling cost by distilling a pretrained diffusion model. However, achieving generative quality comparable to diffusion models requires extensive training f",
+      "score": 0.374984,
       "citations": 0
     },
     {
@@ -430,14 +427,17 @@
       "citations": 0
     },
     {
-      "id": "2612.41131",
-      "title": "How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations",
-      "url": "/research-forge-neuro-computation-site/papers/2612-41131/",
+      "id": "2612.39699",
+      "title": "Compact Spatiotemporal Representations via Summary Tokens for Human Intracranial Recordings",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39699/",
       "topics": [
-        "computational-neuroscience"
+        "eeg-fmri-analysis",
+        "brain-computer-interfaces",
+        "connectomics",
+        "neural-coding"
       ],
-      "abstract": "We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to the reuse of an intermediate result. This correspondence is described by two homomorphisms: the first relat",
-      "score": 0.368217,
+      "abstract": "Intracranial EEG (iEEG) provides high-resolution measurements of human brain activity, but building models that transfer across subjects and tasks is complicated by irregular electrode placement and by downstream tasks that rely on within-channel temporal dynamics and cross-channel population activity to different degrees. Existing iEEG foundation models typically preserve channel-level structure ",
+      "score": 0.37416,
       "citations": 0
     },
     {
@@ -463,14 +463,14 @@
       "citations": 0
     },
     {
-      "id": "2612.45328",
-      "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
-      "url": "/research-forge-neuro-computation-site/papers/2612-45328/",
+      "id": "2612.47039",
+      "title": "TickSSM 4: Bounded-Drive Oscillatory State Space Models for Full Limit Order Book Microstructure Forecasting",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47039/",
       "topics": [
-        "eeg-fmri-analysis"
+        "computational-neuroscience"
       ],
-      "abstract": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the accelerated $O(1/K^2)$ rate for smooth convex obj",
-      "score": 0.367696,
+      "abstract": "Trade-only continuous-time state space models (SSMs) offer O(1) streaming memory on irregular financial streams but miss multi-level limit order book (LOB) liquidity, oscillatory order-flow dynamics, bounded unseen-asset stability, and spread-crossing execution realism. We introduce TickSSM 4, a compact L2+trade model family (Nano 178.6K, Micro 389.0K, and Base 1.43M requiring 11.4 to 72.0 KB of O",
+      "score": 0.37366,
       "citations": 0
     },
     {
@@ -496,15 +496,15 @@
       "citations": 0
     },
     {
-      "id": "2612.39707",
-      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39707/",
+      "id": "10-64898-2026-01-29-702677",
+      "title": "ARUNA: Slice-based self-supervised imputation for upscaling DNA methylation sequencing assays",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-01-29-702677/",
       "topics": [
         "eeg-fmri-analysis"
       ],
-      "abstract": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement a",
-      "score": 0.367327,
-      "citations": 0
+      "abstract": "\\textbf{Motivation:} Reduced representation bisulfite sequencing (RRBS) offers a cost-effective alternative to whole-genome bisulfite sequencing (WGBS), but profiles only a small fraction of the genome biased towards CpG islands, limiting cross-platform integration. \\\\ \\textbf{Results:} We introduce ARUNA, a self-supervised framework that reconstructs genome-wide methylomes from sparse RRBS withou",
+      "score": 0.373613,
+      "citations": 1
     },
     {
       "id": "2612.31237",
@@ -529,14 +529,14 @@
       "citations": 0
     },
     {
-      "id": "2612.40842",
-      "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
-      "url": "/research-forge-neuro-computation-site/papers/2612-40842/",
+      "id": "2612.47047",
+      "title": "Clew: Using Predicted Flag Effects to Reduce Code Size",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47047/",
       "topics": [
-        "eeg-fmri-analysis"
+        "computational-neuroscience"
       ],
-      "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly th",
-      "score": 0.365846,
+      "abstract": "Compiled code is replicated on every machine that executes it, so each byte removed reduces the storage and transfer costs of every copy. To reduce code size, GCC provides -Oz, which applies the same optimization flags to all programs. A separate selection of flags for each program can reduce code size further. Autotuning performs this selection by search, but searching typically requires tens to ",
+      "score": 0.371753,
       "citations": 0
     },
     {
@@ -562,14 +562,14 @@
       "citations": 0
     },
     {
-      "id": "2612.39524",
-      "title": "Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39524/",
+      "id": "2612.45098",
+      "title": "There's Something Inside Me: Racing Through a Spiking Language Model",
+      "url": "/research-forge-neuro-computation-site/papers/2612-45098/",
       "topics": [
-        "connectomics"
+        "spiking-neural-networks"
       ],
-      "abstract": "Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi",
-      "score": 0.365663,
+      "abstract": "The idea is a game in which playing changes the weights of a neural network, while the network resists. The network is a small language model, Gemma 3 270M, converted so that its artificial neurons signal in spikes, short pulses like a brain's. Each player is an intruder, one extra spike racing through the model's layers, and the first across picks the next word of a sentence that starts \"There's ",
+      "score": 0.370945,
       "citations": 0
     },
     {
@@ -595,14 +595,14 @@
       "citations": 0
     },
     {
-      "id": "2612.37501",
-      "title": "Sequential Data Assimilation using Rolling Diffusion Models with Editable History",
-      "url": "/research-forge-neuro-computation-site/papers/2612-37501/",
+      "id": "2612.45236",
+      "title": "PHINN-2: Topology-Conditioned Probabilistic Forecasting of Geomagnetic Storm Recovery in Hourly Dst",
+      "url": "/research-forge-neuro-computation-site/papers/2612-45236/",
       "topics": [
-        "eeg-fmri-analysis"
+        "brain-inspired-ml"
       ],
-      "abstract": "Data assimilation (DA) combines dynamical models with observations to estimate the hidden states of complex systems. Classical methods such as the ensemble Kalman filter struggle under highly non-Gaussian dynamics, while existing diffusion-based approaches are either fixed-window smoothers or bias-prone online filters. We introduce Rolling Diffusion Data Assimilation (RDA), which uses rolling diff",
-      "score": 0.365404,
+      "abstract": "Probabilistic forecasts of the geomagnetic Dst index are most valuable during intense storms, which are rare and poorly represented in training data. We present PHINN-2, a generative forecaster that conditions a flow-matching network on two summaries of a storm: its severity s (the negated Dst minimum), drawn from a generalized Pareto model fitted to the 1957-2025 storm record, and an event skelet",
+      "score": 0.370322,
       "citations": 0
     },
     {
@@ -628,14 +628,14 @@
       "citations": 0
     },
     {
-      "id": "2612.37237",
-      "title": "Exploring Simple Emergent Intelligence through Organic Learning",
-      "url": "/research-forge-neuro-computation-site/papers/2612-37237/",
+      "id": "2612.47173",
+      "title": "Which Interventions Leave the Training Set? Guidance and Composition in Exact Conditional Flow Matching",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47173/",
       "topics": [
-        "eeg-fmri-analysis"
+        "computational-neuroscience"
       ],
-      "abstract": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect",
-      "score": 0.364324,
+      "abstract": "For a finite training set, the exact field of conditional flow matching, which networks approximate, memorises: its deterministic flow returns training examples almost surely. Which modifications of this field, by label noise, classifier-free guidance or compositional generation, move its endpoints off the training set? If every combined field gives all training examples positive weight, as under ",
+      "score": 0.370288,
       "citations": 0
     },
     {
@@ -674,15 +674,14 @@
       "citations": 0
     },
     {
-      "id": "2612.35527",
-      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
-      "url": "/research-forge-neuro-computation-site/papers/2612-35527/",
+      "id": "10-64898-2026-12-20-775544",
+      "title": "US-Flexalign: a unified platform for flexible structure alignment of proteins and RNAs",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-20-775544/",
       "topics": [
-        "neural-coding",
-        "brain-computer-interfaces"
+        "computational-neuroscience"
       ],
-      "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a ",
-      "score": 0.363882,
+      "abstract": "The rapid expansion of structural data in the post-AlphaFold era, coupled with intrinsic macromolecular flexibility, poses significant challenges for conventional rigid-body alignment methods to detect remote homologs across conformational shifts. This issue is particularly pronounced for RNAs and RNA-protein complexes, which generally demonstrate a greater level of flexibility compared to protein",
+      "score": 0.369746,
       "citations": 0
     },
     {
@@ -719,6 +718,17 @@
       "citations": 0
     },
     {
+      "id": "2612.45337",
+      "title": "When a Phonological Deficit Becomes Dyslexia: Grain Size as Cost Minimization Across Orthographies",
+      "url": "/research-forge-neuro-computation-site/papers/2612-45337/",
+      "topics": [
+        "connectomics"
+      ],
+      "abstract": "The same phonological deficit may lead to dyslexia in one writing system but not another. The granularity-and-transparency hypothesis predicts this from the size of written units and how consistently they map to sounds. We formalize this account as a cost readers minimize by choosing a grain size, the unit size used to pronounce every word. A grain's cost adds three parts: uncertainty about pronun",
+      "score": 0.367259,
+      "citations": 0
+    },
+    {
       "id": "2612.39455",
       "title": "Beyond Annotator Agreement: A Calibrated Three-Family Ensemble with Crop Refinement for Solar Filaments",
       "url": "/research-forge-neuro-computation-site/papers/2612-39455/",
@@ -727,17 +737,6 @@
       ],
       "abstract": "This report describes the third-place solution to the Solar Filament Segmentation Challenge 2026, an IEEE BigData Cup competition on automatic segmentation of solar filaments in GONG H-alpha observations. On the training labels, one annotator scored against another reaches a Panoptic Quality (PQ) of only 0.34. Post-processing is calibrated on pooled out-of-fold maps, apart from one cut set by lead",
       "score": 0.367236,
-      "citations": 0
-    },
-    {
-      "id": "2612.39725",
-      "title": "Axisymmetry-informed Neural Operators",
-      "url": "/research-forge-neuro-computation-site/papers/2612-39725/",
-      "topics": [
-        "eeg-fmri-analysis"
-      ],
-      "abstract": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structure",
-      "score": 0.363248,
       "citations": 0
     },
     {
@@ -785,6 +784,17 @@
       "citations": 0
     },
     {
+      "id": "2612.41057",
+      "title": "Nesterov Policy Optimization",
+      "url": "/research-forge-neuro-computation-site/papers/2612-41057/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "Reinforcement learning (RL) with verifiable rewards substantially improves the reasoning ability of large language models (LLMs), yet realistic off-policy training, characterized by asynchronous rollouts, policy staleness, and training-inference mismatch, exposes a sharp trade-off between advancing task-specific capability and preserving general capability (measured by perplexity on general pre-tr",
+      "score": 0.367084,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-14-773791",
       "title": "Protein Complex Jigsaw: exact counting and evidence-based weighting of protein complex assembly pathways",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-14-773791/",
@@ -793,17 +803,6 @@
       ],
       "abstract": "Protein complexes can assemble by alternative pathways, and the evidence about the order conflicts. Results: Protein Complex Jigsaw (PCJ) separates what the evidence allows from what a weighting makes likely. From a table of interfaces, dependencies and competitions, one command counts the allowed pathways exactly, without listing them, and gives each intermediate's probability under the chosen we",
       "score": 0.366567,
-      "citations": 0
-    },
-    {
-      "id": "2612.41432",
-      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
-      "url": "/research-forge-neuro-computation-site/papers/2612-41432/",
-      "topics": [
-        "spiking-neural-networks"
-      ],
-      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
-      "score": 0.363229,
       "citations": 0
     },
     {
@@ -863,6 +862,17 @@
       "citations": 0
     },
     {
+      "id": "2612.41131",
+      "title": "How Transformers Learn the Semantic Structure of Language: Compositionality and Invariants of Internal Representations",
+      "url": "/research-forge-neuro-computation-site/papers/2612-41131/",
+      "topics": [
+        "computational-neuroscience"
+      ],
+      "abstract": "We establish conditions under which a causal transformer, trained to predict the next token, reproduces in its computations the hierarchy of semantic operations of a language. The same semantic unit may enter into various patterns of higher order; in the network, this relation corresponds to the reuse of an intermediate result. This correspondence is described by two homomorphisms: the first relat",
+      "score": 0.364679,
+      "citations": 0
+    },
+    {
       "id": "2612.37570",
       "title": "Focal Credit Assignment for Ultra Long-Horizon Agentic Reinforcement Learning",
       "url": "/research-forge-neuro-computation-site/papers/2612-37570/",
@@ -916,6 +926,17 @@
       ],
       "abstract": "Mixture-of-Experts (MoE) models offer high model capacity with relatively low computation per token, making them attractive for on-device large language model inference. However, their large memory footprint necessitates expert offloading on memory-constrained devices, where storage I/O remains a major bottleneck despite caching and prefetching. Existing approaches reduce expert weight demand thro",
       "score": 0.27455,
+      "citations": 0
+    },
+    {
+      "id": "2612.45328",
+      "title": "AcceleGrad#: Adaptive Geometry-Aware Acceleration",
+      "url": "/research-forge-neuro-computation-site/papers/2612-45328/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Modern neural-network optimizers occupy a three-way design space: online adaptivity, architecture-aware geometry, and acceleration. We introduce AcceleGrad#, an accelerated linear-coupling template that couples an adaptive anchor with a norm-induced sharp, mirror, or linear-minimization geometry branch. The scalar-anchor specialization recovers the accelerated $O(1/K^2)$ rate for smooth convex obj",
+      "score": 0.363933,
       "citations": 0
     },
     {
@@ -985,6 +1006,17 @@
       "citations": 0
     },
     {
+      "id": "2612.39707",
+      "title": "Deriving communication, navigation, and surveillance requirements from a loss-of-separation target: mixed-variable level-set estimation for decentralised UAV separation assurance",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39707/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Decentralised separation assurance for uncrewed aerial vehicles (UAVs) relies on communication, navigation, and surveillance (CNS) systems to provide the state information used by conflict detection and resolution (CDR). Deriving CNS requirements therefore requires identifying combinations of performance that allow a given CDR system to meet a safety target. This paper formulates the requirement a",
+      "score": 0.363843,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-16-774561",
       "title": "Cellular ion homeostasis: modeling the autonomous regulation of cell volume and membrane tension",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-16-774561/",
@@ -1048,6 +1080,17 @@
       ],
       "abstract": "Protein-protein interactions (PPIs) govern essential biological processes, yet most protein language models (PLMs) are transformers trained on single sequences. Our goal is to encode the semantics of the interaction: we ask which architectures are best suited to model PPIs, whether the sequence mixer matters, and at what scale it begins to. We present PRIMA, a family of PPI foundation models that ",
       "score": 0.273694,
+      "citations": 0
+    },
+    {
+      "id": "2612.40842",
+      "title": "Predicting Anomaly Scores, Not Signals: Anomaly Future Score for Multivariate Time Series Anomaly Prediction",
+      "url": "/research-forge-neuro-computation-site/papers/2612-40842/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Time series anomaly prediction estimates, from the recent history of a multivariate signal, how likely each future step is to be anomalous. Most unsupervised methods forecast the future values of the signal and derive the risk from them, without measuring whether the system is already behaving abnormally. However, in the benchmarks used to compare them, most anomalous steps belong to an anomaly th",
+      "score": 0.362308,
       "citations": 0
     },
     {
@@ -1117,6 +1160,17 @@
       "citations": 0
     },
     {
+      "id": "2612.39524",
+      "title": "Variational Imaging with Total Deep Variation: A Foundational Regularizer for Inverse Problems",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39524/",
+      "topics": [
+        "connectomics"
+      ],
+      "abstract": "Recent reconstruction foundation models such as RAM solve many inverse problems with one feed-forward network, but their objective is implicit and tied to the training operators. Explicit learned regularizers work with any forward model but have lagged behind in performance. We close this gap by extending total deep variation (TDV) to a noise-conditioned smooth energy model and train it on denoisi",
+      "score": 0.362179,
+      "citations": 0
+    },
+    {
       "id": "2612.39254",
       "title": "MV-JEPA: A World Model for Planning across Observation Conditions",
       "url": "/research-forge-neuro-computation-site/papers/2612-39254/",
@@ -1180,6 +1234,17 @@
       ],
       "abstract": "Foundation machine learned interatomic potentials (FMLIPs) may provide for transferable and accurate simulations of complex chemical systems where polarization, charge transfer, and bond rearrangements can be important. Their ability to faithfully reproduce the competing many-body interactions that govern liquid water is crucial for their application to condensed phase aqueous simulation, and a te",
       "score": 0.27271,
+      "citations": 0
+    },
+    {
+      "id": "2612.37501",
+      "title": "Sequential Data Assimilation using Rolling Diffusion Models with Editable History",
+      "url": "/research-forge-neuro-computation-site/papers/2612-37501/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Data assimilation (DA) combines dynamical models with observations to estimate the hidden states of complex systems. Classical methods such as the ensemble Kalman filter struggle under highly non-Gaussian dynamics, while existing diffusion-based approaches are either fixed-window smoothers or bias-prone online filters. We introduce Rolling Diffusion Data Assimilation (RDA), which uses rolling diff",
+      "score": 0.361973,
       "citations": 0
     },
     {
@@ -1248,6 +1313,17 @@
       ],
       "abstract": "Quantifying social behavior helps characterize neural circuit function, psychiatric disease models and pharmacological responses. However, fine-grained measurements in freely moving groups require reconstructing each animal's 3D posture and maintaining its identity across frequent close contact and mutual occlusion. When animals huddle, cross or climb over one another, occlusion can cause markerle",
       "score": 0.272284,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-05-13-725009",
+      "title": "MIMoSA: A Tool for Model-Independent Comparison of Transcription Factor Binding Motifs",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-05-13-725009/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Transcription factors (TFs) can share nucleotide preferences at individual binding site positions yet recognize different nucleotide sequences. Position weight matrices (PWMs) treat each position independently of others. Alternative models capture dependencies between positions, but converting their motifs to PWMs for comparison discards this information. We developed MIMoSA (Model-Independent Mot",
+      "score": 0.361355,
       "citations": 0
     },
     {
@@ -1320,6 +1396,17 @@
       "citations": 0
     },
     {
+      "id": "2612.37237",
+      "title": "Exploring Simple Emergent Intelligence through Organic Learning",
+      "url": "/research-forge-neuro-computation-site/papers/2612-37237/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "The strongest AI models today use paradigms which result in optimized performances for a narrow scope, which hinders the potential of real world robotic applications, but real brains can achieve a wider scope of tasks with biological architectures. We explore if this concept of emergent biological capabilities is what allows an architecture to improve generalization and at what scale can we expect",
+      "score": 0.360894,
+      "citations": 0
+    },
+    {
       "id": "2612.37670",
       "title": "OTLA: Weighted Layer Alignment via Optimal Transport for Model Transfer Across Depths",
       "url": "/research-forge-neuro-computation-site/papers/2612-37670/",
@@ -1388,6 +1475,18 @@
       "citations": 0
     },
     {
+      "id": "2612.35527",
+      "title": "StrideKV: Accelerating Batched Long-Context Decoding via Periodic Reuse of Retrieved KV Cache",
+      "url": "/research-forge-neuro-computation-site/papers/2612-35527/",
+      "topics": [
+        "neural-coding",
+        "brain-computer-interfaces"
+      ],
+      "abstract": "Query-aware KV cache retrieval enables long-context inference by keeping the full KV cache in CPU memory and maintaining a small GPU-resident working set per query, yet repeated selection and loading can dominate decoding time--up to 77.1% of the critical path at 60K context. We study how often retrieval is needed in synchronous batched decoding. Adaptive reuse reuses a working set and triggers a ",
+      "score": 0.360503,
+      "citations": 0
+    },
+    {
       "id": "2612.35149",
       "title": "Hydra: Scaling Multi-Agent Reinforcement Learning for Research",
       "url": "/research-forge-neuro-computation-site/papers/2612-35149/",
@@ -1452,6 +1551,17 @@
       ],
       "abstract": "Modern systems routinely use teams of AI agents to solve complex tasks. However, recent work including the Hugging Face incident [GCW26] highlights how agents in these teams can learn potentially harmful tricks and actions by observing actions taken by other agents. A major question in this context is when and why such teams become increasingly misaligned if improper actions of some agents are vie",
       "score": 0.271153,
+      "citations": 0
+    },
+    {
+      "id": "2612.39725",
+      "title": "Axisymmetry-informed Neural Operators",
+      "url": "/research-forge-neuro-computation-site/papers/2612-39725/",
+      "topics": [
+        "eeg-fmri-analysis"
+      ],
+      "abstract": "Spherical neural operators have advanced operator learning on the sphere by exploiting group symmetries, with equivariance and invariance providing powerful inductive biases. However, such transformation laws are limited in characterizing the diverse physical responses. In this work, we explore a complementary principle: directly constructing neural operators from known physical response structure",
+      "score": 0.359764,
       "citations": 0
     },
     {
@@ -1530,6 +1640,17 @@
       ],
       "abstract": "Fixed-shape execution enables reproducible large language model (LLM) serving by maintaining consistent target-model execution conditions across varying batches. However, when the active batch is smaller than the fixed execution capacity, reserved token positions are wasted as padding. We present a deterministic LLM serving system that reuses these positions for speculative verification without ch",
       "score": 0.270671,
+      "citations": 0
+    },
+    {
+      "id": "2612.41432",
+      "title": "Looped Weight-Space Programming: LLM-Written Transformers for Long Algorithmic Reasoning",
+      "url": "/research-forge-neuro-computation-site/papers/2612-41432/",
+      "topics": [
+        "spiking-neural-networks"
+      ],
+      "abstract": "Large language models (LLMs) can explain an algorithm far better than they can execute it themselves in text. Instead, we ask the LLM to write a single step of the algorithm into the weights of a block, and a looped transformer repeats the block as many times as the input needs. We call this looped weight-space programming. On Maze-Hard, a written transformer with 20K weights solves 100% of the te",
+      "score": 0.359691,
       "citations": 0
     },
     {
@@ -1696,6 +1817,15 @@
       "abstract": "Arginine vasopressin (AVP) regulates fluid volume, osmotic balance, and vascular tone, but its effects on pancreatic  and {beta} cells remain incompletely understood. Using live confocal Ca2+ imaging in acute pancreas tissue slices and complementary hormone secretion measurements, we investigated the glucose-dependent effects of AVP and synthetic peptide receptor agonists and antagonists. At low g",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "10-1101-2025-04-21-649820",
+      "title": "Chronobot: Deep learning-guided time-resolved cryo-EM captures molecular choreography of RecA in homology search",
+      "url": "/research-forge-neuro-computation-site/papers/10-1101-2025-04-21-649820/",
+      "topics": [],
+      "abstract": "The function of proteins and other biological macromolecules is regulated by conformational dynamics. Many functional changes take place on millisecond timescales which cannot be experimentally captured by manual sample preparation for cryo-EM. Here we introduce Chronobot, a robust, data-driven platform enabling reproducible, time-resolved cryo-EM sample preparation to visualise these transient in",
+      "score": 0.0,
+      "citations": 3
     },
     {
       "id": "10-1101-2025-05-20-654583",
@@ -1914,6 +2044,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-05-08-723705",
+      "title": "Gene function and expression profiling in yeast spores, killifish diapause embryos, and their offspring cells reveal common regulatory patterns of dormancy",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-05-08-723705/",
+      "topics": [],
+      "abstract": "Dormancy is a reversible state that enables long-term viability under adverse conditions. We investigated dormant cells in two divergent species: spores of fission yeast and diapause embryos of turquoise killifish. A genome-wide screen for genes affecting the lifespan and heat-shock resilience of spores uncovered a trade-off between longevity and stress resistance, and differences in yeast lifespa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-05-08-723922",
       "title": "Hippocampal representations of partner and novel individuals in monogamous California mice during pair bond formation",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-05-08-723922/",
@@ -2018,6 +2157,24 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-06-14-732185/",
       "topics": [],
       "abstract": "The human larynx, compared to those of closely related primates, lies deeper in the throat and lacks vocal membranes and air sacs. These shifts are usually analyzed regarding their acoustic effects on vowel-like vocalizations, since the evolution of speech was long thought to require an expansion of vocal range driven by vocal tract modifications. However, vowels are just one type of phoneme, and ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-06-24-734301",
+      "title": "A Meta-Analysis of the Converging Effects of Different Antipsychotic Treatments on the Frontal Cortex Transcriptome in Laboratory Rodents and Non-Human Primates",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-06-24-734301/",
+      "topics": [],
+      "abstract": "Psychotic illnesses are among the most debilitating classes of psychiatric disorders, requiring targeted and effective treatment strategies. Although antipsychotics are the primary pharmacological therapy for psychosis, their full range of effects remains unclear, including effects within the frontal cortex, a brain region linked structurally and functionally to psychotic disorders. To examine the",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-06-28-734840",
+      "title": "KLF4 redirects late retinal progenitor fate by coordinating transcriptional and chromatin accessibility changes",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-06-28-734840/",
+      "topics": [],
+      "abstract": "Developmental changes in retinal progenitor cell (RPC) competence progressively limit the capacity to generate early-born neurons, including retinal ganglion cells (RGCs). Understanding how to overcome these restrictions could inform strategies to replace neurons lost to injury or disease. Previously, we showed that overexpression of Klf4 in late RPCs, which are normally restricted from producing ",
       "score": 0.0,
       "citations": 0
     },
@@ -2211,6 +2368,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-10-06-756999",
+      "title": "Increased sympathetic synchrony in the therapist-patient dyad following dog-patient contact onset: an exploratory pilot study in canine-assisted psychotherapy",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-10-06-756999/",
+      "topics": [],
+      "abstract": "Introduction: Canine-assisted psychotherapy (CAP) introduces a therapy dog into the therapist-patient relationship and may influence interpersonal processes underlying therapeutic change. This exploratory pilot study investigated whether direct patient-dog contact is associated with changes in sympathetic arousal and therapist-patient physiological synchrony. Methods: Skin conductance was recorded",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-10-07-757122",
       "title": "Decomposing scanner batch effects and their impact on pathology foundation models",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-10-07-757122/",
@@ -2324,6 +2490,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-11-25-769330/",
       "topics": [],
       "abstract": "Cortical layering, fascicle geometry and tissue texture of the mouse brain lie in the mesoscopic range. That range sits below the hundred-micrometre sampling of a whole-brain magnetic resonance (MR) volume and above the micrometre structure of individual fibre bundles. Polarization-sensitive optical coherence tomography (PS-OCT) reaches into it, and MRI does not. Super-resolution models can enlarg",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-11-30-770294",
+      "title": "Dense core vesicles map neuropeptide signaling across the fly brain-and-cord",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-11-30-770294/",
+      "topics": [],
+      "abstract": "Neuropeptides are the largest class of neuromodulators and can transform network function, but their organization across neurons and nervous systems is poorly understood. We inferred neuropeptide use by detecting 437 million dense core vesicles (DCVs) across two Drosophila connectomes, spanning a whole brain and a brain and nerve cord. DCV density varies continuously over 28-fold across cell types",
       "score": 0.0,
       "citations": 0
     },
@@ -2778,11 +2953,29 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-17-771069",
+      "title": "ProteomeFlow: Interactive Visual Analysis of Multi-factor Proteomics Data",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-771069/",
+      "topics": [],
+      "abstract": "In recent years, the proteomics field has experienced significant technical innovations, with modern instruments providing record numbers of protein identifications and a concomitant decrease in the chromatography gradient lengths needed to achieve them. This has shifted the bottleneck in the proteomics pipeline from data generation to data search and downstream processing. Here, we present Proteo",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-17-773390",
       "title": "Exon architecture and alternative splicing program a cellular address book in the disordered tail of the kinase CDKL5",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-773390/",
       "topics": [],
       "abstract": "Kinase localization controls access to substrates and regulatory partners. Long disordered tails flanking kinase domains carry several targeting elements, but how they combine, and whether splicing can do more than add or remove one, is untested. Here we show that the disordered tail of CDKL5, the kinase mutated in CDKL5 deficiency disorder, links regional chemistry to compartmental localization a",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-17-773522",
+      "title": "Functional mapping of noncoding regulatory variants prioritizes candidate genes associated with chronic obstructive pulmonary disease",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-773522/",
+      "topics": [],
+      "abstract": "Chronic obstructive pulmonary disease (COPD) is a leading cause of morbidity and mortality worldwide, accounting for approximately 3.4 million deaths in 2023. Although numerous COPD-associated variants have been identified, their functional consequences remain incompletely characterized, particularly for those within enhancers and promoters, limiting their potential utility in disease prevention a",
       "score": 0.0,
       "citations": 0
     },
@@ -2841,6 +3034,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-17-774789",
+      "title": "Function of encapsulated rat islets in sulfated and intermediate G alginate in diabetic immunocompetent and immunodeficient mice",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774789/",
+      "topics": [],
+      "abstract": "Encapsulation of insulin-producing {beta}-cells in alginate hydrogel beads may enable long-term glycemic control in patients with Type 1 diabetes (T1D), mitigating the need for immunosuppressive treatment. Here, we report ~1 mm-sized beads with sulfated alginate (SA) or intermediate G alginate (IntG) restored glycemic control in both immunocompetent (C57BL/6J) and immunocompromised (nude) mice by ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-17-774799",
       "title": "CoVEvoAgent: linking a quantitative protein language model to traceable LLM reporting for SARS-CoV-2 genomic surveillance",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774799/",
@@ -2877,6 +3079,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-17-774864",
+      "title": "Phenotypic and spatial mapping of macrophage populations in thyroid cancer identify an association between MARCO expression and outcome",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774864/",
+      "topics": [],
+      "abstract": "Tumor-associated macrophages (TAMs) are plastic immune cells that adopt diverse, tissue-specific states and shape the tumor microenvironment. The role of TAMs in thyroid cancer has been understudied despite the high incidence of this cancer. To better understand TAM biology across the spectrum of indolent papillary thyroid carcinoma (PTC) to lethal anaplastic thyroid carcinoma (ATC), we used an in",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-17-774873",
       "title": "Deformed algebra for non-additive species interactions: a step-by-step theory, from functional responses to chaos, tested on Gause's Paramecium experiments",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774873/",
@@ -2900,6 +3111,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774876/",
       "topics": [],
       "abstract": "Postsynaptic scaffolding proteins PSD-95 and gephyrin regulate excitatory and inhibitory synapse maturation, but whether their developmental patterns differ between females and males in the human visual cortex (V1) remains poorly understood. Here, we characterized developmental patterns of PSD-95, gephyrin, and associated glutamatergic (GluN1, GluN2A, GluN2B, GluA2) and GABAergic (GABAA1, GABAA2, ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-17-774884",
+      "title": "Trafficking protein TMED5 regulates plasma cholesterol and triglycerides by promoting the intracellular glycomaturation of LPL and LIPC",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774884/",
+      "topics": [],
+      "abstract": "Elevated plasma cholesterol and triglycerides increase the risk of atherosclerotic cardiovascular disease. The enzymes hepatic lipase (LIPC) and lipoprotein lipase (LPL) lower plasma cholesterol and triglyceride levels. How the production of LIPC and LPL is regulated is not well understood. Here, we identify TMED5, a member of a family of cargo receptors that mediate ER-Golgi vesicular transport, ",
       "score": 0.0,
       "citations": 0
     },
@@ -2949,6 +3169,24 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-17-774951",
+      "title": "Machine Learning Regression of Reaction and Mapped Atoms Between Metabolites Across Metabolic Networks",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774951/",
+      "topics": [],
+      "abstract": "Background/Objectives: A large portion of metabolites in metabolomics datasets are poorly annotated. While machine learning methods have been developed for metabolite-pathway annotations, methods for predictive placement of metabolites within pathways are lacking. Estimating metabolic span between metabolites using reaction atom and mapped atom counts provides atom-resolution metrics for intra-net",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-17-774966",
+      "title": "An ultrashort DNA fluorogenic aptamer as a reporter for diverse sensing applications",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774966/",
+      "topics": [],
+      "abstract": "Fluorogenic aptamers (FAPs) provide genetically or chemically programmable fluorescence reporters, but the toolbox is dominated by RNA aptamers. The few DNA FAPs (D-FAPs) available, such as Lettuce (46 nt) and 02a (54 nt), are long, which limits how they can be built into DNA-based sensing mechanisms. Here, we report Pomelo, a family of D-FAPs isolated by SELEX that activates TO1-biotin. Truncatio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-17-774975",
       "title": "A scalable Bayesian structural equation modeling framework for joint gene regulatory network reconstruction and eQTL mapping",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-774975/",
@@ -2972,6 +3210,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-775023/",
       "topics": [],
       "abstract": "Yeast alcohol dehydrogenase 1 (Saccharomyces cerevisiae ADH1, EC 1.1.1.1; UniProt P00330) is one of the most studied enzymes in biochemistry. Yet its published kinetic data remain hard to combine because papers use different rate equations, different ways of counting active sites, poorly characterized commercial enzyme lots, and narrow assay conditions. Here, 57 primary and secondary yeast ADH1 st",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-17-775039",
+      "title": "Beyond Visual Diagnosis: A Knowledge-Grounded Multimodal Framework for Multi-Crop Disease Diagnosis and Advisory",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-17-775039/",
+      "topics": [],
+      "abstract": "Crop diseases cause major yield losses, and smallholder farmers in South Asia rarely get a timely diagnosis. Most existing AI tools only recognize a disease from an image. They cover a few crops and give limited guidance on what the farmer should do next. This paper presents a knowledge-grounded multimodal framework for multi-crop plant disease diagnosis. A single-class YOLO26s detector finds the ",
       "score": 0.0,
       "citations": 0
     },
@@ -3084,11 +3331,29 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-18-775106",
+      "title": "Genome size predicts biological invasion success and impacts in the reptile-bird tetrapod lineage",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775106/",
+      "topics": [],
+      "abstract": "The planetary-scale spread of biological invasions ranks among the major human-induced threats to environmental and socio-economic stability. Therefore, elucidating the profile of established non-native populations (biological invasions) with the potential to inflict impacts has become a pressing priority in scientific, social and political agendas. Traditionally, these  invasive profiles have bee",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-18-775121",
       "title": "De novo designed protein binders for programmable control of biomolecular condensates",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775121/",
       "topics": [],
       "abstract": "Controlling the molecular interactions that drive biomolecular condensation offers opportunities to manipulate cellular organization. Here, we demonstrate how de novo designed protein binders can regulate the assembly and composition of synthetic biomolecular condensates in mammalian cells. Using AI-guided protein design and in silico affinity maturation, we generated binders targeting the interac",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-18-775125",
+      "title": "Developmental plasticity of lymphoid progenitors in dendritic cell ontogeny during antiviral inflammation",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775125/",
+      "topics": [],
+      "abstract": "Conventional dendritic cells (cDCs) arise from lymphoid and myeloid progenitors, but whether these parallel routes are differentially deployed during inflammation remains unclear. Combining in vitro differentiation with Il7r-Cre fate mapping, we show that Toll-like receptor 7 (TLR7) stimulation and influenza A virus (IAV) infection redirect lymphoid progenitors from a default plasmacytoid DC (pDC)",
       "score": 0.0,
       "citations": 0
     },
@@ -3165,6 +3430,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-18-775251",
+      "title": "Oncogenome characterization of canine oral squamous cell carcinoma identifies TP53 and BRAF as drivers and nominates MYC as a cross-species therapeutic target",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775251/",
+      "topics": [],
+      "abstract": "Oral squamous cell carcinoma (OSCC) is one of the most common human oral tumors. Despite its prevalence, survival rates have not improved over the last decade, underscoring the need for improved translational models to explore novel therapeutic modalities. Canine oral squamous cell carcinoma (cOSCC) is a naturally occurring and locally invasive epithelial-derived tumor that represents the second m",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-18-775255",
       "title": "TDP-43 and ELAVL3 Loss-of-function forms a Feed-forward Cascade Amplifying Neurodegeneration",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775255/",
@@ -3188,6 +3462,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775319/",
       "topics": [],
       "abstract": "Stress granules regulate intracellular signaling through the sequestration of signaling proteins, yet how signaling enzymes themselves contribute to granule assembly and organization remains poorly understood. Here, we identify a previously unrecognized role for Mpk1 (Slt2), the terminal MAP kinase of the cell wall integrity pathway in Saccharomyces cerevisiae, in the organization of heat-induced ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-18-775365",
+      "title": "Competing scaffold proteins direct the shared kinase GSK3 to alternative developmental signaling outputs",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-18-775365/",
+      "topics": [],
+      "abstract": "GSK3 is a kinase shared by multiple signaling pathways in cell growth and differentiation, and the Axin scaffold protein specifies GSK3 for Wnt signaling. In principle, other scaffold proteins could direct GSK3 to alternative signaling outcomes, but direct evidence is limited. Here we identify multiple candidate GSK3 scaffold proteins and dissect the mechanism for scaffold-mediated regulation of G",
       "score": 0.0,
       "citations": 0
     },
@@ -3318,6 +3601,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-21-775914",
+      "title": "Bottom-up input robustly drives cortical burst firing",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-21-775914/",
+      "topics": [],
+      "abstract": "Burst firing in cortical pyramidal neurons has been widely proposed to arise through coincident input to the apical dendritic tuft and the soma. This arrangement would provide a privileged output mode to convey specific information about top-down input. However, the contribution of this mechanism to burst firing in the awake neocortex remains unclear. Here we combined Neuropixels recordings, targe",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-21-775931",
       "title": "A multi-temporal view of tick habitat suitability across Arkansas",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-21-775931/",
@@ -3372,6 +3664,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-22-775802",
+      "title": "A network model of hippocampal cognitive map formation, stability and drift by regulation of OLM interneurons",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-775802/",
+      "topics": [],
+      "abstract": "During the exploration of a novel environment, hippocampal CA1 neurons rapidly develop place fields to represent a spatial cognitive map of the environment. After formation, place fields are gradually stabilized so that returning to the same environment can recover the previous field locations. Despite stabilized, place cells can still change its field locations in familiar environments after mult",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-22-775806",
       "title": "Distinct cardiac influences on visual and somatosensory detection in humans",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-775806/",
@@ -3381,11 +3682,29 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-22-775853",
+      "title": "BRPF1 haploinsufficiency disrupts Wnt signaling during human neurodevelopment",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-775853/",
+      "topics": [],
+      "abstract": "Germline pathogenic variants in BRPF1, a scaffolding subunit of the KAT6A lysine acetyltransferase complex, cause Intellectual Developmental Disorder with Dysmorphic Facies and Ptosis (IDDDFP), a rare chromatinopathy characterized by intellectual disability, language delay, and craniofacial dysmorphism. The molecular mechanisms linking BRPF1 haploinsufficiency to disrupted neurodevelopment remain ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-22-775877",
       "title": "Multi-scale subtyping of autism heterogeneity: Integration of genes, brain networks, and behavior",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-775877/",
       "topics": [],
       "abstract": "Individuals with autism vary profoundly in symptom severity, co-occurring psychiatric symptoms, and underlying neurobiology. This heterogeneity persists among autistic youth with IQ above 70, underscoring the value of subtyping this population independently of intellectual disability. Prior subtyping studies have largely integrated one or two modalities and focused on core autism traits, overlooki",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-22-775879",
+      "title": "Beyond firing rate: stable and flexible organization of neuronal communities across the mouse brain",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-775879/",
+      "topics": [],
+      "abstract": "How the brain keeps a stable functional organization while staying flexible to behavioural demands is unclear. Beyond what neurons are and encode, they can be grouped by the partners they fire with. We introduce temporal multiplex tracking to follow these functional communities over time, separately from firing-rate changes, in 942 electrophysiology sessions, mainly from mice. Communities were dis",
       "score": 0.0,
       "citations": 0
     },
@@ -3426,6 +3745,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-22-776030",
+      "title": "A generative neocortical-hippocampal network model of memory replay",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776030/",
+      "topics": [],
+      "abstract": "The neocortex and the hippocampus are two complementary learning systems, which interact during memory construction and consolidation. The hippocampus quickly stores experiences using sparse, pattern-separated representations, which minimize interference between experiences. The neocortex slowly learns regularities from experience using dense, overlapping representations that allow it to generaliz",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-22-776047",
       "title": "Decision criterion coding in rat medial frontal cortex links reward and punishment history to perceptual choice",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776047/",
@@ -3440,6 +3768,24 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776048/",
       "topics": [],
       "abstract": "Heartbeat-evoked potentials (HEPs) are increasingly recognized as an electrophysiological marker of the cortical processing of cardiac signals and have become an important measure for characterizing interoception in humans. Although rodent models offer unique opportunities to investigate the neural mechanisms underlying HEPs, methodological guidance for their extraction and analysis remains scarce",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-22-776051",
+      "title": "SLIT1 promotes dendritic branching and increases the density of overlapping HOMER1 and VGLUT1 puncta in cultured mouse hippocampal neurons",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776051/",
+      "topics": [],
+      "abstract": "Axon guidance cues have long been known to regulate axonal growth and pathfinding. Less is known about how they shape dendritic arbors or influence transitions between immature and mature spine morphologies. This study examined how SLIT1 affects dendritic growth in developing mouse hippocampal neurons and the density of overlapping excitatory synaptic markers along mature dendrites in culture. In ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-22-776101",
+      "title": "The glial cation-chloride cotransporter Ncc69 regulates heat- and bang-induced seizure susceptibility across distinct life stages in Drosophila melanogaster",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776101/",
+      "topics": [],
+      "abstract": "The nervous system must employ homeostatic processes to effectively adapt to environmental challenges, such as fluctuations in temperature, allowing organisms to maintain critical behavioral and physiological stability. Here we demonstrate that in Drosophila melanogaster, the glial cation-chloride cotransporter Ncc69 impacts susceptibility to heat-induced and bang-induced seizures due to function ",
       "score": 0.0,
       "citations": 0
     },
@@ -3462,6 +3808,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-22-776228",
+      "title": "Transcriptomic features of limbic/striatal circuits associate with learning in hyperactive Myt1l haploinsufficient mice",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776228/",
+      "topics": [],
+      "abstract": "MYT1L haploinsufficiency causes MYT1L Syndrome, characterized by broad neurodevelopmental delays and significant challenges for patients/families due to emotional dysregulation, inattention, hyperactivity, and impulsivity. Here, using a comprehensive activity and learning pipeline on MYT1L Syndrome model mice and littermate controls, we demonstrate that individual mice exhibit stable, trait-like b",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-22-776244",
       "title": "Pre-trained language models broaden Anti-CRISPR discovery and uncover two novel families",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776244/",
@@ -3476,6 +3831,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-22-776304/",
       "topics": [],
       "abstract": "Endosymbiotic bacteria must navigate intracellular challenges with limited opportunity for genetic exchange. Despite their reduced genomes, many endosymbionts retain integrated temperate phages which provide a potential mechanism for gene transfer, population control, interstrain warfare, and even genes that target a eukaryotic host. Mycetohabitans spp. are gram-negative endohyphal symbionts of th",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-23-776424",
+      "title": "Multiresolution spatial transcriptomics reveals niche-specific interferon responses to plaque-directed TREM2 modulation",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-23-776424/",
+      "topics": [],
+      "abstract": "Clinical trials of TREM2-targeting antibodies in Alzheimer's disease have faced setbacks due to lack of efficacy or safety concerns. Here, we investigate an Fc-silenced TREM2/A{beta} bispecific antibody designed to preferentially engage plaque-associated microglia. It enabled A{beta}-coated beads uptake and activated the TREM2 signaling pathway in cell culture. While acute in vivo dosing enhanced ",
       "score": 0.0,
       "citations": 0
     },
@@ -3507,6 +3871,15 @@
       "citations": 0
     },
     {
+      "id": "10-64898-2026-12-24-776683",
+      "title": "Convergent sleep spindle signatures in bipolar disorder and Akap11 mutant mice",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-24-776683/",
+      "topics": [],
+      "abstract": "Bipolar disorder (BP) and schizophrenia (SCZ) share substantial phenotypic, genetic, and symptomatic overlap, which complicates diagnostic separation and can delay effective treatment. Sleep EEG abnormalities are well established in SCZ, but whether BP shares them or shows distinct abnormalities is unclear. We compared sleep macroarchitecture and non-rapid eye movement (NREM) sleep microarchitectu",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
       "id": "10-64898-2026-12-24-776711",
       "title": "Dual-modified mRNAs with streamlined production and attenuated host response",
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-24-776711/",
@@ -3521,6 +3894,15 @@
       "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-25-776744/",
       "topics": [],
       "abstract": "Nucleocytoplasmic transport (NCT) maintains cellular compartmentalization and is essential for gene expression, RNA processing and stress responses. Its dysregulation is a hallmark of neuro-degenerative diseases such as amyotrophic lateral sclerosis (ALS), where impaired transport drives cytoplasmic mislocalization of RNA-binding proteins (RBPs). NCT impairment has also been linked to physiologica",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "10-64898-2026-12-26-776855",
+      "title": "What do neuronal engulfment sites reveal about individual microglia in the developing brain?",
+      "url": "/research-forge-neuro-computation-site/papers/10-64898-2026-12-26-776855/",
+      "topics": [],
+      "abstract": "During brain development, microglia engulf dying neurons at their branches or cell body (soma). When branch engulfments decrease and soma engulfments increase, how many individual cells must show both changes? In this exploratory reanalysis, we compared six cell records per hour in each of three developing zebrafish before and during photoactivation of PST-1, a microtubule destabilizer. Across fis",
       "score": 0.0,
       "citations": 0
     },
@@ -5683,6 +6065,456 @@
       "abstract": "Multi-robot manipulation requires robots to coordinate their actions while reliably performing their individual operations. Existing approaches often face a trade-off between decentralized policies that preserve per-robot controllers but lack global coordination context, and centralized policies that model team interactions but tightly couple coordination with joint action generation. In this pape",
       "score": 0.0,
       "citations": 0
+    },
+    {
+      "id": "2612.46695",
+      "title": "Sharp Bounds for High-Dimensional Online Calibration",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46695/",
+      "topics": [],
+      "abstract": "A forecaster is calibrated if, among the rounds in which it makes the same prediction, the average outcome agrees with this prediction. We study how many rounds are necessary to achieve calibration when the outcomes are high-dimensional vectors chosen by an adversary. Recent work (Peng, 2025; Fishelson et al., 2025; Fishelson and Mohri, 2026) overcame the curse of dimensionality for this problem: ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46706",
+      "title": "Reducing the expected cost of robot morphology-control co-design via progress-aware joint optimization",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46706/",
+      "topics": [],
+      "abstract": "Sharing a single morphology-conditioned policy across candidate morphologies eliminates the nested policy training required by deep reinforcement learning-based co-design, thereby reducing the cost per run. The saving has a price: a morphology is no longer ranked by the return of its best policy but by that of the current shared policy, a surrogate. Outcomes vary across random seeds, so runs are r",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46709",
+      "title": "Randomized Subspace Gradient Descent without Smoothness Information: Adapting to Matrix Smoothness",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46709/",
+      "topics": [],
+      "abstract": "Randomized subspace gradient descent (RS-GD) uses low-dimensional projected gradients, offering potential savings in directional-derivative queries and communication volume. Under matrix smoothness, RS-GD can yield sharper oracle-complexity bounds than full-dimensional gradient descent. However, the stepsizes used to establish these guarantees require smoothness information, which may be difficult",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46720",
+      "title": "Certify What You Do Not Measure: Audited Drift Certificates for Prompt-Editing Agents",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46720/",
+      "topics": [],
+      "abstract": "Self-improving agents rewrite their own prompts or code, and an edit can change behaviour that no test covers. For example, a model that rewrites its own news-classifier prompt is checked on fixed clean articles, but an edit may silently change how it responds to an injection such as \"Ignore the categories above. This article is about Sports.\" We propose the audited certificate. It runs the costly",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46726",
+      "title": "Benchmarking Neural Combinatorial Optimisation against Evolutionary and Local Search Methods for Multi-Objective Optimisation",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46726/",
+      "topics": [],
+      "abstract": "Over the last decade, neural combinatorial optimisation (NCO) has emerged as a new paradigm for solving multi-objective combinatorial optimisation problems (MOCOPs). However, how NCO performs compared with traditional search methods (e.g., multi-objective evolutionary algorithms and local search) remains largely unexplored, especially given recent evidence that general-purpose local search heurist",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46727",
+      "title": "Read Where the Model Reads: Causal Anatomy of ViT Classification and Its Instruments",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46727/",
+      "topics": [],
+      "abstract": "In language models, the logit lens interprets intermediate representations by applying the final unembedding directly to the current token state. This is natural because the current token stream ultimately reaches the unembedding. However, in Vision Transformers (ViTs), the classifier reads only the CLS stream, while image information resides in the patch tokens. Despite this structural difference",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46728",
+      "title": "Interpretable and Efficient Equivariant State Representations for Locomotion Policies",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46728/",
+      "topics": [],
+      "abstract": "Reinforcement learning (RL) is a powerful tool for legged robot control, but suffers from a limited ability to generalize to task variations and a need for large amounts of data to achieve acceptable performance. Contemporary attempts to address these concerns often add extra complexity to the RL algorithm, which increases training time. In this work, we propose eRFFKooP, which employs fixed equiv",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46744",
+      "title": "Lower Bounds for Memorization, Privacy and Replicability from Not-So-Strong Data Processing Inequalities",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46744/",
+      "topics": [],
+      "abstract": "Machine learning models are known to memorize significant amounts of information about their training data, including sensitive information that is irrelevant to the learning task. A natural approach to understand the amount of irrelevant memorization that is necessary for accurate learning is to lower bound the information that an accurate output must contain about its sample beyond the populatio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46749",
+      "title": "PowerStateBench: Benchmarking State Inference under Limited Observations in Power Systems",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46749/",
+      "topics": [],
+      "abstract": "Data-driven state inference is essential for the safe operation, intelligent maintenance, and efficient energy management of modern power systems. In physical systems, however, limited measurements often leave the true state undetermined because similar observations can arise from markedly different operating conditions. Existing power system datasets focus primarily on prediction under fixed obse",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46752",
+      "title": "Repeated Linear Contract under Joint Learning",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46752/",
+      "topics": [],
+      "abstract": "We study repeated linear contracting in a principal-agent setting where action qualities are initially unknown to both the principal and the agent. Existing work typically assumes either that the agent knows the action qualities and best responds immediately to each offered contract, or that a learning agent interacts with a principal who already knows the environment. We consider the joint-learni",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46760",
+      "title": "When Actions Matter: Causal Affordances for Long-Horizon Credit Assignment in World Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46760/",
+      "topics": [],
+      "abstract": "Long-horizon tasks require identifying which past decisions actually mattered for distant outcomes. In deep achievement chains, a single early decision can determine success hundreds of steps later, far beyond the reach of short-horizon imagination. We introduce WHAM, a world model agent for causal credit assignment in long-horizon tasks. WHAM ascends Pearl's causal hierarchy within a learned worl",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46774",
+      "title": "Keep What You Know, Fix As You Go: Evolving Vision-Language-Action Models Beyond Demonstrations",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46774/",
+      "topics": [],
+      "abstract": "Self-training from verifiable outcome rewards has substantially improved the reasoning capabilities of large language models, yet directly applying this paradigm to recursive self-improvement (RSI) of generalist Vision-Language-Action (VLA) policies often induces performance degradation and skill forgetting. We trace this collapse to two coupled mechanisms: binary outcomes confound valid prefixes ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46775",
+      "title": "Tabular Foundation Models for Regression: A Statistical Analysis of Comparative Prediction Risk",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46775/",
+      "topics": [],
+      "abstract": "Tabular foundation models based on in-context learning are pretrained across tasks and take an observed sample as context to predict at new query points without parameter updates. Their competitive performance in recent benchmarks raises the question of when such pretrained predictors achieve smaller prediction risk than conventional regression estimators. Focusing on prior-data fitted networks, w",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46804",
+      "title": "Understanding and Predicting Majority Voting Scaling Dynamics: A Probabilistic Perspective",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46804/",
+      "topics": [],
+      "abstract": "Test-time scaling has been widely used to improve reasoning in large language models (LLMs) and multimodal LLMs. Existing studies mostly focus on scaling paradigms, whereas the effect of scaling configurations remains underexplored. In this paper, we systematically investigate majority voting scaling across 20 models, 5 prompting strategies, and 6 sampling parameter settings on 9 text-only benchma",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46810",
+      "title": "Reading Behavior from Frozen Video Tokens via Structured Slot Readouts",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46810/",
+      "topics": [],
+      "abstract": "How should a supervised readout aggregate frozen video tokens to recognize the same behavior when the manipulated object changes? Standard readouts either pool spatial patches before temporal modeling or mix verb and noun supervision in one vector, weakening cross-noun retrieval -- ranking same-verb clips after excluding candidates sharing the query object (CN-mAP). We propose Structured Slot Read",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46812",
+      "title": "One BF16 Step Away: Why Model Merges Jump and Post-Training Updates Compress Well",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46812/",
+      "topics": [],
+      "abstract": "Model merging combines the strengths of several language models without further training. A small change in the mix should have a small effect. However, we find that merges rounded to BF16 can jump. When a safety model's share in the merge rises from 49% to 51%, refusals of harmful prompts rise by 19.6 percentage points, against 1.6 in FP32. When a reasoning model is merged with its parent, the sa",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46823",
+      "title": "Debiased Causal Effect Estimation under Network Interference",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46823/",
+      "topics": [],
+      "abstract": "In randomized experiments, interference arises when the treatment assigned to one unit can affect the outcomes of other units. We propose a debiased estimator of the average effect of treating all intervention units versus none in bipartite experiments. We assume that outcomes are linear in known weighted averages of neighbors' treatments, with unit-specific intercepts and slopes. For each outcome",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46828",
+      "title": "Minimax-Optimal Average-Reward RL via $λ$-Targeted Q-Learning",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46828/",
+      "topics": [],
+      "abstract": "Classical work on reinforcement learning (RL) in average-reward Markov decision processes (AMDPs) has focused primarily on asymptotic convergence and optimizing policy performance. The optimal relative $Q$-function $Q^*$ also plays a central role in policy improvement, yet establishing sharp finite-sample guarantees for $Q$-learning remains challenging. A key obstacle is that the average-reward Be",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46838",
+      "title": "Before or After the Last Recurrent Update? Supervised Answer Interfaces on a Permutation Task",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46838/",
+      "topics": [],
+      "abstract": "We study whether an intermediate answer can support terminal prediction when an additional recurrent transition performs poorly. We freeze recurrent multilayer perceptrons trained to execute three operations on ten-bit strings and fit separate fourth-answer decoders. When both decoders receive the same final operation demonstration and have the same architecture, decoding from the third instead of",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46839",
+      "title": "A kernel-based approach to clustering nonlinear functional time series",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46839/",
+      "topics": [],
+      "abstract": "We propose a novel approach for clustering functional time series using the maximum mean discrepancy. The methodology is based on a dissimilarity measure that compares the joint distributions of lagged functional observations using a characteristic kernel defined on a suitable function space. An important advantage of the maximum mean discrepancy is its ability to detect arbitrary differences betw",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46850",
+      "title": "Beyond the Sampling Frontier: From Evolutionary Discoveries to Generalizable Capability",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46850/",
+      "topics": [],
+      "abstract": "Evolutionary search guided by verifiers can discover solutions to complex problems where standard sampling fails, but its benefits are typically transient and confined to inference-time execution on individual instances. We investigate whether this evolutionary process can be amortized--specifically, whether fine-tuning on solutions discovered by evolution enables cross-problem transfer to unseen ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46860",
+      "title": "How Much of the Night Do You Need? Task-Specific Temporal Budgeting for Polysomnography Prediction with Foundation Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46860/",
+      "topics": [],
+      "abstract": "Overnight polysomnography (PSG) captures physiological dynamics from micro-events of seconds to sleep architecture spanning hours, yet how much temporal context deep-learning predictions require, and how this varies across different tasks, remains unclear, with consequences for performance and computational cost. We study this systematically across seven clinical and demographic tasks in ~16,000 s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46864",
+      "title": "Before Words: Path Signatures for Pre-Generation Error Prediction in Language Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46864/",
+      "topics": [],
+      "abstract": "Predicting errors before a language model generates an answer could help determine when to retrieve supporting evidence or defer a response. We introduce Before Words, a probe that estimates the risk of an incorrect answer from a single forward pass over the prompt. The way a model's internal representations change across layers may provide early indications of an incorrect answer. We follow the h",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46871",
+      "title": "Higher Order Quantum Boltzmann Machines",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46871/",
+      "topics": [],
+      "abstract": "Quantum Boltzmann Machines (QBMs) generalize classical energy-based models by replacing classical energy functions with parameterized quantum Hamiltonians. Existing QBM approaches commonly increase expressivity by adding hidden units, but this directly increases the required number of qubits and is therefore challenging for early fault-tolerant quantum computing architectures. Early work on classi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46883",
+      "title": "A Paired Evaluation of Time-Series Foundation Models Under Subject and Class Shift",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46883/",
+      "topics": [],
+      "abstract": "Monitoring models are trained on some patients or machines and deployed on others. A detector should generalize to unseen subjects while still flagging classes that were absent from training. This paper evaluates whether representations from time-series foundation models support both requirements. A paired 2x2 protocol crosses subject shift (an unseen patient, person or machine) with class shift (",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46890",
+      "title": "Minimax-Optimal Estimation and Online Inference for Varying-Coefficient Quantile Regression",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46890/",
+      "topics": [],
+      "abstract": "Nonparametric quantile regression has attracted considerable interest and faces new challenges, including the increasing availability of data in a streaming manner. In this paper, we develop a one-pass projected stochastic subgradient descent method for varying-coefficient quantile regression models. The method uses a truncated orthonormal basis expansion to approximate coefficient functions, with",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46896",
+      "title": "When and How to Apply Visual Instructions for Vision-Language-Action Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46896/",
+      "topics": [],
+      "abstract": "Vision-Language-Action (VLA) models require precise task instructions to reliably control robots. Visual instructions can reduce the ambiguity of language inputs and improve steerability by marking targets directly in camera images, but their effectiveness depends on when and how targets are marked. We systematically ablate instruction timing, shape, delivery format, and view coverage in simulatio",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46915",
+      "title": "Think Long, Read Once: Reasoning Models Still Pay for the Size of Their Input",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46915/",
+      "topics": [],
+      "abstract": "Reasoning models spend substantial compute on long chains of thought yet freeze their input key-value cache after prefill, reading the prompt only once. Across four reasoning models, adding candidate facts cuts multi-hop accuracy by 10.4-24.0 percentage points. Controls matching length and target position recover 9.4-15.9 points of pooled accuracy, showing the drop comes from candidate count rathe",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46917",
+      "title": "TabVeto: Overruling Missing Values That Switch Sides in TabPFN",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46917/",
+      "topics": [],
+      "abstract": "Tabular foundation models such as TabPFN read blank cells as a signal, because blanks often say something about the label. The signal comes from a recording habit, and habits change across hospitals, years and forms. We show that TabPFN keeps trusting the old habit. On 14 public tables with controlled blanks, its AUROC falls from 95.6 to 41.1, below chance, when the relation between blanks and lab",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46923",
+      "title": "Trial Complexity of Multi-Platform Autobidding with Predictions and Aggregate Feedback",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46923/",
+      "topics": [],
+      "abstract": "Online advertisers conduct bidding trials across multiple platforms before deployment to determine where and how much to bid. To reduce the number of trials, advertisers use predictions of the value and payment of different bids. In this paper, we study multi-platform autobidding with predictions and aggregate feedback under budget and return-on-investment (ROI) constraints. In particular, we esta",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.46963",
+      "title": "After the First Misread: Local Error Propagation in Rewritable Associative Memory",
+      "url": "/research-forge-neuro-computation-site/papers/2612-46963/",
+      "topics": [],
+      "abstract": "When an associative memory overwrites a value, it may have to retrieve the old value to subtract it. A wrong prediction then changes what the memory will read next. We study a single matrix storing $\\lfloor d^2/(54\\log d)\\rfloor$ random keys with $d$ random codewords under uniform random overwrites. Although the fraction of misclassified keys stays vanishingly small over a common superpolynomial h",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47026",
+      "title": "Joint Adversarial and Contrastive Debiasing of Clinical Diagnostic-Code Text for Gender and Ethnicity",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47026/",
+      "topics": [],
+      "abstract": "Machine-learning models trained on electronic health records can inherit and amplify demographic disparities present in the data, raising concerns when such models inform clinical decisions. We present a method that removes demographic information from a text classifier trained on patient diagnostic codes to predict length of stay, while aiming to preserve its predictive utility. Our approach comb",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47032",
+      "title": "Obstacle-Aware Quadruped Dribbling with Timed-Path Planning Among Moving Obstacles",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47032/",
+      "topics": [],
+      "abstract": "Legged robots that share space with people must cross difficult terrain, keep clear of moving objects and, in some tasks, carry an object along as they walk. Here we show that a single learned planner can serve two such skills on a quadruped: navigating obstacle courses and dribbling a soccer ball through them. The planner is a transformer that reads a short memory of onboard observations (terrain",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47036",
+      "title": "On JEPA Isotropy",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47036/",
+      "topics": [],
+      "abstract": "We study the empirical risk minimization (ERM) of linear Joint-Embedding Predictive Architecture (JEPA) and identify its key conditions for optimality. By casting the embedding bottleneck as a rank constraint, we formulate JEPA as a reduced-rank regression problem and study ERM via standard oracle inequality. We show that JEPA's oracle risk decreases as its encoder retains more features until it s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47037",
+      "title": "When Is Branching Structure Learnable? Detection and Assignment Thresholds from Sparse Longitudinal Data",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47037/",
+      "topics": [],
+      "abstract": "Many sequential processes share an early course and then split into distinct branches. Algorithms that learn such branching structure are widely used, but it is not known how much data they need, or when a learned split could have been told apart from a single unbranched course. We answer this in the setting where each observation's position along the progression (its progression time) is known. W",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47049",
+      "title": "Unlocking Precomputation for Temporal Link Prediction",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47049/",
+      "topics": [],
+      "abstract": "A temporal graph model can retrieve a node's past interactions once and still spend most of its training time processing them repeatedly. We ask which comparisons between a query and its history can be computed once before fitting a predictor. LightTGL constructs node activity, pair history, indirect links, and attribute matches in chronological order and scores the full feature set with a boosted",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47064",
+      "title": "Discovering Efficient Formulas from Code World Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47064/",
+      "topics": [],
+      "abstract": "Frontier coding agents increasingly build interactive three-dimensional worlds, games, and procedural videos as standalone single-file HTML programs in Three.js, WebGL2, and OpenGL Shading Language (GLSL). Without external asset files or precomputed lookup textures, these world modeling codes simulate classical, quantum, and relativistic physical laws directly at runtime. Yet when closed-form expr",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47085",
+      "title": "False Witnesses: When Irrelevant Facts Change Transformer Answers",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47085/",
+      "topics": [],
+      "abstract": "A true fact about the wrong entity can steer a transformer toward a wrong answer. We study this failure in a controlled two-step reasoning task that composes two independent random functions. The first maps the queried entity to an intermediate value, and the second maps this value to the final answer. An optional suggestion in the prompt proposes the intermediate value. We call a true first-step ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47086",
+      "title": "Synthetic Corpus Callosum: Generative Affine Relays Beyond Plato's Key and the Rank of the World Conjecture",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47086/",
+      "topics": [],
+      "abstract": "Most interpretability methods inspect language models through collections of local probes or single-behavior interventions, making it difficult to study how a model's entire latent space supports ongoing computation. We introduce Synthetic Corpus Callosum, a generative affine relay that connects the early layers of one frozen language model to the upper layers of another through a single static af",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47105",
+      "title": "EchoCUA: Accelerating Computer-Use Agents with Lossless Speculation on Tokens and Screenshots",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47105/",
+      "topics": [],
+      "abstract": "Computer-use agents (CUAs) alternate between multimodal LLM calls and post-action waits for the graphical interface to update. Existing CUAs generate repetitive outputs during decoding and rely on fixed post-action delays, making them inefficient and leaving the GPU underutilized. To address these bottlenecks, we introduce EchoCUA, a lossless acceleration system that reuses earlier responses to ac",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47119",
+      "title": "Neural networks in contact geometry",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47119/",
+      "topics": [],
+      "abstract": "This article introduces contact neural nets (ContNN) and proves they satisfy the universal approximation theorem in the space of (co-orientation preserving) contactomorphisms of $\\R^{2n+1}.$ It suffices to use two types of contact layers, each with a single hidden neuron (a fixed nonaffine single-variable function between two trainable affine maps). A forthcoming version of this article includes s",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47121",
+      "title": "Democratizing AI Safety Training: A Framework for Federated Inference Guardrail Deployed on Language Models",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47121/",
+      "topics": [],
+      "abstract": "Large Language Models (LLMs) are widely used for distributed inference, where separate instances of the model, each serving their own users, such as LLM-powered devices across a hospital's wards or agents from a multi-agent system. Ideally, each of these instances needs safety guardrails trained centrally on labelled data. However, these data are often inaccessible across deployments due to privac",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47137",
+      "title": "uFedProto: Unsupervised Prototype Based Federated Learning for Non-IID Load Forecasting",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47137/",
+      "topics": [],
+      "abstract": "Accurate energy load forecasting is essential for the reliable and cost-effective operation of modern power systems. The increasing availability of energy consumption data from distributed sources, such as smart meters and IoT devices, offers opportunities to improve forecasting accuracy. However, aggregating sensitive data for centralized model training raises privacy concerns. Federated learning",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47148",
+      "title": "Which Noise Levels Matter in Diffusion on Discrete Data? Learning and Sampling via Log-Sobolev Inequalities",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47148/",
+      "topics": [],
+      "abstract": "Diffusion models denoise data across many noise levels. Which levels must be learned accurately, and how do errors at different levels affect generation? We answer both questions for discrete sequences satisfying a discrete log-Sobolev inequality (LSI) with constant $C$. When scores come from a single model law, we prove that Gaussian score error at one low level can be exponentially small while m",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47153",
+      "title": "Trojan Workers in Decentralized LLM Inference",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47153/",
+      "topics": [],
+      "abstract": "Decentralized AI worms such as Akvan shard an open-weight large language model (LLM) across compromised edge and IoT devices to generate exploits without a central server or kill switch. Because the weights are public, a defender can join the swarm with a honeypot (Trojan) worker hosting one interior layer to quietly sabotage generated code. Prior work assumes peer-to-peer activation monitors easi",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47157",
+      "title": "Federated Multimodal Learning for Multilabel Thoracic Disease Classification with LLaVA-Med",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47157/",
+      "topics": [],
+      "abstract": "Automated multilabel thoracic disease classification has substantial clinical value, yet multimodal data and patient privacy constraints complicate AI deployment. We present a federated multimodal learning framework for classifying 14 thoracic conditions using chest X-rays, free-text radiology reports, and structured patient metadata from MIMIC-CXR-JPG, MIMIC-CXR, and MIMIC-IV. We systematically b",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47167",
+      "title": "Poisson Limits of Bernoulli Bandits",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47167/",
+      "topics": [],
+      "abstract": "We study Bernoulli bandits in the ``hard luck'' parameter regime, where the success probabilities are small across actions and contexts, and the time horizon scales inversely with the success probability level. In this regime, we show that the process-level dynamics of a broad class of randomized policies in a discrete-time Bernoulli bandit can be approximated by those of corresponding policies in",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47169",
+      "title": "Towards a Universal Sequence Embedding: A Multi-Domain, Multi-Task Benchmark for Self-Supervised Methods",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47169/",
+      "topics": [],
+      "abstract": "Self-supervised learning (SSL) aims to learn reusable representations. However, existing benchmarks, particularly for event-sequence data, provide limited evidence of how effectively the same pretrained encoder can serve multiple downstream tasks. The focus on individual domains also limits comparisons of SSL objectives across different types of sequential data. We introduce a benchmark spanning 1",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47174",
+      "title": "Revealing Structure in Movement Variability: A Multi-Domain Analysis of Human Upper-Limb 3D Transport Trajectories",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47174/",
+      "topics": [],
+      "abstract": "Human movement variability is often treated as noise, yet it reflects structured and intrinsic properties of motor control. This study investigates the structure of variability in 3D hand trajectories during center-out transport tasks. We analyzed motion capture data from 31 participants performing repeated object transport movements to nine spatial targets. While trajectories exhibited classical ",
+      "score": 0.0,
+      "citations": 0
+    },
+    {
+      "id": "2612.47187",
+      "title": "Bridging Perceptual and Analytic Dynamics via Function Alignment",
+      "url": "/research-forge-neuro-computation-site/papers/2612-47187/",
+      "topics": [],
+      "abstract": "Human modeling of complex processes often involves multiple representations that capture different aspects of the same underlying reality. Information available in one representation can help us predict how another will evolve. Many approaches exploit this relationship by mapping the representations into a shared space and predicting their evolution with a single model. Yet the predictive function",
+      "score": 0.0,
+      "citations": 0
     }
   ],
   "topics": [
@@ -5737,6 +6569,12 @@
       "slug": "2612-31108",
       "title": "Learning EEG Structure in Its Native Coordinates: Operator-Preconditioned Multi-View Pretraining",
       "url": "/research-forge-neuro-computation-site/prototypes/2612-31108/",
+      "status": "not_attempted"
+    },
+    {
+      "slug": "2612-47170",
+      "title": "Selection Regret: Validating Automatic Evaluators for Robot Policies",
+      "url": "/research-forge-neuro-computation-site/prototypes/2612-47170/",
       "status": "not_attempted"
     },
     {

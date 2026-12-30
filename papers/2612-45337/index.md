@@ -4,7 +4,7 @@
 - Authors: Adam Y. Shavit
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3710
+- Rank: #38 · Score: 0.3673
 - Topics: Connectomics
 
 ## Abstract

@@ -4,11 +4,11 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 33
+        "count": 36
       },
       {
         "name": "GSM8K",
-        "count": 8
+        "count": 9
       },
       {
         "name": "CIFAR-10",
@@ -43,7 +43,15 @@
         "count": 2
       },
       {
+        "name": "SQuAD",
+        "count": 2
+      },
+      {
         "name": "C4",
+        "count": 1
+      },
+      {
+        "name": "Disease",
         "count": 1
       },
       {
@@ -84,10 +92,6 @@
       },
       {
         "name": "Penn Treebank",
-        "count": 1
-      },
-      {
-        "name": "SQuAD",
         "count": 1
       },
       {
