@@ -1,0 +1,16 @@
+# Recalibrated Routing for LLM Judges: Optimizing Classification Metrics On A Budget
+
+- Paper: [2612.49041](https://arxiv.org/abs/2612.49041v1)
+- Authors: Viet Vu, Lihua Lei, Zhenyu Zhao, Xiaoman Luo, Sui Huang
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Routing is important in LLM-as-a-judge research because it combines models with different comparative strengths in a cost-effective manner. In practice, performance of such routers is often measured using interpretable classification metrics such as precision, recall, and F1 score; however, existing methods typically optimize objectives in the form of average proxy quality that need not align with these deployment metrics. In this paper, we develop ReCal-Route, a budget-aware framework that directly optimizes the user-specified classification metric. In particular, we use a quasi-linear representation to formulate routing as a mixed-integer linear program with nuisance parameters. Furthermore, we introduce a post-call recalibration that uses the returned prediction to further improve decisions without additional model calls. For theoretical guarantees, we derive regret bounds in terms of probability and cutoff estimation error. We apply the method to a real-world safety violation detection problem at a tech company and find that ReCal-Route improves upon the competing methods in F1.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

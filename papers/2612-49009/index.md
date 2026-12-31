@@ -1,0 +1,16 @@
+# Cross-Layer Cooperative Intelligence in Assistive and Rehabilitative Robots- A Futuristic Perspective
+
+- Paper: [2612.49009](https://arxiv.org/abs/2612.49009v1)
+- Authors: Sheikh Waqas Akhtar
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Assistive and rehabilitative robots are evolving from executing pre-programmed motions toward becoming cooperative partners that share physical space, physical load, and decision authority with humans. However, their architectures remain compartmentalized, with perception, planning, control, safety, and learning modules operating largely independently. We argue that this fragmentation is a fundamental barrier to safe, adaptive, and trustworthy cooperation. We propose Cross-Layer Cooperative Intelligence (CLCI), a knowledge-centred architecture in which heterogeneous knowledge continuously flows across the control hierarchy, connecting high-level reasoning about human intent and task semantics with cooperative planning, physical actuation, and feedback. We identify eleven cooperative capabilities, six categories of knowledge, and a lifecycle encompassing knowledge acquisition, representation, fusion, reasoning, verification, updating, and sharing. We further introduce a three-state mathematical formulation in which physical, knowledge, and cooperation states jointly govern control actions. The framework also considers the rehabilitation autonomy continuum, ethical and regulatory requirements, and long-term deployment of continuously adapting robotic systems. Finally, we outline a ten-year research roadmap and grand challenges, positioning cross-layer knowledge flow as a fundamental design principle for the next generation of assistive and rehabilitative robots.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

@@ -1,0 +1,16 @@
+# What machine learning learns about topological phases: gauge structure and principles of explainability
+
+- Paper: [2612.48781](https://arxiv.org/abs/2612.48781v1)
+- Authors: Nicolaus Linneu Holanda, Ivan Eugenio Cunha
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Explanations of machine-learned classifiers are increasingly used to say what a model has learned about a physical system, but there is rarely a ground truth to check them against. We study a case where there is one. Decision trees trained on single real-space eigenvectors of Su-Schrieffer-Heeger (SSH) chains classify the winding number, and their feature importances concentrate on a few lattice sites [Phys. Rev. B 102, 054107 (2020)]. Here the input manifold is known in closed form: a bundle whose base is the physics (hopping ratio and wavenumber) and whose fibre is a gauge, the basis inside each degenerate +/-k subspace. The label is constant on fibres, and exact rules classify both single eigenvectors and the gauge-invariant ground-state projector. Against this ground truth we show that the site signatures are gauge-covariant, not physical: they move with the rule that fixes the basis and vanish when the gauge is randomized, while accuracy survives. Axis-aligned learners read whichever coordinates a gauge section aligns with, and most of their errors near the phase boundary are limits of the learner, not of the input; the three ways of fixing a gauge (by rule, by changing the physics, by removing it) give explanations with different meanings; and attributions on and off the data manifold give opposite position profiles. Permutation importance, TreeSHAP, on-manifold Shapley values and neural-network gradients behave alike, but a single trained model can be sparse in any gauge, so covariance must be tested over training draws. A Chern insulator shows that one eigenvector cannot determine the label, and Laplacian positional encodings on graphs reproduce the covariance and its remedies outside physics. Predictions were registered before each experiment. We condense the results into principles and a checklist for explainability in physics.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

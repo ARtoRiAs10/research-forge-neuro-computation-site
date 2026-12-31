@@ -4,7 +4,7 @@
 - Authors: Yuyang Liu, Meng Cao, Jian Zhang, Haoze Zhao
 - Published: 2026-12-23 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #28 · Score: 0.3783
+- Rank: #37 · Score: 0.3749
 - Topics: Computational Neuroscience Models
 
 ## Abstract

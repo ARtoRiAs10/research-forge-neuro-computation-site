@@ -1,0 +1,16 @@
+# Species and Orientation Recognition of Bark and Ambrosia Beetles from Standardized Images Using Deep Learning
+
+- Paper: [10-64898-2026-12-23-776326](https://www.biorxiv.org/content/10.64898/2026.12.23.776326v1)
+- Authors: Shirali, H., Beyer, N., Battisti, A., Branco, M., Burzlaff, T., Caruso, V., Faccoli, M., Müller, J., Rassati, D., Roques, A., Reischl, M., Biedermann, P. H. W., Pylatiuk, C.
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Bark and ambrosia beetles (Coleoptera: Curculionidae: Scolytinae) are major agents of forest disturbance, and reliable species identification is increasingly important for surveillance, outbreak management, and early detection of non-native taxa. Manual morphological identification is expert-dependent, whereas molecular approaches require laboratory workflows that are often impractical for routine screening. We evaluated whether standardized Entomoscope imaging combined with deep learning can support two laboratory tasks: fine-grained scolytine species classification and specimen-orientation recognition. The dataset comprised 17 scolytine taxa (16 from nine genera, plus one pooled class), including five species non-native to Europe, and three negative-control categories for non-target images. We benchmarked convolutional and transformer-based architectures across four preprocessing variants, optimized the best-performing species classifier, assessed stability across five specimen-grouped data partitions and on a temporal holdout, and generated attention-rollout visualizations. The optimized species classifier achieved 98.57% weighted F1-score on the held-out test set (98.60% mean across the five partition models), while the orientation model achieved 98.11% test weighted F1-score. Preprocessing experiments, interpretability visualizations, and a preliminary external test indicated that specimen morphology provided substantial predictive signal, but setup-specific acquisition context also contributed: on new images from one of the two imaging setups, accuracy was high only for taxa whose training images came from that setup. These results demonstrate a laboratory-validated, non-destructive triage method for smart forest-pest monitoring and phytosanitary screening of non-native scolytines, provided that images are acquired under a standardized protocol, including the same lens magnification; deployment beyond the imaging setups represented in training requires multi-setup training data and external validation.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

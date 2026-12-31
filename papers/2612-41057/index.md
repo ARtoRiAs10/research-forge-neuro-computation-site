@@ -4,7 +4,7 @@
 - Authors: Yuzhong Zhao, Lingjie Jiang, Yilin Jia, Xun Wu, Daixuan Cheng, Tengchao Lv, Zhiliang Peng, Shaohan Huang, Li Dong, Lei Cui, Furu Wei
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #39 · Score: 0.3671
+- Rank: #49 · Score: 0.3636
 - Topics: Computational Neuroscience Models
 
 ## Abstract

@@ -1,0 +1,16 @@
+# Integrative transcriptomic profiling reveals ADAMTS2-associated collagen remodeling as a marker of myofibroblastic cancer-associated fibroblasts in aggressive prostate cancer
+
+- Paper: [10-64898-2026-12-22-776289](https://www.biorxiv.org/content/10.64898/2026.12.22.776289v1)
+- Authors: Fardous, J., Morshed, M. N., Hasan, M. M., Franco, O.
+- Published: 2026-12-28 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Background ADAMTS proteases are secreted enzymes involved in extracellular matrix (ECM) remodeling. Despite their established roles in ECM remodeling, relatively little is known about the ADAMTS family in prostate cancer (PCa). In particular, their expression patterns across disease states, cellular sources, and associated biological programs remain poorly characterized. Methods We integrated bulk and single-cell transcriptomic datasets to characterize the ADAMTS family in PCa. Using TCGA-PRAD, we compared gene expression between tumor and normal tissues and assessed associations with progression-free survival and Gleason grade. Expression patterns were also compared between prostate adenocarcinoma and neuroendocrine prostate cancer (NEPC). Single-cell RNA sequencing data from prostate tumors and a pan-cancer cancer-associated fibroblast (CAF) atlas were used to identify cellular sources and CAF subtype-specific expression patterns. Co-expression, pathway enrichment, and protein network analyses were performed to characterize the biological programs associated with selected ADAMTS genes. Public ChIP-seq data, pathway enrichment, and promoter motif analyses were combined to identify potential upstream regulators. Results Five ADAMTS family members (ADAMTS2, ADAMTS6, ADAMTS7, ADAMTS13, and ADAMTS14) were associated with shorter progression-free survival, higher Gleason grade, and elevated expression in NEPC. Single-cell analyses revealed preferential expression of these genes in fibroblast-derived populations, although ADAMTS6, ADAMTS7, ADAMTS13, and ADAMTS16 were also expressed in other cell types. ADAMTS2 was preferentially enriched in myofibroblastic CAFs (myCAF), and its co-expressed genes were predominantly associated with ECM organization. ADAMTS2 expression showed consistent positive associations with collagen genes across multiple datasets, with most ADAMTS2-positive stromal cells co-expressing COL1A1, COL1A2, COL3A1, and COL4A2. In TCGA-PRAD tumors, ADAMTS2 expression showed a strong positive correlation with a collagen gene score ({rho} = 0.93), and both increased with Gleason grade. TGF{beta} signaling emerged as the most enriched candidate upstream pathway. Integration of public ChIP-seq data and promoter motif analysis identified potential RUNX1 and SMAD binding sites within the ADAMTS2 promoter region. Conclusions ADAMTS2 represents a candidate marker of collagen-associated myCAFs in prostate cancer, with its associated stromal transcriptional program becoming more prominent in high-grade tumors. Our findings further suggest TGF{beta}-associated RUNX1/SMAD signaling as a potential regulator of ADAMTS2 expression, warranting experimental validation.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

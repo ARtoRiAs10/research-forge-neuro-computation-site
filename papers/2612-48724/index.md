@@ -1,0 +1,16 @@
+# AIGENT: AI Governance Enforcement via Non-Invasive Classification of Machine Learning Workloads
+
+- Paper: [2612.48724](https://arxiv.org/abs/2612.48724v1)
+- Authors: Ziji Chen, Ondrej Bajgar, Timothy Fist, Maike Osborne, Noa Zilberman
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Recent artificial intelligence regulations increasingly set legal obligations on governance-relevant properties of machine learning workloads. Determining these properties is particularly challenging in cloud and high-performance computing infrastructures, where virtual machines and containers conceal workload semantics from the host. To address this challenge, we propose AIGENT, a non-invasive, operator-side framework that infers workload phase, type, task, model, and combined model-task categories using only host-level telemetry collected outside the virtualisation boundary. By combining feature selection via Extra Trees with temporal modelling using Gaussian Processes, Long Short-Term Memory networks, Transformer networks, and convolution-augmented Transformer (Conformer) networks, we demonstrate that host-visible telemetry contains sufficient information to distinguish these workload properties reliably. Our evaluation shows that the Conformer classifier achieves 99.84% accuracy and 99.83% weighted F1 for coarse-grained type classification (large language model (LLM) vs. non-LLM), 97.62% accuracy for fine-grained model-task classification, and an inference latency of $\approx 1.5$ ms per input sequence. Beyond regulatory verification, classification-aware scheduling reduces aggregate workload execution time by 3.59% compared with the average random-placement baseline on a high-performance cluster testbed. These results demonstrate the feasibility of privacy-preserving, real-time inference of governance-relevant machine learning workload properties, providing a practical foundation for AI governance and workload-aware infrastructure management.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

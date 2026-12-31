@@ -4,7 +4,7 @@
 - Authors: Alexandru Gheorghiu
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #6 · Score: 0.4184
+- Rank: #9 · Score: 0.4147
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

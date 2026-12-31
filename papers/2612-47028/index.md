@@ -4,7 +4,7 @@
 - Authors: Useok Choi, Seungjoon Lee, MyeongAh Cho
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #29 · Score: 0.3750
+- Rank: #39 · Score: 0.3712
 - Topics: Computational Neuroscience Models
 
 ## Abstract

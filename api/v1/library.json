@@ -4,30 +4,30 @@
     "datasets": [
       {
         "name": "MATH",
-        "count": 36
+        "count": 44
       },
       {
         "name": "GSM8K",
         "count": 9
       },
       {
-        "name": "CIFAR-10",
-        "count": 6
+        "name": "MNIST",
+        "count": 8
       },
       {
-        "name": "MNIST",
-        "count": 6
+        "name": "CIFAR-10",
+        "count": 7
       },
       {
         "name": "CIFAR-100",
-        "count": 3
-      },
-      {
-        "name": "COCO",
-        "count": 3
+        "count": 4
       },
       {
         "name": "ImageNet",
+        "count": 4
+      },
+      {
+        "name": "COCO",
         "count": 3
       },
       {
@@ -39,11 +39,11 @@
         "count": 3
       },
       {
-        "name": "HumanEval",
-        "count": 2
+        "name": "SQuAD",
+        "count": 3
       },
       {
-        "name": "SQuAD",
+        "name": "HumanEval",
         "count": 2
       },
       {
@@ -79,6 +79,10 @@
         "count": 1
       },
       {
+        "name": "MOVi",
+        "count": 1
+      },
+      {
         "name": "Multiregion",
         "count": 1
       },
@@ -92,6 +96,10 @@
       },
       {
         "name": "Penn Treebank",
+        "count": 1
+      },
+      {
+        "name": "The",
         "count": 1
       },
       {

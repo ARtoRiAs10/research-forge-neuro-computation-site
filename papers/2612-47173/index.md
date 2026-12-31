@@ -4,7 +4,7 @@
 - Authors: Khoi Tran, Minh-Khang Tran, Minh-Hieu Duong
 - Published: 2026-12-29 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #36 · Score: 0.3703
+- Rank: #47 · Score: 0.3665
 - Topics: Computational Neuroscience Models
 
 ## Abstract

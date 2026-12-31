@@ -4,7 +4,7 @@
 - Authors: Mengqi Li, Xiao Li
 - Published: 2026-12-24 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.4194
+- Rank: #7 · Score: 0.4159
 - Topics: Computational Neuroscience Models
 
 ## Abstract

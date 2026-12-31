@@ -4,7 +4,7 @@
 - Authors: Singh, J., Lee, W.-h., Yu, G., Yao, V.
 - Published: 2026-12-26 · Venue: bioRxiv
 - Citations: 1 (1 influential)
-- Rank: #32 · Score: 0.3736
+- Rank: #41 · Score: 0.3700
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

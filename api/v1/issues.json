@@ -4,65 +4,75 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-30",
+      "date": "2026-12-31",
       "paper_ids": [
+        "2612.49125",
         "2612.45376",
         "2612.45126",
         "2612.46862",
+        "2612.48763",
         "2612.45161",
         "2612.41143",
+        "2612.48890",
         "2612.45248",
         "2612.45238",
+        "2612.48915",
         "2612.35161",
+        "2612.49109",
         "2612.41268",
         "2612.35476",
         "2612.37607",
         "2612.37616",
         "2612.40897",
-        "2612.45085",
+        "2612.48653",
         "2612.31348",
+        "2612.45085",
         "2612.46933",
         "2612.39702",
         "10-64898-2026-12-17-774797",
+        "2612.48856",
         "2612.31108",
         "2612.35187",
+        "2612.49124",
         "2612.47170",
         "2612.45097",
+        "2612.48995",
         "2612.47027",
         "2612.39526",
         "2612.45002",
         "2612.47176",
         "2612.47041",
         "2612.39637",
+        "2612.49145",
         "2612.47028",
         "2612.39699",
-        "2612.47039",
         "10-64898-2026-01-29-702677",
+        "2612.47039",
+        "2612.49010",
         "2612.47047",
         "2612.45098",
         "2612.45236",
         "2612.47173",
         "10-64898-2026-12-20-775544",
-        "2612.45337",
         "2612.41057",
-        "2612.41131",
-        "2612.45328",
-        "2612.39707",
-        "2612.40842",
-        "2612.39524",
-        "2612.37501",
-        "10-64898-2026-05-13-725009",
-        "2612.37237",
-        "2612.35527",
-        "2612.39725",
-        "2612.41432"
+        "2612.45337"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.45376",
+          "paper_id": "2612.49125",
           "rank": 1,
+          "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
+          "score": 0.437418,
+          "topics": [
+            "eeg-fmri-analysis"
+          ],
+          "one_line": "Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out."
+        },
+        {
+          "paper_id": "2612.45376",
+          "rank": 2,
           "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.428325,
+          "score": 0.42462,
           "topics": [
             "computational-neuroscience"
           ],
@@ -70,33 +80,23 @@
         },
         {
           "paper_id": "2612.45126",
-          "rank": 2,
+          "rank": 3,
           "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-          "score": 0.424081,
+          "score": 0.420375,
           "topics": [
             "computational-neuroscience"
           ],
           "one_line": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2"
-        },
-        {
-          "paper_id": "2612.46862",
-          "rank": 3,
-          "title": "LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery",
-          "score": 0.423999,
-          "topics": [
-            "computational-neuroscience"
-          ],
-          "one_line": "On LLM-SRBench under shared limits, SR-Cert surpasses SRHarness by 9.2-16.7 percentage points in symbolic accuracy across two LLMs, using only 4.4-6.8% as many recorded tokens and achieving 95.3% prec"
         }
       ],
       "rising_topics": [
         {
           "topic": "computational-neuroscience",
-          "count": 19
+          "count": 21
         },
         {
           "topic": "eeg-fmri-analysis",
-          "count": 17
+          "count": 12
         },
         {
           "topic": "neural-coding",
@@ -111,7 +111,7 @@
           "count": 4
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #2 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code; #3 LLMs Propose, Data Decide: Separating Language-Guided Proposal from Data-Grounded Verification in Equation Discovery. Active topics: computational-neuroscience (19), eeg-fmri-analysis (17), neural-coding (7), brain-computer-interfaces (5), connectomics (4).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs; #2 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #3 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code. Active topics: computational-neuroscience (21), eeg-fmri-analysis (12), neural-coding (7), brain-computer-interfaces (5), connectomics (4).",
       "issue_number": 1
     },
     {

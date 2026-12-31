@@ -1,0 +1,16 @@
+# Discrimination-guided experiments reveal hidden differences among competing models of human visual cortex
+
+- Paper: [2612.48753](https://arxiv.org/abs/2612.48753v1)
+- Authors: Johannes Roth, Josefine Zerbe, Heiko H. Schütt, Colin Conwell, Nikolaus Kriegeskorte, Martin N. Hebart, Tal Golan
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Deep neural networks have emerged as powerful models of human cortical representation, and comparing their predictions with brain responses promises to reveal the computational principles underlying neural processing. However, even vastly different networks have been shown to predict brain responses similarly well, sometimes approaching the noise ceiling of predictive performance. Here we show that discrimination-guided experiments can overcome this apparent convergence, revealing both substantial differences among models and shared limitations in predicting brain responses. We developed a computational framework that searches millions of natural photographs for image sets on which competing models make distinct predictions about representations in human visual cortex. In simulations, these "controversial" image sets substantially improved model identification under realistic levels of noise. To test these predictions in vivo, we measured brain responses to these images using ultrahigh-field functional MRI. Models performing similarly on conventional images differed markedly in their alignment with visual cortex on controversial images. At the same time, overall model--brain alignment decreased substantially, leaving considerable reliable structure in cortical responses unexplained. These findings establish discrimination-guided experiments as a principled path beyond the apparent saturation of model--brain comparisons, enabling targeted brain measurements to guide the development of better computational theories of brain function.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

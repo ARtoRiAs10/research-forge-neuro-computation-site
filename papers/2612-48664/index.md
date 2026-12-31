@@ -1,0 +1,16 @@
+# Boundary-Conditioned Learning of Muscle Capacity Dynamics from Sparse MVC Measurements and sEMG:A Pontryagin Boundary-Value Network for Predicting Post-Activity Maximal Voluntary Contraction
+
+- Paper: [2612.48664](https://arxiv.org/abs/2612.48664v1)
+- Authors: Sheikh Waqas Akhtar
+- Published: 2026-12-30 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Maximal voluntary contraction (MVC) is a direct reference for muscle force capacity, but it is usually measured only before and after a fatiguing activity. Continuous surface electromyography (sEMG) and force signals provide information during the activity, yet neither is a calibrated measure of remaining capacity. We formulate post-activity MVC prediction as learning a latent capacity trajectory constrained by sparse MVC measurements. During training, the pre- and post-activity MVC boundaries, their associated sEMG summaries, and signals recorded during the activity are available; at inference, only the pre-activity boundary and activity signals are used. We introduce a Pontryagin boundary-value network (PBN) that embeds a minimum-energy two-point control problem into the training objective. Its optimal corrective term is obtained in closed form through a controllability Gramian, avoiding iterative shooting. At test time, the terminal boundary is free, the transversality condition sets the corrective term to zero, and prediction proceeds using only available pre-activity and activity information. On the Oxford motor-fatigue dataset (30 participants, 90 handgrip-fatigue trials at 5, 50 and 75\% MVC), participant-held-out evaluation gives 13.44 \% normalised MAE, compared with 14.36 \% for an intensity-conditioned mean and 16.2--19.1 \% for an analytical muscle fatigue \& recovery model (3CC) and neural sequence baselines. The margin over the intensity baseline is small and statistically uncertain, while ablations indicate that most gains arise from the intensity-anchored, low-parameter dynamics rather than demonstrably from the boundary terms. Thus, sEMG and load are best viewed as guides to capacity dynamics, not direct capacity measurements.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._
