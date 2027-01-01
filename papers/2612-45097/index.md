@@ -4,7 +4,7 @@
 - Authors: Vova Zakharov
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #30 · Score: 0.3825
+- Rank: #35 · Score: 0.3788
 - Topics: Spiking Neural Networks
 
 ## Abstract

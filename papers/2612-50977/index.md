@@ -1,0 +1,16 @@
+# Learning While Preserving Old Predictions
+
+- Paper: [2612.50977](https://arxiv.org/abs/2612.50977v1)
+- Authors: Ning Shi, Zhanguang Xu, Langyue Gao, Hassan Khodaiemehr, Chen Feng
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Which weights should a model change while preserving its scores on selected old examples? We compare two update spaces at equal weight displacement. On handwritten digits, replacing one of eight protected images reverses the optimal new training loss ranking in 2,337 of 8,960 comparisons at distance 0.2. Across reversals, the smaller of the two winning margins has median 0.00257 nat. The median relative margin is 9.4%. For linear update spaces, affine scores and convex loss we bound the gain difference throughout an interval. A three-line test identifies 1,676 persistent reversals over [0.2, 1.0]. Adaptive numerical checks raise the total to 2,011. The comparisons share 40 fitted models. In 153 reversals both margins exceed 0.01 nat throughout. All 153 retain the cross-entropy ordering on held-out images at five distances, but only six retain a strict accuracy advantage at every comparison. On Qwen3-8B, a limit on target-token log-probability drift can hold on protected articles and fail on unseen ones.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

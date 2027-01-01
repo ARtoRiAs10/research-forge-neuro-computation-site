@@ -1,0 +1,16 @@
+# Splice: Vision-Language Models Share Perception, Not Reasoning
+
+- Paper: [2612.50862](https://arxiv.org/abs/2612.50862v1)
+- Authors: Qiang Zhou, Heng Zhang, Jingtong Hu
+- Published: 2026-12-31 · Venue: unknown
+- Citations: 0 (0 influential)
+- Rank: #0 · Score: 0.0000
+- Topics: none
+
+## Abstract
+
+Independently trained vision-language models (VLMs) come to represent the world alike, but similarity does not say whether one model can continue a computation that another has begun. We test this on video question answering with closed-form linear maps alone: a source VLM watches the video, and a frozen target from another family answers without seeing a pixel. A target accepts the source's hidden state anywhere in the first third of its depth, but the third that follows, where it relates the frames to one another, it has to compute for itself. Splice therefore stops the source after a third of its layers, maps one hidden state into the target, and lets the target run the rest. With Splice and sources from four families, an 8B target keeps 79-97% of the gain it gets from watching the video itself on VSI-Bench and RoboMME; prior closed-form transfer of its key-value cache, layer by layer, keeps 34-72%. One 2B source serves four targets from three families, up to 32B, and three answer as well as when they watch the video themselves. The target sets where the models meet and the source sets how much is kept; neither similarity nor predictability marks the boundary. With the source's state, the target even answers questions that the source itself gets wrong. VLMs thus share what they perceive, up to a linear map, but not the computation that follows: a small model can watch once, and larger models from other families can think.
+
+## Summary (pipeline, original wording)
+
+_No summary generated._

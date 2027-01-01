@@ -4,7 +4,7 @@
 - Authors: Jatin Prakash, Aviv Bick, Luke McDermott, Rajesh Ranganath, Albert Gu, Nimit Sohoni
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #13 · Score: 0.4046
+- Rank: #15 · Score: 0.4009
 - Topics: Brain-Inspired ML
 
 ## Abstract

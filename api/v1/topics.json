@@ -35,7 +35,7 @@
       "id": "brain-computer-interfaces",
       "name": "Brain-Computer Interfaces",
       "description": "BCI decoding, neuroprosthetics, closed-loop stimulation.",
-      "count": 14,
+      "count": 15,
       "paper_ids": [
         "10-64898-2026-02-23-707511",
         "10-64898-2026-12-16-774522",
@@ -50,14 +50,15 @@
         "2612.37607",
         "2612.39699",
         "2612.45238",
-        "2612.49145"
+        "2612.49145",
+        "2612.50965"
       ]
     },
     {
       "id": "computational-neuroscience",
       "name": "Computational Neuroscience Models",
       "description": "Biophysical neuron and network models, neural dynamics.",
-      "count": 53,
+      "count": 55,
       "paper_ids": [
         "10-64898-2026-09-13-751332",
         "10-64898-2026-12-11-773451",
@@ -111,14 +112,16 @@
         "2612.47173",
         "2612.48890",
         "2612.48995",
-        "2612.49124"
+        "2612.49124",
+        "2612.50818",
+        "2612.50937"
       ]
     },
     {
       "id": "neural-coding",
       "name": "Neural Coding",
       "description": "Population codes, information theory, representational geometry.",
-      "count": 18,
+      "count": 19,
       "paper_ids": [
         "2612.30953",
         "2612.31014",
@@ -137,14 +140,15 @@
         "2612.39699",
         "2612.41014",
         "2612.45238",
-        "2612.49010"
+        "2612.49010",
+        "2612.50965"
       ]
     },
     {
       "id": "connectomics",
       "name": "Connectomics",
       "description": "Brain connectivity mapping, graph analysis, tractography.",
-      "count": 29,
+      "count": 32,
       "paper_ids": [
         "10-1101-2025-11-04-686664",
         "10-64898-2026-12-04-771344",
@@ -174,7 +178,10 @@
         "2612.39698",
         "2612.39699",
         "2612.45337",
-        "2612.48915"
+        "2612.48915",
+        "2612.50992",
+        "2612.51048",
+        "2612.51117"
       ]
     },
     {
@@ -193,7 +200,7 @@
       "id": "eeg-fmri-analysis",
       "name": "EEG/fMRI Analysis",
       "description": "Signal processing, decoding and statistical analysis of EEG/fMRI.",
-      "count": 51,
+      "count": 53,
       "paper_ids": [
         "10-64898-2026-01-29-702677",
         "10-64898-2026-05-13-725009",
@@ -245,21 +252,24 @@
         "2612.47170",
         "2612.47176",
         "2612.48856",
-        "2612.49125"
+        "2612.49125",
+        "2612.50938",
+        "2612.51060"
       ]
     },
     {
       "id": "learning-rules",
       "name": "Learning Rules",
       "description": "STDP, Hebbian learning, plasticity and credit assignment.",
-      "count": 6,
+      "count": 7,
       "paper_ids": [
         "2612.30929",
         "2612.31148",
         "2612.31328",
         "2612.35406",
         "2612.37545",
-        "2612.48763"
+        "2612.48763",
+        "2612.50713"
       ]
     }
   ]

@@ -4,9 +4,11 @@
     {
       "week": "2026-W53",
       "title": "Weekly Letter — 2026-W53",
-      "date": "2026-12-31",
+      "date": "2027-01-01",
       "paper_ids": [
+        "2612.50992",
         "2612.49125",
+        "2612.51060",
         "2612.45376",
         "2612.45126",
         "2612.46862",
@@ -20,18 +22,21 @@
         "2612.35161",
         "2612.49109",
         "2612.41268",
+        "2612.50938",
         "2612.35476",
         "2612.37607",
         "2612.37616",
+        "2612.50965",
         "2612.40897",
-        "2612.48653",
         "2612.31348",
+        "2612.48653",
         "2612.45085",
-        "2612.46933",
+        "2612.51048",
         "2612.39702",
+        "2612.46933",
         "10-64898-2026-12-17-774797",
-        "2612.48856",
         "2612.31108",
+        "2612.48856",
         "2612.35187",
         "2612.49124",
         "2612.47170",
@@ -42,76 +47,71 @@
         "2612.45002",
         "2612.47176",
         "2612.47041",
+        "2612.50713",
         "2612.39637",
+        "2612.50818",
         "2612.49145",
+        "2612.50937",
         "2612.47028",
         "2612.39699",
-        "10-64898-2026-01-29-702677",
-        "2612.47039",
-        "2612.49010",
-        "2612.47047",
-        "2612.45098",
-        "2612.45236",
-        "2612.47173",
-        "10-64898-2026-12-20-775544",
-        "2612.41057",
-        "2612.45337"
+        "2612.51117",
+        "10-64898-2026-01-29-702677"
       ],
       "top_picks": [
         {
-          "paper_id": "2612.49125",
+          "paper_id": "2612.50992",
           "rank": 1,
+          "title": "OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning",
+          "score": 0.494012,
+          "topics": [
+            "connectomics"
+          ],
+          "one_line": "Existing methods improve what such agents look at with active perception and reinforcement learning (RL) and what they keep with context compaction, but still face challenges in window saturation befo"
+        },
+        {
+          "paper_id": "2612.49125",
+          "rank": 2,
           "title": "FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs",
-          "score": 0.437418,
+          "score": 0.433655,
           "topics": [
             "eeg-fmri-analysis"
           ],
           "one_line": "Proving that no such perturbation exists is a combinatorial problem: even for five pixels, an MNIST image has over $10^{12}$ sets of pixels to rule out."
         },
         {
-          "paper_id": "2612.45376",
-          "rank": 2,
-          "title": "RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded",
-          "score": 0.42462,
-          "topics": [
-            "computational-neuroscience"
-          ],
-          "one_line": "The clearest case: we trained four 30B models on one log claiming twelve penalties and really applied all of them, none, or half."
-        },
-        {
-          "paper_id": "2612.45126",
+          "paper_id": "2612.51060",
           "rank": 3,
-          "title": "Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code",
-          "score": 0.420375,
+          "title": "ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks",
+          "score": 0.424152,
           "topics": [
-            "computational-neuroscience"
+            "eeg-fmri-analysis"
           ],
-          "one_line": "Neuro-Fuzzy Kolmogorov's Network (NFKN), its predecessor Fuzzy Kolmogorov's Network (FKN), and their generalization, the Multilayer Spline-based Fuzzy Neural Network (MS-FNN), were developed between 2"
+          "one_line": "To validate its efficacy, ARM-FAT is extensively evaluated against state-of-the-art adversarial training methods across multiple datasets (MNIST, Fashion-MNIST, CIFAR-10, CIFAR-100), various deep lear"
         }
       ],
       "rising_topics": [
         {
           "topic": "computational-neuroscience",
-          "count": 21
+          "count": 18
         },
         {
           "topic": "eeg-fmri-analysis",
-          "count": 12
+          "count": 14
         },
         {
           "topic": "neural-coding",
           "count": 7
         },
         {
-          "topic": "brain-computer-interfaces",
-          "count": 5
+          "topic": "connectomics",
+          "count": 6
         },
         {
-          "topic": "connectomics",
-          "count": 4
+          "topic": "brain-computer-interfaces",
+          "count": 6
         }
       ],
-      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs; #2 RL Can Be Unscrambled: LLM Checkpoints Show What Was Really Rewarded; #3 Neuro-Fuzzy Kolmogorov's Network: Relation to Kolmogorov-Arnold Networks and Open-Source Code. Active topics: computational-neuroscience (21), eeg-fmri-analysis (12), neural-coding (7), brain-computer-interfaces (5), connectomics (4).",
+      "text": "Weekly Letter 2026-W53: 50 papers ranked. Top picks: #1 OmniPlex-RL: Context Compaction for Native Omni-Modal Agentic Reinforcement Learning; #2 FocusBranch 2: Fast Few-Pixel Robustness Verification on GPUs; #3 ARM-FAT: Adaptive veRtex Mixup Federated Adversarial Training Against Adversarial Attacks. Active topics: computational-neuroscience (18), eeg-fmri-analysis (14), neural-coding (7), connectomics (6), brain-computer-interfaces (6).",
       "issue_number": 1
     },
     {

@@ -4,7 +4,7 @@
 - Authors: Renwei Deng, Yang He, Linyi Li
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #1 · Score: 0.4374
+- Rank: #2 · Score: 0.4337
 - Topics: EEG/fMRI Analysis
 
 ## Abstract

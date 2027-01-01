@@ -4,7 +4,7 @@
 - Authors: Gendo Kumoi
 - Published: 2026-12-30 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #5 · Score: 0.4195
+- Rank: #7 · Score: 0.4158
 - Topics: Learning Rules
 
 ## Abstract

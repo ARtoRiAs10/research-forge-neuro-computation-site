@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning · Research Forge — Neuro-Computation</title>
+  <meta name="description" content="Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning — Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a …">
+  <meta name="color-scheme" content="light dark">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400..700&family=Newsreader:ital,opsz,wght@0,6..72,400..700;1,6..72,400..600&display=swap">
+  <meta name="rf-base" content="/research-forge-neuro-computation-site">
+  <link rel="stylesheet" href="/research-forge-neuro-computation-site/assets/site.css">
+  <link rel="describedby" href="/research-forge-neuro-computation-site/llms.txt" type="text/plain" title="Site index for AI (llms.txt)">
+  <link rel="alternate" type="application/rss+xml" title="Weekly Letter (RSS)" href="/research-forge-neuro-computation-site/feed.xml">
+  <link rel="alternate" type="text/markdown" href="/research-forge-neuro-computation-site/papers/2612-51130/index.md" title="This page as Markdown">
+  <link rel="icon" href="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" type="image/svg+xml">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="mh">
+  <div class="w">
+    <a class="brand" href="/research-forge-neuro-computation-site/" aria-label="Research Forge — Neuro-Computation home">
+      <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+      <span>Research Forge — Neuro-Computation</span>
+    </a>
+    <nav class="pn" aria-label="Site">
+      <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+    </nav>
+    <button class="sbtn js-only" id="openSearch" type="button" aria-label="Search (press /)">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <span>Search</span><kbd>/</kbd>
+    </button>
+    <button class="icon js-only" id="themeToggle" type="button" aria-label="Toggle dark theme" aria-pressed="false">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M12 3.8a8.2 8.2 0 0 1 0 16.4z" fill="currentColor"/></svg>
+    </button>
+    <a class="btn pri subtop" href="/research-forge-neuro-computation-site/llms.txt">For AI</a>
+    <details class="mnu">
+      <summary class="icon" aria-label="Menu">
+        <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+      </summary>
+      <nav aria-label="Menu">
+        <a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a><a href="/research-forge-neuro-computation-site/library/">Library</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a>
+        <a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a>
+      </nav>
+    </details>
+  </div>
+</header>
+
+<dialog class="pal" id="searchDialog" aria-label="Search this site">
+  <div class="pal-box">
+    <div class="pal-head">
+      <svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/></svg>
+      <input id="searchInput" type="search" placeholder="Search papers, topics, prototypes…" autocomplete="off" aria-label="Search papers, topics and prototypes">
+      <button class="icon" id="closeSearch" type="button" aria-label="Close search">✕</button>
+    </div>
+    <div class="pal-results" id="searchResults"><p class="pal-hint">Type to search the library. Press <kbd>Esc</kbd> to close.</p></div>
+    <div class="pal-foot"><span><kbd>↑</kbd><kbd>↓</kbd> navigate</span><span><kbd>Enter</kbd> open</span><span><kbd>Esc</kbd> close</span></div>
+  </div>
+</dialog>
+
+<main id="main">
+
+<section class="mast pmast w">
+  <nav class="crumbs"><a href="/research-forge-neuro-computation-site/">Home</a><span aria-hidden="true">/</span><a href="/research-forge-neuro-computation-site/papers/">Papers</a><span aria-hidden="true">/</span><span>2612.51130</span></nav>
+  <p class="kicker"><span class="vtag" data-v="arxiv">arxiv</span><span>Rank #0</span></p>
+  <h1>Sapience: A Hybrid Architecture for Long-Context Reasoning and Continual Learning</h1>
+  
+  <p class="authors">Oliver Zahn</p>
+  <div class="mast-foot">
+    <div class="kit">
+      <a class="btn pri" href="https://arxiv.org/abs/2612.51130v1" rel="noopener">Read the paper ↗</a>
+      <a class="btn" href="https://arxiv.org/pdf/2612.51130v1" rel="noopener">PDF ↗</a>
+      <a class="btn" href="/research-forge-neuro-computation-site/papers/2612-51130/index.md">View as Markdown</a>
+      <a class="btn" href="/research-forge-neuro-computation-site/llms.txt">Site index for AI</a>
+    </div>
+  </div>
+  <p class="receipt">Featured in week  · rank #0 · score 0.0000 · 0 citations · 0 influential</p>
+</section>
+
+<div class="w twocol">
+  <div>
+    <article class="prose">
+      <h2 id="abstract">Abstract</h2>
+      <p class="abstract">Frontier models meet long inputs by widening the context window. Complementary learning systems theory predicts that a transformer alone is incomplete: like a neocortex without a hippocampus, one substrate cannot serve both fast episodic recall and slow generalization. In Sapience, a replaceable transformer reader works beside a persistent, versioned store that keeps what it has read, records which facts replaced which, selects the few facts each question needs and supplies weight-update material. The theory is an analogy for testable predictions, with no anatomical claim. With the reader fixed, ~700 tokens from the store instead of a ~959K-token raw window lift 3-hop accuracy from 34.4% to 66.7%, mostly through fact extraction at ingest (all extracted facts: 67.8%; BM25+dense over them: 60.0%, 3 draws, n.s. vs the store). On one benchmark selection holds ~82% from 2M to 1B tokens (3 seeds at 2M-10M, n=100/scale/seed). The store&#39;s record of which value replaced which beats naive relevance retrieval by +40.4pp on real Wikipedia revision histories. In an internally pre-registered design, replay from the store (phase-1 training rows verbatim) cuts forgetting in two-phase LoRA of &lt;=8B models by 47.0pp without hurting acquisition (+6.7pp; 97.5% lower bound +0.3pp paired, -0.2pp independent; post hoc 5pp margin). Generic replay keeps stale values (14/81 superseded probes). Current-only replay cut it to 0/81, unlike a volume-matched control (13.6%). On 11 retrieval-class tasks of RULER 128K, selection ties full-context reading with one matched reader and leads on the full response with a second (+3.9 pts, 95% CI [+1.6, +6.2]). The architecture also predicts where memory should not help or should stay off, both confirmed by the in-window tie and a lesion study in which all six brain-inspired memory features always on cost up to 47.2pp of P@1, while per-query routing gains 13-31pp.</p>
+      
+
+      
+      
+
+      
+
+      
+      
+    </article>
+  </div>
+
+  <aside class="side">
+    <div class="card">
+      <h3>Facts</h3>
+      <dl class="facts" style="border-top:0;margin-bottom:0">
+        <div><dt>Released</dt><dd>2026-12-31</dd></div>
+        <div><dt>Rank</dt><dd>#0 · 0.0000</dd></div>
+        <div><dt>Citations</dt><dd class="n">0</dd></div>
+        <div><dt>Influential</dt><dd>0</dd></div>
+        <div><dt>Venue</dt><dd>Not listed</dd></div>
+        <div><dt>Source</dt><dd>arxiv · 2612.51130v1</dd></div>
+      </dl>
+    </div>
+    <div class="card">
+      <h3>Score breakdown</h3>
+      <ul class="factors">
+        
+      </ul>
+    </div>
+    
+    
+    <div class="card">
+      <h3>Citation tracking</h3>
+      <p style="font-size:13px;color:var(--muted)">0 citations (0 influential), 0 cites/yr. Source: Semantic Scholar metadata (cached).</p>
+      <p style="font-size:13px;margin:0"><a href="https://arxiv.org/abs/2612.51130v1" rel="noopener">Original paper ↗</a></p>
+    </div>
+  </aside>
+</div>
+
+</main>
+
+<footer class="foot">
+  <div class="w">
+    <div class="foot-main">
+      <div>
+        <a class="brand" href="/research-forge-neuro-computation-site/">
+          <img class="mark" src="/research-forge-neuro-computation-site/assets/logos/neuro-computation.svg" alt="" width="28" height="28">
+          <span>Research Forge — Neuro-Computation</span>
+        </a>
+        <p>Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.</p>
+        <p class="muted">Week 2026-W53 · 867 papers · 9 topics · 5 prototypes · 104 repos</p>
+      </div>
+      <div class="foot-cols">
+        <div><h4>Browse</h4><a href="/research-forge-neuro-computation-site/papers/">Papers</a><a href="/research-forge-neuro-computation-site/topics/">Topics</a><a href="/research-forge-neuro-computation-site/radar/">Code Radar</a><a href="/research-forge-neuro-computation-site/prototypes/">Prototypes</a></div>
+        <div><h4>Library</h4><a href="/research-forge-neuro-computation-site/library/">Datasets &amp; tools</a><a href="/research-forge-neuro-computation-site/issues/">Weekly Letter</a><a href="/research-forge-neuro-computation-site/about/">About</a></div>
+        <div><h4>For machines</h4><a href="/research-forge-neuro-computation-site/llms.txt">llms.txt</a><a href="/research-forge-neuro-computation-site/llms-full.txt">llms-full.txt</a><a href="/research-forge-neuro-computation-site/api/v1/index.json">JSON API</a><a href="/research-forge-neuro-computation-site/feed.xml">RSS</a><a href="/research-forge-neuro-computation-site/sitemap.xml">Sitemap</a></div>
+      </div>
+    </div>
+    <div class="fineprint">
+      <span>Metadata and abstracts only; originals are linked and no PDFs are redistributed. Summaries are original pipeline wording. Every page has a Markdown twin: append <code>index.md</code> to any route.</span>
+      <span>Generated by research-forge · config-driven · deterministic mock LLM · $0</span>
+    </div>
+  </div>
+</footer>
+<script src="/research-forge-neuro-computation-site/assets/site.js" defer></script>
+</body>
+</html>

@@ -2,14 +2,14 @@
   "name": "Research Forge — Neuro-Computation",
   "domain": "neuro-computation",
   "description": "Computational neuroscience and brain-inspired computing: spiking neural networks, neuromorphic hardware, brain-computer interfaces, computational models, neural coding, connectomics, brain-inspired ML, EEG/fMRI analysis and learning rules.",
-  "updated": "2026-12-31",
-  "build": "2026-12-31T14:59:58.384156+00:00",
+  "updated": "2027-01-01",
+  "build": "2027-01-01T15:29:06.979885+00:00",
   "counts": {
-    "papers": 777,
+    "papers": 867,
     "topics": 9,
     "prototypes": 5,
     "issues": 2,
-    "repos": 95
+    "repos": 104
   },
   "endpoints": {
     "papers": "/research-forge-neuro-computation-site/api/v1/papers.json",

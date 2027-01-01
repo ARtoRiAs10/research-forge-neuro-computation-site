@@ -4,7 +4,7 @@
 - Authors: Daisuke Kikuta
 - Published: 2026-12-28 · Venue: unknown
 - Citations: 0 (0 influential)
-- Rank: #34 · Score: 0.3790
+- Rank: #39 · Score: 0.3753
 - Topics: Computational Neuroscience Models
 
 ## Abstract
